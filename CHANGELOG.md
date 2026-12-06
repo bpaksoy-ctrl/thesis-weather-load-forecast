@@ -5,8 +5,8 @@ the earlier history is summarised from the sprint reports.
 
 ## Thesis V2.6, 6 December: public release
 
-Public repository: https://github.com/bpaksoy-ctrl/thesis-weather-load-forecast (tag `v2.6`). It is a clean export with a fresh history, because the development history
-contains ENTSO-E files.
+Public repository: https://github.com/bpaksoy-ctrl/thesis-weather-load-forecast. It is a clean export with a fresh history,
+because the development history contains ENTSO-E files.
 
 Left out of the public version
 * The raw ENTSO-E Power Statistics files and the OPSD file (`data/raw/01_ENTSOE_Origineel/`, `data/raw/03_OPSD_Raw/`,
