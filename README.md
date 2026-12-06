@@ -103,7 +103,7 @@ results inside the repository, so only do that when you mean to replace the froz
 
 ## Data, licences and credentials
 
-All inputs are in `data/` except the ENTSO-E and OPSD files; `data/README.md` lists sources, licences and hashes. KNMI, CBS and
+The code is released under the MIT licence (`LICENSE`); the data keep their own licences. All inputs are in `data/` except the ENTSO-E and OPSD files; `data/README.md` lists sources, licences and hashes. KNMI, CBS and
 Energy-Charts data are CC BY 4.0. The ENTSO-E terms of use do not allow the Power Statistics files to be redistributed, and OPSD
 re-publishes ENTSO-E data, so this public version leaves out these ten raw files and the 18 derived files that contain the hourly
 load series. `EXCLUDED_FILES.csv` lists all 28 with size, SHA-256 and reason. Download the originals (URLs in `data/raw/MANIFEST.csv`

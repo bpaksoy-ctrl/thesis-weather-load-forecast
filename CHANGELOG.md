@@ -3,6 +3,10 @@
 Dates are in 2026. Git history starts on 9 November with a snapshot of the project as delivered after Sprint 5 (tag `sprint5-delivered`);
 the earlier history is summarised from the sprint reports.
 
+## Thesis V2.7, 6 December: licence
+
+* `LICENSE`: the code is released under the MIT licence; the data keep their own licences (README, `data/README.md`).
+
 ## Thesis V2.6, 6 December: public release
 
 Public repository: https://github.com/bpaksoy-ctrl/thesis-weather-load-forecast. It is a clean export with a fresh history,
