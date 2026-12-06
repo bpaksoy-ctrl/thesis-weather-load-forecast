@@ -170,8 +170,8 @@ def daily_midday_summary() -> pd.DataFrame:
 
 # ---------------------------------------------------------------------------------------------------------------------
 def figure_cbs(t: pd.DataFrame, model: dict):
-    PS.apply()
-    fig, axes = plt.subplots(1, 2, figsize=(10.2, 3.6))
+    PS.apply_thesis()
+    fig, axes = plt.subplots(2, 1, figsize=(PS.W, 5.4))
     ax = axes[0]
     x = t.index.to_timestamp()
     ax.axvspan(pd.Timestamp("2023-04-01"), x.max() + pd.Timedelta(days=31), color="#f0efec", zorder=0)
@@ -179,8 +179,8 @@ def figure_cbs(t: pd.DataFrame, model: dict):
     ax.axhline(1, color=PS.GREY, linewidth=1, linestyle=":")
     ax.plot(x, t["coverage_ratio"], color=PS.BLUE, marker="o", markersize=3.5)
     ax.set_ylabel("ENTSO-E load / CBS net supply")
-    ax.set_title("A  ENTSO-E load relative to CBS net supply")
-    ax.annotate("1 April 2023", (pd.Timestamp("2023-04-01"), 0.815), xytext=(6, 0), textcoords="offset points", fontsize=8, color=PS.MUTED)
+    ax.set_title("A  ENTSO-E load relative to CBS net supply", loc="left")
+    ax.annotate("1 April 2023", (pd.Timestamp("2023-04-01"), 0.815), xytext=(6, 0), textcoords="offset points", fontsize=7.5, color=PS.MUTED)
     ax.set_ylim(0.80, 1.04)
     ticks = pd.to_datetime(["2021-01-01", "2022-01-01", "2023-01-01", "2024-01-01", "2025-01-01"])
     ax.set_xticks(ticks, [d.strftime("%Y") for d in ticks])
@@ -195,7 +195,7 @@ def figure_cbs(t: pd.DataFrame, model: dict):
     ax.axhline(0, color=PS.GREY, linewidth=1)
     ax.set_xlabel("CBS solar generation, monthly mean (GW)")
     ax.set_ylabel("CBS supply minus ENTSO-E load (GW)")
-    ax.set_title("B  Gap between CBS net supply and ENTSO-E load")
+    ax.set_title("B  Gap between CBS net supply and ENTSO-E load", loc="left")
     ax.legend(loc="upper left")
     fig.tight_layout()
     fig.savefig(FIG / "fig15_break_cbs.png")
@@ -214,8 +214,8 @@ def march_april_days() -> pd.DataFrame:
 
 
 def figure_controls(change: pd.DataFrame, hours: pd.DataFrame):
-    PS.apply()
-    fig, axes = plt.subplots(1, 2, figsize=(10.2, 3.6))
+    PS.apply_thesis()
+    fig, axes = plt.subplots(2, 1, figsize=(PS.W, 5.4))
     ax = axes[0]
     order = change.index.tolist()
     colors = [PS.ORANGE if c == "NL" else PS.GREY for c in order]
@@ -225,7 +225,7 @@ def figure_controls(change: pd.DataFrame, hours: pd.DataFrame):
         ax.text(bar.get_x() + bar.get_width() / 2, value + (70 if value >= 0 else -70), f"{value:+,.0f}", ha="center", va="bottom" if value >= 0 else "top", fontsize=7.5)
     ax.set_ylabel("Change, 2023 minus 2022 (MW)")
     ax.set_ylim(-2400, 3800)
-    ax.set_title("A  Midday minus night load, Apr-Sep")
+    ax.set_title("A  Midday minus night load, April to September: change 2023 against 2022", loc="left")
     ax = axes[1]
     days = march_april_days()
     days.to_csv(OUT / "march_april_weekdays.csv", float_format="%.1f")
@@ -239,7 +239,7 @@ def figure_controls(change: pd.DataFrame, hours: pd.DataFrame):
     ax.axhline(0, color=PS.GREY, linewidth=1)
     ax.set_xlabel("Observed solar radiation (MJ/m2 per day)")
     ax.set_ylabel("Midday minus night load (GW)")
-    ax.set_title("B  Weekdays just before and after the change")
+    ax.set_title("B  Weekdays just before and after the change", loc="left")
     ax.legend(loc="upper right")
     fig.tight_layout()
     fig.savefig(FIG / "fig16_break_controls.png")

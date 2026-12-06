@@ -83,18 +83,20 @@ def fig_features():
 def fig_hourly():
     h = pd.read_csv(R / "errors_by_hour.csv")
     models = ["XGBoost D", "SARIMAX D", "Polynomial LR D", "XGBoost C", "Weekly naive"]
-    fig, axes = plt.subplots(2, 2, figsize=(11.2, 5.8), sharex=True)
+    fig, axes = plt.subplots(2, 2, figsize=(PS.W, 4.6), sharex=True, sharey="row")
     for col, period in enumerate(("held-out before change", "held-out after change")):
         for model in models:
             part = h[(h["model"] == model) & (h["period"] == period)]
-            axes[0, col].plot(part["hour"], part["mae_mw"], color=COLOR[model], marker="o", markersize=2.5, label=model)
-            axes[1, col].plot(part["hour"], part["bias_mw"], color=COLOR[model], marker="o", markersize=2.5)
-        axes[0, col].set_title(PERIOD_LABEL[period])
+            axes[0, col].plot(part["hour"], part["mae_mw"], color=COLOR[model], marker="o", markersize=2.5, linewidth=1.3, label=model)
+            axes[1, col].plot(part["hour"], part["bias_mw"], color=COLOR[model], marker="o", markersize=2.5, linewidth=1.3)
+        axes[0, col].set_title("Before 1 April 2023" if "before" in period else "From 1 April 2023", loc="left")
         axes[1, col].axhline(0, color=PS.MUTED, linewidth=0.9)
         axes[1, col].set_xlabel("Hour (local)")
+        axes[1, col].set_xticks(range(0, 24, 3))
     axes[0, 0].set_ylabel("MAE (MW)")
     axes[1, 0].set_ylabel("Mean signed error (MW)")
-    axes[0, 0].legend(fontsize=7, ncols=2)
+    handles, labels = axes[0, 0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=5, handlelength=1.6, columnspacing=1.0)
     fig.tight_layout()
     fig.savefig(FIG / "fig3_error_by_hour.png")
     plt.close(fig)
@@ -127,30 +129,31 @@ def _dots(ax, table, levels, models, offsets):
     for model, off in zip(models, offsets):
         part = table[table["model"] == model].set_index("level").reindex(levels)
         x = np.arange(len(levels)) + off
-        ax.errorbar(x, part["mae_mw"], yerr=[part["mae_mw"] - part["mae_lo"], part["mae_hi"] - part["mae_mw"]], fmt="o", color=COLOR[model], markersize=4.5, linewidth=1.2, capsize=2.5, label=model)
-    ax.set_xticks(np.arange(len(levels)), [wrap_label(v) for v in levels], fontsize=8)
+        ax.errorbar(x, part["mae_mw"], yerr=[part["mae_mw"] - part["mae_lo"], part["mae_hi"] - part["mae_mw"]], fmt="o", color=COLOR[model], markersize=4, linewidth=1.1, capsize=2.2, label=model)
+    ax.set_xticks(np.arange(len(levels)), [wrap_label(v) for v in levels])
 
 
 def fig_groups():
     g = pd.read_csv(R / "group_errors.csv")
     models = ["XGBoost D", "SARIMAX D"]
-    fig, axes = plt.subplots(2, 3, figsize=(11.4, 6.0))
-    for row, period in enumerate(("validation", "held-out before change")):
+    demand = ["low demand", "middle demand", "high demand"]
+    fig, axes = plt.subplots(3, 2, figsize=(PS.W, 6.0), sharey="row")
+    for col, period in enumerate(("validation", "held-out before change")):
         t = g[(g["period"] == period) & g["model"].isin(models)]
-        _dots(axes[row, 0], t[t["group"] == "day_type"], S.DAY_ORDER, models, (-0.09, 0.09))
-        _dots(axes[row, 1], t[t["group"] == "demand_band"], ["low demand", "middle demand", "high demand"], models, (-0.09, 0.09))
+        _dots(axes[0, col], t[t["group"] == "day_type"], S.DAY_ORDER, models, (-0.09, 0.09))
+        axes[0, col].set_xticks(np.arange(len(S.DAY_ORDER)), [{"day next to a holiday": "next to\nholiday"}.get(v, wrap_label(v)) for v in S.DAY_ORDER], fontsize=7.5)
+        _dots(axes[1, col], t[t["group"] == "demand_band"], demand, models, (-0.09, 0.09))
         for model, off in zip(models, (-0.09, 0.09)):
-            part = t[(t["group"] == "demand_band") & (t["model"] == model)].set_index("level").reindex(["low demand", "middle demand", "high demand"])
-            axes[row, 2].errorbar(np.arange(3) + off, part["bias_mw"], yerr=[part["bias_mw"] - part["bias_lo"], part["bias_hi"] - part["bias_mw"]], fmt="o", color=COLOR[model], markersize=4.5, linewidth=1.2, capsize=2.5)
-        axes[row, 2].axhline(0, color=PS.MUTED, linewidth=0.9)
-        axes[row, 2].set_xticks(np.arange(3), ["low\ndemand", "middle\ndemand", "high\ndemand"], fontsize=8)
-        axes[row, 0].set_ylabel(f"{PERIOD_LABEL[period]}\nMAE (MW)", fontsize=8)
-        axes[row, 1].set_ylabel("MAE (MW)", fontsize=8)
-        axes[row, 2].set_ylabel("Mean signed error (MW)", fontsize=8)
-    axes[0, 0].set_title("A  By day type")
-    axes[0, 1].set_title("B  By demand band: error size")
-    axes[0, 2].set_title("C  By demand band: direction")
-    axes[0, 0].legend(fontsize=7)
+            part = t[(t["group"] == "demand_band") & (t["model"] == model)].set_index("level").reindex(demand)
+            axes[2, col].errorbar(np.arange(3) + off, part["bias_mw"], yerr=[part["bias_mw"] - part["bias_lo"], part["bias_hi"] - part["bias_mw"]], fmt="o", color=COLOR[model], markersize=4, linewidth=1.1, capsize=2.2)
+        axes[2, col].axhline(0, color=PS.MUTED, linewidth=0.9)
+        axes[2, col].set_xticks(np.arange(3), ["low\ndemand", "middle\ndemand", "high\ndemand"])
+        axes[0, col].set_title("Validation folds" if period == "validation" else "Held-out, before 1 April 2023", loc="left")
+    for row, (letter, label) in enumerate((("A", "MAE (MW)"), ("B", "MAE (MW)"), ("C", "Mean signed error (MW)"))):
+        axes[row, 0].set_ylabel(label)
+        axes[row, 0].text(-0.27, 1.04, letter, transform=axes[row, 0].transAxes, fontsize=10, fontweight="bold", va="bottom")
+    handles, labels = axes[0, 0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2)
     fig.tight_layout()
     fig.savefig(FIG / "fig5_day_type_and_demand.png")
     plt.close(fig)
@@ -209,26 +212,29 @@ def fig_weather():
 def fig_generalization():
     g = pd.read_csv(R / "generalization_by_group.csv")
     order = ["training", "validation", "held-out before change", "held-out after change"]
-    colors = {"training": PS.GREY, "validation": PS.BLUE, "held-out before change": PS.AQUA, "held-out after change": PS.ORANGE}
-    fig, axes = plt.subplots(1, 3, figsize=(11.4, 3.7))
-    for ax, (group, levels, title) in zip(axes, (("daypart", list(S.DAYPARTS), "A  By part of the day"), ("day_type", S.DAY_ORDER, "B  By day type"), ("demand_band", ["low demand", "middle demand", "high demand"], "C  By demand band"))):
+    names = {"training": "Training data", "validation": "Validation folds", "held-out before change": "Held-out, before 1 April 2023", "held-out after change": "Held-out, from 1 April 2023"}
+    colors = {"training": PS.GREY, "validation": PS.VIOLET, "held-out before change": PS.BLUE, "held-out after change": PS.ORANGE}
+    fig, axes = plt.subplots(2, 2, figsize=(PS.W, 4.8))
+    specs = (("daypart", list(S.DAYPARTS), "A  By part of the day"), ("day_type", S.DAY_ORDER, "B  By day type"), ("demand_band", ["low demand", "middle demand", "high demand"], "C  By demand band"))
+    for ax, (group, levels, title) in zip(axes.flat, specs):
         t = g[(g["model"] == "XGBoost D") & (g["group"] == group)]
-        for i, period in enumerate(order):
+        for period in order:
             p = t[t["period"] == period].set_index("level").reindex(levels)
-            ax.plot(np.arange(len(levels)), p["mae_mw"], color=colors[period], marker="o", markersize=3.5, label=period.capitalize())
-        ax.set_xticks(np.arange(len(levels)), [wrap_label(v) for v in levels], fontsize=7.5)
-        ax.set_title(title)
-        ax.set_ylabel("XGBoost D, MAE (MW)")
-    handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper center", ncol=4, fontsize=8, frameon=False)
-    fig.tight_layout(rect=(0, 0, 1, 0.93))
+            ax.plot(np.arange(len(levels)), p["mae_mw"], color=colors[period], marker="o", markersize=3.5, linewidth=1.3, label=names[period])
+        ax.set_xticks(np.arange(len(levels)), [{"day next to a holiday": "next to\nholiday"}.get(v, wrap_label(v)) for v in levels], fontsize=7.5)
+        ax.set_title(title, loc="left")
+        ax.set_ylabel("MAE of XGBoost D (MW)")
+    handles, labels = axes[0, 0].get_legend_handles_labels()
+    axes[1, 1].axis("off")
+    axes[1, 1].legend(handles, labels, loc="center")
+    fig.tight_layout()
     fig.savefig(FIG / "fig7_generalization_by_group.png")
     plt.close(fig)
 
 
 def fig_mitigation():
     m = pd.read_csv(R / "mitigation_scores.csv")
-    fig, axes = plt.subplots(1, 2, figsize=(11.2, 3.7), gridspec_kw={"width_ratios": [1.5, 1]})
+    fig, axes = plt.subplots(2, 1, figsize=(PS.W, 5.4), gridspec_kw={"height_ratios": [1.45, 1]})
     ax = axes[0]
     models = ["XGBoost D", "Random Forest D", "Polynomial LR D", "Linear Regression D", "XGBoost C", "SARIMAX D"]
     y = 0
@@ -238,20 +244,20 @@ def fig_mitigation():
             p = m[(m["model"] == model) & (m["period"] == period)].set_index("mitigation")
             before, after = p.loc["none", "mae_mw"], p.loc["rolling same-hour bias correction", "mae_mw"]
             ax.hlines(y, min(before, after), max(before, after), color="#d9d8d2", linewidth=2, zorder=1)
-            ax.scatter(before, y, s=38, facecolor="white", edgecolor=color, linewidth=1.4, zorder=3)
-            ax.scatter(after, y, s=38, color=color, zorder=3)
+            ax.scatter(before, y, s=30, facecolor="white", edgecolor=color, linewidth=1.3, zorder=3)
+            ax.scatter(after, y, s=30, color=color, zorder=3)
             y += 1
         ticks.append(y - 1.5)
         labels.append(model)
         y += 0.6
-    ax.set_yticks(ticks, labels, fontsize=8.5)
+    ax.set_yticks(ticks, labels)
     ax.set_xlabel("MAE (MW)")
-    ax.set_title("A  Rolling same-hour bias correction")
-    ax.scatter([], [], s=38, facecolor="white", edgecolor=PS.MUTED, label="Without correction")
-    ax.scatter([], [], s=38, color=PS.MUTED, label="With correction")
-    ax.scatter([], [], s=38, color=PS.BLUE, label="Before 1 April 2023")
-    ax.scatter([], [], s=38, color=PS.ORANGE, label="From 1 April 2023")
-    ax.legend(fontsize=7, loc="lower right")
+    ax.set_title("A  Rolling same-hour bias correction", loc="left")
+    ax.scatter([], [], s=30, facecolor="white", edgecolor=PS.MUTED, label="Without correction")
+    ax.scatter([], [], s=30, color=PS.MUTED, label="With correction")
+    ax.scatter([], [], s=30, color=PS.BLUE, label="Before 1 April 2023")
+    ax.scatter([], [], s=30, color=PS.ORANGE, label="From 1 April 2023")
+    fig.legend(*ax.get_legend_handles_labels(), loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=4, columnspacing=1.0, handletextpad=0.3)
     ax = axes[1]
     g = pd.read_csv(R / "mitigation_groups.csv")
     t = g[(g["model"] == "XGBoost D") & (g["group"] == "day_type") & (g["level"] == "public holiday")]
@@ -260,17 +266,44 @@ def fig_mitigation():
         p = t[t["mitigation"] == mit].set_index("period").reindex(S.PERIODS)
         ax.bar(x + off, p["mae_mw"], width=0.24, color=color, label=name)
     days = t[t["mitigation"] == "none"].set_index("period").reindex(S.PERIODS)["n_days"].astype(int)
-    ax.set_xticks(x, [f"Validation\n({days.iloc[0]} days)", f"Before change\n({days.iloc[1]} days)", f"After change\n({days.iloc[2]} days)"], fontsize=8)
+    ax.set_xticks(x, [f"Validation\n({days.iloc[0]} days)", f"Before the change\n({days.iloc[1]} days)", f"After the change\n({days.iloc[2]} days)"])
     ax.set_ylabel("MAE on public holidays (MW)")
-    ax.set_title("B  Holiday indicator")
-    ax.legend(fontsize=7)
+    ax.set_title("B  Holiday indicator", loc="left")
+    ax.legend(loc="upper left")
     fig.tight_layout()
     fig.savefig(FIG / "fig8_mitigation.png")
     plt.close(fig)
 
 
+def fig_predicted_vs_actual():
+    """Forecast against actual hourly load on the held-out year, before and from 1 April 2023 (error pattern on the test set).
+    XGBoost D is shown as the mean over its five seeds, as in the error analysis; points below the diagonal are under-forecasts."""
+    errors = errors_for(["XGBoost D", "SARIMAX D"])
+    held = errors[errors["period"].isin(["held-out before change", "held-out after change"])]
+    lo, hi = 5.0, 18.5
+    fig, axes = plt.subplots(1, 2, figsize=(PS.W, 3.2), sharex=True, sharey=True)
+    for ax, model, letter in zip(axes, ("XGBoost D", "SARIMAX D"), "AB"):
+        for period, color, name in (("held-out before change", PS.BLUE, "Before 1 April 2023"), ("held-out after change", PS.ORANGE, "From 1 April 2023")):
+            p = held[(held["model"] == model) & (held["period"] == period)]
+            mae = p["abs_error"].mean()   # mean over seeds of the absolute error, as in the reported scores
+            ax.scatter(p[C.TARGET] / 1000, p["forecast"] / 1000, s=1.2, color=color, alpha=0.35, linewidths=0, rasterized=True, label=f"{name}: MAE {mae:,.0f} MW")
+        ax.plot([lo, hi], [lo, hi], color=PS.INK, linewidth=0.9)
+        ax.set_xlim(lo, hi)
+        ax.set_ylim(lo, hi)
+        ax.set_aspect("equal")
+        ax.set_title(f"{letter}  {model}" + (" (mean of five seeds)" if model.startswith("XGBoost") else ""), loc="left")
+        ax.set_xlabel("Actual load (GW)")
+        leg = ax.legend(loc="upper left", markerscale=6, handletextpad=0.3, fontsize=7.5)
+        for handle in leg.legend_handles:
+            handle.set_alpha(1)
+    axes[0].set_ylabel("Forecast (GW)")
+    fig.tight_layout()
+    fig.savefig(FIG / "fig9_predicted_vs_actual.png")
+    plt.close(fig)
+
+
 def main():
-    PS.apply()
+    PS.apply_thesis()
     FIG.mkdir(parents=True, exist_ok=True)
     fig_residuals()
     fig_features()
@@ -280,6 +313,7 @@ def main():
     fig_weather()
     fig_generalization()
     fig_mitigation()
+    fig_predicted_vs_actual()
 
 
 if __name__ == "__main__":

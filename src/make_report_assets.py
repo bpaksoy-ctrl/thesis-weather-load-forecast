@@ -20,14 +20,14 @@ DISPLAY = {"XGBoost": XGB}
 
 
 def flowchart():
-    PS.apply()
+    PS.apply_thesis()
     fig, ax = PS.plt.subplots(figsize=(11.5, 4.1))
     ax.set_xlim(0, 100)
     ax.set_ylim(0, 38)
     ax.axis("off")
     columns = [
         (2, 16, "1  Sources", ["ENTSO-E NL load (UTC)", "HARMONIE reforecast", "KNMI De Bilt obs", "OPSD (time-base check)"], PS.GREY),
-        (21, 16, "2  Corrected table", ["UTC → local clock", "Audits: time base,\ntarget break, HARMONIE", "1,070 full days", "Sets A/B/C/D, lags, origin"], PS.BLUE),
+        (21, 16, "2  Corrected table", ["UTC \u2192 local clock", "Audits: time base,\ntarget break, HARMONIE", "1,070 full days", "Sets A/B/C/D, lags, origin"], PS.BLUE),
         (40, 19, "3  Development\n(pre-test folds only)", ["Naive, LR, Polynomial LR", f"RF, {XGB} (tuned on D)", "SARIMA/SARIMAX (CSS)", "5 seeds for RF and XGBoost"], PS.AQUA),
         (62, 16, "4  Freeze", ["Selection by mean-fold\nMAE (ties: RMSE)", "Hyperparameters, orders", "Hash manifest of data\nand protocol"], PS.YELLOW),
         (81, 17, "5  Held-out year", ["Refit on 713 days", "357 days, once", "Full year +\npre/post 1 Apr 2023", "Paired effects, CIs"], PS.ORANGE),
@@ -50,13 +50,13 @@ def _model_label(row):
 
 
 def validation_figures():
-    PS.apply()
+    PS.apply_thesis()
     FIG.mkdir(parents=True, exist_ok=True)
     s = pd.read_csv(VAL / "model_summary.csv")
     s = s[~s["info_set"].astype(str).str.contains("mean")]
     fam = s[s["family"].isin(FAMILY_ORDER)]
     # Figure: mean-fold validation MAE by family and set
-    fig, ax = PS.plt.subplots(figsize=(9.2, 3.7))
+    fig, ax = PS.plt.subplots(figsize=(PS.W, 3.0))
     width = 0.2
     x = np.arange(len(FAMILY_ORDER))
     naive = s[s["family"] == "Weekly naive"]["mean_fold_mae_mw"].iloc[0]
@@ -69,12 +69,11 @@ def validation_figures():
             errs.append(g["sd_fold_mae_mw"].iloc[0] if len(g) else np.nan)
         ax.bar(x + (k - 1.5) * width, vals, width, yerr=errs, color=PS.SET_COLOR[info], label=f"Set {info}", capsize=2, error_kw=dict(lw=0.7, ecolor=PS.MUTED))
     ax.axhline(naive, color=PS.GREY, lw=1.1, ls="--")
-    ax.text(len(FAMILY_ORDER) - 0.42, naive + 10, "Weekly naive", fontsize=7.5, color=PS.MUTED, ha="right")
+    ax.text(len(FAMILY_ORDER) - 0.42, naive + 10, "Weekly naive", fontsize=8, color=PS.MUTED, ha="right")
     ax.set_xticks(x, [DISPLAY.get(f, f) for f in FAMILY_ORDER])
     ax.set_ylabel("Mean-fold validation MAE (MW)")
     ax.set_ylim(0, max(naive, fam["mean_fold_mae_mw"].max()) * 1.32)
-    ax.legend(ncol=4, loc="upper center", fontsize=7.5)
-    ax.set_title("Validation accuracy by model family and information set (bars: mean over folds, whiskers: SD across folds)")
+    ax.legend(ncol=4, loc="upper center")
     fig.tight_layout()
     fig.savefig(FIG / "validation_mae_by_family.png")
     PS.plt.close(fig)
@@ -95,7 +94,7 @@ def validation_figures():
 
     # Figure: RQ2 contrasts forest
     c = pd.read_csv(VAL / "pairwise_contrasts.csv")
-    _forest([("Validation", c[c["kind"] == "RQ2 info set"])], "RQ2 on the validation folds: paired daily MAE gain of the candidate information set", FIG / "rq2_validation_forest.png")
+    _forest([("Validation folds", c[c["kind"] == "RQ2 info set"])], FIG / "rq2_validation_forest.png")
 
     # Figure: tuning
     t = pd.read_csv(S4 / "tuning_summary.csv")
@@ -113,53 +112,54 @@ def validation_figures():
     PS.plt.close(fig)
 
 
-def _forest(rows, title, path, figsize=(11.2, 3.4)):
-    """`rows` is a list of (label, table) drawn as one row of four panels each; family positions are fixed across panels."""
+def _forest(rows, path, height=4.3):
+    """Paired daily MAE gain of each step in weather information, one panel per step and family positions fixed across panels.
+    `rows` is a list of (label, table); with two tables the first is drawn open and blue, the second filled and orange."""
     pair_order = ["A \u2192 B", "A \u2192 C", "B \u2192 C", "C \u2192 D"]
+    pair_title = {"A \u2192 B": "A \u2192 B: + observed temperature", "A \u2192 C": "A \u2192 C: + temperature forecast",
+                  "B \u2192 C": "B \u2192 C: observation \u2192 forecast", "C \u2192 D": "C \u2192 D: + humidity and radiation"}
     fam_pos = {f: len(FAMILY_ORDER) - 1 - i for i, f in enumerate(FAMILY_ORDER)}
-    n_rows = len(rows)
-    fig, axes = PS.plt.subplots(n_rows, 4, figsize=(figsize[0], figsize[1] * n_rows), sharey=True, sharex=True, squeeze=False)
-    for i, (row_label, table) in enumerate(rows):
+    fig, axes = PS.plt.subplots(2, 2, figsize=(PS.W, height), sharey=True, sharex=True)
+    styles = [dict(offset=0.0, color=PS.BLUE, mfc=PS.BLUE)] if len(rows) == 1 else [dict(offset=0.16, color=PS.BLUE, mfc="white"), dict(offset=-0.16, color=PS.ORANGE, mfc=PS.ORANGE)]
+    for (row_label, table), st in zip(rows, styles):
         t = table.copy()
         t["pair"] = t["reference"].str.split().str[-1] + " \u2192 " + t["candidate"].str.split().str[-1]
-        for ax, pair in zip(axes[i], pair_order):
+        for ax, pair in zip(axes.flat, pair_order):
             g = t[t["pair"] == pair]
-            y = g["contrast_family"].map(fam_pos).to_numpy()
-            ax.errorbar(g["mean_diff_mw"], y, xerr=[g["mean_diff_mw"] - g["ci95_low_mw"], g["ci95_high_mw"] - g["mean_diff_mw"]], fmt="o", color=PS.BLUE, ms=4.5, lw=1.2, capsize=2.5)
-            ax.axvline(0, color=PS.MUTED, lw=0.9)
-            if i == 0:
-                ax.set_title(pair)
-            ax.set_yticks(list(fam_pos.values()), [DISPLAY.get(f, f) for f in fam_pos], fontsize=8)
-            ax.set_ylim(-0.6, len(FAMILY_ORDER) - 0.4)
-            if i == n_rows - 1:
-                ax.set_xlabel("Gain of candidate set (MW)")
-        if n_rows > 1:
-            axes[i][0].set_ylabel(row_label, fontsize=9, fontweight="bold")
-    fig.suptitle(title, fontsize=10, fontweight="bold", x=0.02, ha="left")
+            y = g["contrast_family"].map(fam_pos).to_numpy() + st["offset"]
+            ax.errorbar(g["mean_diff_mw"], y, xerr=[g["mean_diff_mw"] - g["ci95_low_mw"], g["ci95_high_mw"] - g["mean_diff_mw"]], fmt="o", color=st["color"],
+                        mfc=st["mfc"], mec=st["color"], ms=4, lw=1.1, capsize=2, label=row_label if pair == pair_order[0] else None)
+    for ax, pair in zip(axes.flat, pair_order):
+        ax.axvline(0, color=PS.MUTED, lw=0.9)
+        ax.set_title(pair_title[pair], loc="left")
+        ax.set_yticks(list(fam_pos.values()), [DISPLAY.get(f, f) for f in fam_pos])
+        ax.set_ylim(-0.6, len(FAMILY_ORDER) - 0.4)
+    fig.supxlabel("Gain of the richer information set (MW); positive: the richer set is better", fontsize=8.5)
+    if len(rows) > 1:
+        fig.legend(*axes[0, 0].get_legend_handles_labels(), loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=len(rows))
     fig.tight_layout()
     fig.savefig(path)
     PS.plt.close(fig)
 
 
 def test_figures():
-    PS.apply()
+    PS.apply_thesis()
     FIG.mkdir(parents=True, exist_ok=True)
     s = pd.read_csv(TEST / "test_scores.csv")
     primary = s[~s["model"].str.contains("B-mean")]
     # Dot chart: full year, pre and post break by model
     full = primary[primary["period"] == "full held-out year"].sort_values("mae_mw")
-    periods = {"Full held-out year": "full held-out year", "Pre-break (Oct-Mar)": "pre-break (Oct 2022-Mar 2023)", "Post-break (Apr-Sep)": "post-break (Apr-Sep 2023)"}
-    colors = {"Full held-out year": PS.BLUE, "Pre-break (Oct-Mar)": PS.AQUA, "Post-break (Apr-Sep)": PS.ORANGE}
-    fig, ax = PS.plt.subplots(figsize=(8.8, 5.2))
+    periods = {"Full held-out year": "full held-out year", "Before 1 April 2023": "pre-break (Oct 2022-Mar 2023)", "From 1 April 2023": "post-break (Apr-Sep 2023)"}
+    colors = {"Full held-out year": PS.INK, "Before 1 April 2023": PS.BLUE, "From 1 April 2023": PS.ORANGE}
+    fig, ax = PS.plt.subplots(figsize=(PS.W, 4.9))
     models = full["model"].tolist()
     y = np.arange(len(models))[::-1]
     for name, period in periods.items():
         g = primary[primary["period"] == period].set_index("model").reindex(models)
-        ax.plot(g["mae_mw"], y, "o", color=colors[name], label=name, ms=5)
-    ax.set_yticks(y, [m.replace("XGBoost", XGB) for m in models], fontsize=8)
-    ax.set_xlabel("MAE (MW), one-time held-out year")
-    ax.set_title("Held-out accuracy by model and period")
-    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.09), ncol=3, frameon=False)
+        ax.plot(g["mae_mw"], y, "o", color=colors[name], label=name, ms=4 if name.startswith("Full") else 4.5, mfc="white" if name.startswith("Full") else colors[name])
+    ax.set_yticks(y, [m.replace("XGBoost", XGB) for m in models], fontsize=7.5)
+    ax.set_xlabel("MAE on the held-out year (MW)")
+    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3, frameon=False)
     fig.tight_layout()
     fig.savefig(FIG / "test_mae_by_period.png")
     PS.plt.close(fig)
@@ -179,8 +179,8 @@ def test_figures():
     # RQ2 forest on full held-out year + post/pre periods
     c = pd.read_csv(TEST / "test_pairwise_contrasts.csv")
     rq2 = c[c["kind"] == "RQ2 info set"]
-    _forest([("All 357 days", rq2[rq2["period"] == "full held-out year"])], "RQ2 on the full held-out year: paired daily MAE gain of the candidate information set", FIG / "rq2_test_forest_full.png")
-    _forest([("Before 1 Apr 2023", rq2[rq2["period"].str.startswith("pre-break")]), ("From 1 Apr 2023", rq2[rq2["period"].str.startswith("post-break")])], "RQ2 before and after the target break (held-out year)", FIG / "rq2_test_forest_pre_post.png", figsize=(11.2, 3.0))
+    _forest([("All 357 days", rq2[rq2["period"] == "full held-out year"])], FIG / "rq2_test_forest_full.png")
+    _forest([("Before 1 April 2023", rq2[rq2["period"].str.startswith("pre-break")]), ("From 1 April 2023", rq2[rq2["period"].str.startswith("post-break")])], FIG / "rq2_test_forest_pre_post.png", height=4.5)
 
 
 def main(which="all"):

@@ -54,7 +54,7 @@ def single_break_scan(t: pd.DataFrame) -> pd.DataFrame:
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     FIG.mkdir(parents=True, exist_ok=True)
-    PS.apply()
+    PS.apply_thesis()
     t = daily_table()
     weekdays = t[t["dow"] < 5].copy()
     weekdays["ym"] = weekdays.index.strftime("%Y-%m")
@@ -92,16 +92,17 @@ def main():
     }
     (OUT / "target_break_summary.json").write_text(json.dumps(summary, indent=2))
 
-    fig, axes = PS.plt.subplots(1, 2, figsize=(11.2, 3.4))
+    fig, axes = PS.plt.subplots(2, 1, figsize=(PS.W, 4.9))
     ax = axes[0]
     x = pd.to_datetime(monthly["ym"] + "-01")
     ax.plot(x, monthly["midday_minus_night_mw"], color=PS.BLUE, marker="o", ms=2.5, lw=1.2)
     ax.axhline(0, color=PS.MUTED, lw=0.8)
     ax.axvspan(pd.Timestamp("2022-10-01"), pd.Timestamp("2023-09-30"), color=PS.YELLOW, alpha=0.15, lw=0)
     ax.axvline(pd.Timestamp("2023-04-01"), color=PS.RED, lw=1.2, ls="--")
-    ax.set(title="A. Midday minus night load, weekdays, by month", ylabel="MW")
-    ax.text(pd.Timestamp("2022-10-08"), ax.get_ylim()[1] * 0.93, "held-out year", fontsize=7, color=PS.MUTED)
-    ax.text(pd.Timestamp("2023-04-12"), -900, "break\n~1 Apr 2023", fontsize=7, color=PS.RED)
+    ax.set_title("A  Weekday midday minus night load, by month", loc="left")
+    ax.set_ylabel("MW")
+    ax.text(pd.Timestamp("2022-09-20"), ax.get_ylim()[1] * 0.93, "held-out year", fontsize=7.5, color=PS.MUTED, ha="right")
+    ax.text(pd.Timestamp("2023-04-12"), -900, "change\n~1 Apr 2023", fontsize=7.5, color=PS.RED)
     ax = axes[1]
     width = 0.38
     types = list(by_day_type["day_type"].unique())
@@ -111,8 +112,10 @@ def main():
         ax.bar(np.arange(len(yrs)) + (i - 0.5) * width, g["midday_minus_night_mw"], width, color=color, label=dtype)
     ax.axhline(0, color=PS.MUTED, lw=0.8)
     ax.set_xticks(np.arange(len(yrs)), yrs)
-    ax.set(title="B. Mid-Apr to mid-Sep: cloudy vs sunny days", ylabel="Midday minus night load (MW)")
-    ax.legend(loc="upper left", fontsize=7.5)
+    ax.set_title("B  Mid-April to mid-September: cloudy and sunny days", loc="left")
+    ax.set_ylabel("Midday minus night (MW)")
+    ax.set_ylim(top=ax.get_ylim()[1] * 1.3)
+    ax.legend(loc="upper left", ncol=2)
     fig.tight_layout()
     fig.savefig(FIG / "target_break.png")
     print(json.dumps(summary, indent=2))

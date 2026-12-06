@@ -545,8 +545,8 @@ def stage_report(engine: str = "real"):
     pd.DataFrame(rq2).to_csv(OUT / "rq2_c_to_d_by_variant.csv", index=False, float_format="%.1f")
 
     # Figure. (A) MAE before and after the change for the XGBoost variants and SARIMAX D; (B) monthly MAE over the held-out year.
-    PS.apply()
-    fig, axes = plt.subplots(1, 2, figsize=(10.6, 4.0), gridspec_kw={"width_ratios": [1.05, 1]})
+    PS.apply_thesis()
+    fig, axes = plt.subplots(2, 1, figsize=(PS.W, 5.6))
     ax = axes[0]
     shown = [v for v in VARIANTS if v[2].startswith("XGBoost") or v[2] == "SARIMAX D"]
     names = ["D, protocol", "D+, recent\nload", "D, monthly\nrefits", "D~, anchored", "SARIMAX D"]
@@ -556,12 +556,12 @@ def stage_report(engine: str = "real"):
         row = summary[summary["variant"] == label].iloc[0]
         ax.bar(i - 0.19, row["before_mae_mw"], width=0.36, color="white", edgecolor=colour, linewidth=1.3, label="before 1 April 2023" if i == 0 else None)
         ax.bar(i + 0.19, row["after_mae_mw"], width=0.36, color=colour, edgecolor=colour, linewidth=1.3, label="from 1 April 2023" if i == 0 else None)
-        ax.text(i + 0.19, row["after_mae_mw"] + 12, f"{row['after_bias_mw']:+.0f}", ha="center", va="bottom", fontsize=7, color=PS.MUTED)
-    ax.set_xticks(xs, names, fontsize=8)
+        ax.text(i + 0.19, row["after_mae_mw"] + 12, f"{row['after_bias_mw']:+.0f}", ha="center", va="bottom", fontsize=7.5, color=PS.MUTED)
+    ax.set_xticks(xs, names)
     ax.set_ylabel("Held-out MAE (MW)")
     ax.set_title("A  XGBoost variants and SARIMAX D", loc="left")
-    ax.set_ylim(0, 900)
-    ax.legend(loc="upper center", ncol=2, fontsize=7)
+    ax.set_ylim(0, 1000)
+    ax.legend(loc="upper center", ncol=2)
     ax = axes[1]
     test = pd.read_csv(TEST_DIR / "test_predictions.csv")
     monthly = pd.read_csv(OUT / "monthly_predictions.csv")
@@ -574,11 +574,12 @@ def stage_report(engine: str = "real"):
         ax.plot(np.arange(len(series)), series.to_numpy(), linestyle=style, color=colour, marker=marker, markersize=3.5, linewidth=1.6, label=label)
     months = lines[0][1].index
     ax.axvline(5.5, color=PS.MUTED, linewidth=0.9)
-    ax.text(5.6, 0.98, "1 April 2023", transform=ax.get_xaxis_transform(), fontsize=7, color=PS.MUTED, va="top")
-    ax.set_xticks(np.arange(len(months)), [pd.Period(m).strftime("%b") for m in months], fontsize=7)
+    ax.text(5.6, 0.02, "1 April 2023", transform=ax.get_xaxis_transform(), fontsize=7.5, color=PS.MUTED, va="bottom")
+    ax.set_xticks(np.arange(len(months)), [pd.Period(m).strftime("%b") for m in months])
     ax.set_ylabel("MAE (MW)")
     ax.set_title("B  Monthly MAE over the held-out year", loc="left")
-    ax.legend(loc="upper left", fontsize=7)
+    ax.set_ylim(top=ax.get_ylim()[1] * 1.22)
+    ax.legend(loc="upper left", ncol=2)
     fig.tight_layout()
     fig_dir = C.FIGURES / "robustness"
     fig_dir.mkdir(parents=True, exist_ok=True)

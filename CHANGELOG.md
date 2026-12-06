@@ -3,6 +3,23 @@
 Dates are in 2026. Git history starts on 9 November with a snapshot of the project as delivered after Sprint 5 (tag `sprint5-delivered`);
 the earlier history is summarised from the sprint reports.
 
+## Thesis V2.8, 6 December: figures for the thesis layout
+
+The DSS thesis guidelines ask for figure text that stays readable at the text width and for panels stacked rather than side by
+side. Only the drawing changed; no number changed.
+
+* `src/plot_style.py`: `apply_thesis()` draws figures at about the text width of the thesis (6.2 in) with 8 to 8.5 pt text. The
+  original `apply()` is unchanged and still draws the audit figures that are not in the thesis.
+* The figure code of `eda`, `audit_target_break`, `make_report_assets`, `break_investigation`, `post_break_refit`,
+  `sprint5_figures`, `sprint6_figures` and the report stages of `robustness` and `new_test_2026` uses it: panels are stacked or
+  arranged two by two, figure titles are gone (the thesis captions describe the figures), "pre-break" and "post-break" read
+  "Before 1 April 2023" and "From 1 April 2023", and the RQ2 forest plots show both periods in one panel per step.
+* New figure `figures/sprint5/fig9_predicted_vs_actual.png` (`sprint5_figures.fig_predicted_vs_actual`): forecast against actual
+  hourly load on the held-out year, before and from 1 April 2023, for XGBoost D (mean of its five seeds) and SARIMAX D.
+* Check: after rerunning these nine stages in the development tree, all 594 result and data files (CSV, JSON, TeX, TXT, MD) were
+  byte-identical to the frozen ones, and a second run reproduced all 36 figures byte for byte. The figure comparisons recorded
+  in `docs/REPRODUCIBILITY.md` for 11, 14 and 16 November refer to the earlier rendering.
+
 ## Thesis V2.7, 6 December: licence
 
 * `LICENSE`: the code is released under the MIT licence; the data keep their own licences (README, `data/README.md`).

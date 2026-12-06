@@ -125,6 +125,15 @@ percentage points (humidity) and 0 J/m2 (radiation), no GRIB header problems. KN
 from `KNMI_API_KEY` and never printed or written. Results: `results/verification/harmonie_reproduction_check.csv` and
 `harmonie_reproduction_summary.json`.
 
+## Figures redrawn for the thesis layout, 6 December 2026
+
+For thesis V2.8 the figures were redrawn at the text width of the thesis (`plot_style.apply_thesis`, see the changelog) and one
+figure was added (`figures/sprint5/fig9_predicted_vs_actual.png`). The nine stages that draw them (eda, audit-break,
+report-assets, break, post-break-refit, sprint5-figures, sprint6-figures, robust-report, newtest-report) were rerun in the
+development tree with `PYTHONHASHSEED=0`. All 594 result and data files were byte-identical to the frozen ones before and after
+the reruns, and a second run of the stages reproduced all 36 figures byte for byte. The byte-identical figure comparisons in the
+sections above were made with the earlier rendering.
+
 ## What is not covered
 
 * The extraction of the HARMONIE forecasts from the KNMI archive (GRIB files) needs a KNMI API key (the anonymous key that KNMI

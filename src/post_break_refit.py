@@ -141,14 +141,14 @@ def main():
     profiles = pd.DataFrame({"2022": p22, "2023": p23})
     profiles.to_csv(OUT / "sunny_weekday_profile.csv", float_format="%.1f")
 
-    PS.apply()
-    fig, axes = plt.subplots(1, 2, figsize=(10.2, 3.7), gridspec_kw={"width_ratios": [1, 1.25]})
+    PS.apply_thesis()
+    fig, axes = plt.subplots(2, 1, figsize=(PS.W, 5.6))
     ax = axes[0]
     ax.plot(profiles.index, profiles["2022"] / 1000, color=PS.BLUE, marker="o", markersize=2.5, label=f"2022 ({n22} days)")
     ax.plot(profiles.index, profiles["2023"] / 1000, color=PS.ORANGE, marker="o", markersize=2.5, label=f"2023 ({n23} days)")
     ax.set_xlabel("Hour (local)")
     ax.set_ylabel("Mean published load (GW)")
-    ax.set_title("A  Sunny weekdays, mid-April to mid-September")
+    ax.set_title("A  Sunny weekdays, mid-April to mid-September", loc="left")
     ax.legend(loc="lower right")
     ax = axes[1]
     picks = ["Linear Regression C", "Linear Regression D", "Polynomial LR D", "Random Forest D", "XGBoost C", "XGBoost D"]
@@ -160,11 +160,11 @@ def main():
     ax.scatter(t[refit_col], y_pos, color=PS.AQUA, label="Refit on data after the change", zorder=3, s=42, edgecolor="white", linewidth=0.8)
     sarimax = float(table[(table["model"] == "SARIMAX D")]["mae_mw"].iloc[0])
     ax.axvline(sarimax, color=PS.VIOLET, linewidth=1.2, linestyle="--")
-    ax.text(sarimax + 5, len(picks) - 0.42, f"SARIMAX D {sarimax:.0f}", color=PS.VIOLET, fontsize=8, ha="left")
+    ax.text(sarimax + 5, len(picks) - 0.42, f"SARIMAX D {sarimax:.0f}", color=PS.VIOLET, fontsize=7.5, ha="left")
     ax.set_yticks(y_pos, picks)
     ax.set_ylim(-0.6, len(picks) - 0.2)
     ax.set_xlabel("MAE, June to September 2023 (MW)")
-    ax.set_title("B  Tabular models trained on the old and the new series")
+    ax.set_title("B  Tabular models trained on the old and the new series", loc="left")
     ax.legend(loc="upper right", bbox_to_anchor=(1.0, 0.93))
     fig.tight_layout()
     fig.savefig(FIG / "fig17_post_break.png")

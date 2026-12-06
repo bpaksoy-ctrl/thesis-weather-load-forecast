@@ -462,8 +462,8 @@ def figure():
     sc = pd.read_csv(OUT / "scores_713.csv").set_index("model")
     after = heldout_after_change()
     pred = pd.read_csv(OUT / "predictions_713.csv")
-    PS.apply()
-    fig, axes = plt.subplots(1, 2, figsize=(10.6, 4.0), gridspec_kw={"width_ratios": [1.05, 1]})
+    PS.apply_thesis()
+    fig, axes = plt.subplots(2, 1, figsize=(PS.W, 5.6))
     ax = axes[0]
     shown = [("XGBoost D", "XGBoost D,\nprotocol"), ("XGBoost D+", "XGBoost D+,\nrecent load"), ("XGBoost D~", "XGBoost D~,\nanchored"),
              ("SARIMAX D", "SARIMAX D"), ("Weekly naive", "Weekly\nnaive")]
@@ -471,12 +471,12 @@ def figure():
         colour = PS.FAMILY_COLOR["SARIMA/SARIMAX"] if model.startswith("SARIMAX") else PS.FAMILY_COLOR["XGBoost"] if model.startswith("XGBoost") else PS.MUTED
         ax.bar(i - 0.19, after[model], width=0.36, color="white", edgecolor=colour, linewidth=1.3, label="April to September 2023" if i == 0 else None)
         ax.bar(i + 0.19, sc.loc[model, "mae_mw"], width=0.36, color=colour, edgecolor=colour, linewidth=1.3, label="February to June 2026" if i == 0 else None)
-        ax.text(i + 0.19, sc.loc[model, "mae_mw"] + 12, f"{sc.loc[model, 'bias_mw']:+.0f}", ha="center", va="bottom", fontsize=7, color=PS.MUTED)
-    ax.set_xticks(np.arange(len(shown)), [s[1] for s in shown], fontsize=8)
+        ax.text(i + 0.19, sc.loc[model, "mae_mw"] + 12, f"{sc.loc[model, 'bias_mw']:+.0f}", ha="center", va="bottom", fontsize=7.5, color=PS.MUTED)
+    ax.set_xticks(np.arange(len(shown)), [s[1] for s in shown])
     ax.set_ylabel("MAE (MW)")
     ax.set_title("A  After the change and on unseen data", loc="left")
-    ax.set_ylim(0, max(900, 1.15 * max(sc.loc[[m for m, _ in shown], "mae_mw"].max(), max(after.values()))))
-    ax.legend(loc="upper center", ncol=2, fontsize=7)
+    ax.set_ylim(0, max(900, 1.3 * max(sc.loc[[m for m, _ in shown], "mae_mw"].max(), max(after.values()))))
+    ax.legend(loc="upper center", ncol=2)
     ax = axes[1]
     mm = monthly(pred, ["XGBoost D", "XGBoost D~", "SARIMAX D", "Weekly naive"])
     styles = {"XGBoost D": (PS.FAMILY_COLOR["XGBoost"], (0, (4, 2)), "o"), "XGBoost D~": (PS.FAMILY_COLOR["XGBoost"], (0, (1, 1.5)), "^"),
@@ -484,10 +484,11 @@ def figure():
     for model, row in mm.iterrows():
         colour, style, marker = styles[model]
         ax.plot(np.arange(len(row)), row.to_numpy(), linestyle=style, color=colour, marker=marker, markersize=3.5, linewidth=1.6, label=model)
-    ax.set_xticks(np.arange(len(mm.columns)), [pd.Period(m).strftime("%b") for m in mm.columns], fontsize=7)
+    ax.set_xticks(np.arange(len(mm.columns)), [pd.Period(m).strftime("%b") for m in mm.columns])
     ax.set_ylabel("MAE (MW)")
     ax.set_title("B  Monthly MAE, February to June 2026", loc="left")
-    ax.legend(loc="upper left", fontsize=7)
+    ax.set_ylim(top=ax.get_ylim()[1] * 1.2)
+    ax.legend(loc="upper left", ncol=2)
     fig.tight_layout()
     fig_dir = C.FIGURES / "new_test_2026"
     fig_dir.mkdir(parents=True, exist_ok=True)

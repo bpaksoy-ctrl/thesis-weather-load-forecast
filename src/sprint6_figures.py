@@ -64,8 +64,8 @@ def fig_pfi():
     s = s[(s["method"] == "marginal") & (s["unit_type"] == "feature")].set_index(["model", "unit"])
     rows = rows_with_headers(GROUPS)
     top = s["max_fold_mw"].max()
-    fig, axes = plt.subplots(1, 4, figsize=(12.6, 4.1), sharey=True, sharex=True)
-    for ax, model in zip(axes, MODELS):
+    fig, axes = plt.subplots(2, 2, figsize=(PS.W, 5.9), sharey=True, sharex=True)
+    for ax, model in zip(axes.flat, MODELS):
         for y, (_, member) in enumerate(rows):
             if member is None:
                 continue
@@ -78,10 +78,9 @@ def fig_pfi():
             ax.text(max(r["max_fold_mw"], r["mean_importance_mw"], 0) + top * 0.02, y, mw(r["mean_importance_mw"]), va="center", fontsize=7, color=PS.INK)
         ax.axvline(0, color=PS.MUTED, linewidth=0.8)
         ax.set_title(model, loc="left")
-        ax.set_xlabel("Increase in MAE when permuted (MW)")
-        ax.set_xlim(min(-20, s["min_fold_mw"].min() * 1.1), top * 1.18)
+        ax.set_xlim(min(-20, s["min_fold_mw"].min() * 1.1), top * 1.2)
         style_rows(ax, rows)
-    fig.suptitle("Permutation importance on the four validation folds (bar: mean; line: range of the fold means)", x=0.01, ha="left", fontsize=10, fontweight="bold")
+    fig.supxlabel("Increase in MAE when the input is permuted (MW)", fontsize=8.5)
     fig.tight_layout()
     fig.savefig(FIG / "fig1_pfi_validation.png")
     plt.close(fig)
@@ -95,8 +94,8 @@ def fig_marginal_vs_conditional():
     for group, members in groups.items():
         rows.append((group, None))
         rows += [("All three together" if m == group else LABEL[m], m) for m in members]
-    fig, axes = plt.subplots(1, 4, figsize=(12.6, 3.9), sharey=True)
-    for ax, model in zip(axes, MODELS):
+    fig, axes = plt.subplots(2, 2, figsize=(PS.W, 5.2), sharey=True)
+    for ax, model in zip(axes.flat, MODELS):
         part = s[s["model"] == model].set_index(["method", "unit"])
         for y, (_, member) in enumerate(rows):
             if member is None:
@@ -107,17 +106,17 @@ def fig_marginal_vs_conditional():
             m = part.loc[("marginal", member), "mean_importance_mw"]
             c = part.loc[("conditional", member), "mean_importance_mw"]
             ax.plot([m, c], [y, y], color="#c9c8c2", linewidth=2, zorder=1)
-            ax.scatter([m], [y], s=34, facecolor="white", edgecolor=COLOR[model], linewidth=1.6, zorder=3)
-            ax.scatter([c], [y], s=34, color=COLOR[model], edgecolor="white", linewidth=1.0, zorder=4)
+            ax.scatter([m], [y], s=26, facecolor="white", edgecolor=COLOR[model], linewidth=1.4, zorder=3)
+            ax.scatter([c], [y], s=26, color=COLOR[model], edgecolor="white", linewidth=0.8, zorder=4)
         ax.axvline(0, color=PS.MUTED, linewidth=0.8)
         ax.set_title(model, loc="left")
-        ax.set_xlabel("Increase in MAE (MW)")
         style_rows(ax, rows)
+    for ax in axes[1]:
+        ax.set_xlabel("Increase in MAE (MW)")
     handles = [plt.Line2D([], [], marker="o", linestyle="", markerfacecolor="white", markeredgecolor=PS.INK, label="marginal: permuted across all hours of the fold"),
                plt.Line2D([], [], marker="o", linestyle="", color=PS.INK, label="conditional: swapped between days of the same month and weekday")]
-    fig.legend(handles=handles, loc="lower center", ncol=2, bbox_to_anchor=(0.5, -0.03))
-    fig.suptitle("How much of the importance survives when the hour, weekday and season pattern is kept (validation folds; own scale per panel)", x=0.01, ha="left", fontsize=10, fontweight="bold")
-    fig.tight_layout(rect=(0, 0.05, 1, 1))
+    fig.legend(handles=handles, loc="lower center", ncol=1, bbox_to_anchor=(0.5, 1.0))
+    fig.tight_layout()
     fig.savefig(FIG / "fig2_marginal_vs_conditional.png")
     plt.close(fig)
 
@@ -131,8 +130,8 @@ def fig_rank_stability():
     inputs = list(FEATURES)
     cmap = BLUES.reversed().copy()
     cmap.set_bad("white")
-    fig, axes = plt.subplots(1, 4, figsize=(12.6, 4.0), sharey=True)
-    for ax, model in zip(axes, MODELS):
+    fig, axes = plt.subplots(2, 2, figsize=(PS.W, 6.4), sharey=True)
+    for ax, model in zip(axes.flat, MODELS):
         part = w[w["model"] == model]
         rank = part.pivot(index="unit", columns="window", values="rank").reindex(index=inputs, columns=folds)
         value = part.pivot(index="unit", columns="window", values="importance_mw").reindex(index=inputs, columns=folds)
@@ -153,10 +152,9 @@ def fig_rank_stability():
         for spine in ax.spines.values():
             spine.set_visible(False)
         k = stab[(stab["comparison"] == "folds") & (stab["model"] == model) & (stab["method"] == "marginal")]
-        ax.set_title(model, loc="left", pad=15)
+        ax.set_title(model, loc="left", pad=14)
         if len(k):
-            ax.text(0, 1.01, f"Kendall's W over the folds = {k['kendall_w'].iloc[0]:.2f} ({n} inputs)", transform=ax.transAxes, fontsize=7.5, color=PS.MUTED, va="bottom")
-    fig.suptitle("Rank of each input in each validation fold, marginal permutation importance (darker = higher rank; number = increase in MAE, MW)", x=0.01, ha="left", fontsize=10, fontweight="bold")
+            ax.text(0, 1.01, f"Kendall's W = {k['kendall_w'].iloc[0]:.2f} ({n} inputs)", transform=ax.transAxes, fontsize=7, color=PS.MUTED, va="bottom")
     fig.tight_layout()
     fig.savefig(FIG / "fig3_rank_stability.png")
     plt.close(fig)
@@ -168,14 +166,14 @@ def fig_shap():
     val = rows[rows["period"] == "validation"]
     order = sorted(FEATURES, key=lambda f: val["shap_" + f].abs().mean())
     rng = np.random.default_rng(6)
-    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(12.6, 4.4), gridspec_kw={"width_ratios": [1.45, 1]})
+    fig, (ax, ax2) = plt.subplots(2, 1, figsize=(PS.W, 6.6), gridspec_kw={"height_ratios": [1.35, 1]})
     for y, f in enumerate(order):
         shap_values = val["shap_" + f].to_numpy()
         colour = val[f].rank(pct=True).to_numpy()
         hist, edges = np.histogram(shap_values, bins=80)
         density = hist[np.clip(np.searchsorted(edges, shap_values, side="right") - 1, 0, len(hist) - 1)] / hist.max()
         jitter = rng.uniform(-1, 1, len(shap_values)) * density * 0.38
-        ax.scatter(shap_values, y + jitter, c=colour, cmap=BLUES, s=1.6, linewidths=0, rasterized=True)
+        ax.scatter(shap_values, y + jitter, c=colour, cmap=BLUES, s=1.2, linewidths=0, rasterized=True)
         ax.text(1.0, y, mw(np.abs(shap_values).mean()), transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=7, color=PS.INK)
     ax.text(1.0, len(order) - 0.45, "mean |SHAP|", transform=ax.get_yaxis_transform(), ha="right", va="bottom", fontsize=7, color=PS.MUTED)
     ax.axvline(0, color=PS.MUTED, linewidth=0.8)
@@ -184,7 +182,7 @@ def fig_shap():
     ax.grid(axis="y", visible=False)
     ax.set_xlabel("SHAP value: contribution to the forecast (MW)")
     ax.set_title("A  TreeSHAP values of XGBoost D, validation folds (seed 42)", loc="left")
-    bar = fig.colorbar(plt.cm.ScalarMappable(cmap=BLUES), ax=ax, fraction=0.025, pad=0.01)
+    bar = fig.colorbar(plt.cm.ScalarMappable(cmap=BLUES), ax=ax, fraction=0.03, pad=0.01)
     bar.set_ticks([0, 1])
     bar.set_ticklabels(["low", "high"])
     bar.set_label("input value (rank within the folds)", fontsize=7)
@@ -194,15 +192,14 @@ def fig_shap():
     for f, colour in inputs:
         for period, style, _ in periods:
             part = rows[rows["period"] == period].groupby("hour")["shap_" + f].mean()
-            ax2.plot(part.index, part.to_numpy(), linestyle=style, color=colour, linewidth=1.6)
+            ax2.plot(part.index, part.to_numpy(), linestyle=style, color=colour, linewidth=1.5)
     ax2.axhline(0, color=PS.MUTED, linewidth=0.8)
     ax2.set_xticks(range(0, 24, 3))
     ax2.set_xlabel("Hour of day (local)")
     ax2.set_ylabel("Mean SHAP value (MW)")
     ax2.set_title("B  Mean contribution of two weather inputs by hour", loc="left")
-    colour_legend = ax2.legend(handles=[plt.Line2D([], [], color=c, linewidth=2, label=LABEL[f]) for f, c in inputs], fontsize=7, loc="lower left", bbox_to_anchor=(0.0, 0.0))
-    ax2.add_artist(colour_legend)
-    ax2.legend(handles=[plt.Line2D([], [], color=PS.MUTED, linestyle=st, linewidth=1.6, label=name) for _, st, name in periods], fontsize=7, loc="lower left", bbox_to_anchor=(0.0, 0.14))
+    handles = [plt.Line2D([], [], color=c, linewidth=2, label=LABEL[f]) for f, c in inputs] + [plt.Line2D([], [], color=PS.MUTED, linestyle=st, linewidth=1.5, label=name) for _, st, name in periods]
+    ax2.legend(handles=handles, fontsize=7.5, loc="upper center", bbox_to_anchor=(0.5, -0.2), ncol=3, columnspacing=1.2)
     fig.tight_layout()
     fig.savefig(FIG / "fig4_shap_xgboost.png")
     plt.close(fig)
@@ -212,21 +209,22 @@ def fig_ale():
     """First-order ALE of the three weather inputs, pooled over the validation folds (and seeds)."""
     curves = pd.read_csv(R / "ale_curves.csv")
     curves = curves[curves["scope"] == "all folds"]
-    fig, axes = plt.subplots(1, 3, figsize=(12.6, 3.7))
-    for ax, f in zip(axes, WEATHER):
+    fig, axes = plt.subplots(2, 2, figsize=(PS.W, 4.9))
+    for ax, f, letter in zip(axes.flat, WEATHER, "ABC"):
         name, scale = UNIT[f]
         for model in MODELS:
             c = curves[(curves["model"] == model) & (curves["feature"] == f)]
-            ax.plot(c["value"] * scale, c["ale_mw"], color=COLOR[model], linewidth=1.8, label=model)
+            ax.plot(c["value"] * scale, c["ale_mw"], color=COLOR[model], linewidth=1.5, label=model)
         edges = curves[(curves["model"] == MODELS[0]) & (curves["feature"] == f)]["value"].to_numpy() * scale
         ymin = ax.get_ylim()[0]
-        ax.plot(edges, np.full(len(edges), ymin), "|", color=PS.MUTED, markersize=6)
+        ax.plot(edges, np.full(len(edges), ymin), "|", color=PS.MUTED, markersize=5)
         ax.axhline(0, color=PS.MUTED, linewidth=0.8)
         ax.set_xlabel(name)
-        ax.set_ylabel("Effect on the forecast (MW, centred)")
-        ax.set_title(LABEL[f], loc="left")
-    axes[0].legend(fontsize=7)
-    fig.suptitle("Accumulated local effects of the weather inputs (validation folds; ticks at the bottom mark 5% quantiles of the data)", x=0.01, ha="left", fontsize=10, fontweight="bold")
+        ax.set_ylabel("Effect on the forecast (MW)")
+        ax.set_title(f"{letter}  {LABEL[f]}", loc="left")
+    handles, labels = axes[0, 0].get_legend_handles_labels()
+    axes[1, 1].axis("off")
+    axes[1, 1].legend(handles, labels, loc="center")
     fig.tight_layout()
     fig.savefig(FIG / "fig5_weather_ale.png")
     plt.close(fig)
@@ -239,8 +237,8 @@ def fig_heldout():
     s = _summary()
     s = s[(s["method"] == "marginal") & (s["unit_type"] == "feature")].set_index(["model", "unit"])
     rows = rows_with_headers(GROUPS)
-    fig, axes = plt.subplots(1, 4, figsize=(12.6, 4.2), sharey=True)
-    for ax, model in zip(axes, MODELS):
+    fig, axes = plt.subplots(2, 2, figsize=(PS.W, 6.0), sharey=True)
+    for ax, model in zip(axes.flat, MODELS):
         for y, (_, member) in enumerate(rows):
             if member is None:
                 continue
@@ -249,19 +247,18 @@ def fig_heldout():
                 continue
             before, after = held.loc[(model, member), ["before_importance_mw", "after_importance_mw"]]
             ax.plot([before, after], [y, y], color="#c9c8c2", linewidth=2, zorder=1)
-            ax.scatter([s.loc[(model, member), "mean_importance_mw"]], [y], marker="|", s=60, color=PS.MUTED, zorder=2)
-            ax.scatter([before], [y], s=34, facecolor="white", edgecolor=COLOR[model], linewidth=1.6, zorder=3)
-            ax.scatter([after], [y], s=40, marker="D", color=COLOR[model], edgecolor="white", linewidth=0.8, zorder=4)
+            ax.scatter([s.loc[(model, member), "mean_importance_mw"]], [y], marker="|", s=50, color=PS.MUTED, zorder=2)
+            ax.scatter([before], [y], s=26, facecolor="white", edgecolor=COLOR[model], linewidth=1.4, zorder=3)
+            ax.scatter([after], [y], s=30, marker="D", color=COLOR[model], edgecolor="white", linewidth=0.8, zorder=4)
         ax.axvline(0, color=PS.MUTED, linewidth=0.8)
         ax.set_title(model, loc="left")
-        ax.set_xlabel("Increase in MAE when permuted (MW)")
         style_rows(ax, rows)
+    fig.supxlabel("Increase in MAE when the input is permuted (MW)", fontsize=8.5)
     handles = [plt.Line2D([], [], marker="|", linestyle="", color=PS.MUTED, markersize=8, label="validation folds (mean)"),
                plt.Line2D([], [], marker="o", linestyle="", markerfacecolor="white", markeredgecolor=PS.INK, label="held-out, before 1 April 2023"),
                plt.Line2D([], [], marker="D", linestyle="", color=PS.INK, label="held-out, from 1 April 2023")]
-    fig.legend(handles=handles, loc="lower center", ncol=3, bbox_to_anchor=(0.5, -0.03))
-    fig.suptitle("Final models on the held-out year: a negative value means the forecast improves when the input is scrambled (own scale per panel)", x=0.01, ha="left", fontsize=10, fontweight="bold")
-    fig.tight_layout(rect=(0, 0.05, 1, 1))
+    fig.legend(handles=handles, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 1.0), columnspacing=1.0, handletextpad=0.3)
+    fig.tight_layout()
     fig.savefig(FIG / "fig6_heldout_before_after.png")
     plt.close(fig)
 
@@ -326,7 +323,7 @@ def fig_pipeline():
 
 
 def main():
-    PS.apply()
+    PS.apply_thesis()
     FIG.mkdir(parents=True, exist_ok=True)
     fig_pfi()
     fig_marginal_vs_conditional()

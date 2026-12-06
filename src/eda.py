@@ -36,7 +36,7 @@ def acf(values, max_lag):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     FIG.mkdir(parents=True, exist_ok=True)
-    PS.apply()
+    PS.apply_thesis()
     df = D.load_model_ready()
     pre = df[df["date"] < C.TEST_START]
     old = pd.read_csv(OLD_DATA, low_memory=False)
@@ -114,22 +114,27 @@ def main():
     (OUT / "eda_summary.json").write_text(json.dumps(summary, indent=2, default=float))
 
     # Figures
-    fig, axes = PS.plt.subplots(1, 3, figsize=(11.2, 3.3))
-    ax = axes[0]
+    fig = PS.plt.figure(figsize=(PS.W, 4.6))
+    gs = fig.add_gridspec(2, 2)
+    ax = fig.add_subplot(gs[0, :])
     ax.plot(range(24), new_h.values / 1000, color=PS.BLUE, marker="o", label="Corrected local clock")
-    ax.plot(range(24), old_h.values / 1000, color=PS.ORANGE, marker="o", label="Earlier labelling (UTC as local)")
-    ax.set(title="A. Mean weekday load by hour", xlabel="Local hour (pre-test)", ylabel="GW")
+    ax.plot(range(24), old_h.values / 1000, color=PS.ORANGE, marker="o", label="Earlier labelling (UTC read as local time)")
+    ax.set_title("A  Mean weekday load by hour", loc="left")
+    ax.set(xlabel="Local hour (pre-test days)", ylabel="Load (GW)")
     ax.set_xticks(range(0, 24, 3))
-    ax.legend(loc="upper left", fontsize=7)
-    ax = axes[1]
+    ax.set_ylim(top=ax.get_ylim()[1] + 0.9)
+    ax.legend(loc="upper center", ncol=2)
+    ax = fig.add_subplot(gs[1, 0])
     ax.plot(bins["temp_mid"], bins["mean"] / 1000, color=PS.BLUE, marker="o")
-    ax.set(title="B. Mean load by forecast temperature", xlabel="Forecast temperature, 2 °C bins, pre-test (°C)", ylabel="GW")
-    ax = axes[2]
+    ax.set_title("B  Mean load by forecast temperature", loc="left")
+    ax.set(xlabel="Forecast temperature, 2 \u00b0C bins (\u00b0C)", ylabel="Load (GW)")
+    ax = fig.add_subplot(gs[1, 1])
     ax.plot(range(337), a, color=PS.BLUE, lw=1.2)
-    for k, lab in ((24, "24h"), (168, "1 week"), (336, "2 weeks")):
+    for k, lab in ((24, "24 h"), (168, "1 week"), (336, "2 weeks")):
         ax.axvline(k, color=PS.GREY, lw=0.7, ls="--")
-        ax.text(k + 3, 0.03, lab, fontsize=7, color=PS.MUTED)
-    ax.set(title="C. Autocorrelation of hourly load", xlabel="Lag (hours, pre-test)", ylabel="ACF")
+        ax.text(k - 4, 0.03, lab, fontsize=7.5, color=PS.MUTED, ha="right")
+    ax.set_title("C  Autocorrelation of hourly load", loc="left")
+    ax.set(xlabel="Lag (hours)", ylabel="Autocorrelation")
     ax.set_ylim(-0.05, 1.02)
     fig.tight_layout()
     fig.savefig(FIG / "eda_core.png")

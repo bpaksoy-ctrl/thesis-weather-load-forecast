@@ -20,3 +20,16 @@ def apply():
         "xtick.color": MUTED, "ytick.color": MUTED, "text.color": INK, "legend.frameon": False, "legend.fontsize": 8, "lines.linewidth": 1.8, "lines.markersize": 4.5,
         "figure.facecolor": "white", "axes.facecolor": "white", "savefig.facecolor": "white",
     })
+
+
+# Thesis figures (V2.8): drawn at about the text width of the thesis (14.6 cm), so that 8-9 pt text stays 8-9 pt in print,
+# with panels stacked rather than side by side and no figure titles (the caption carries the description).
+W = 6.2
+
+
+def apply_thesis():
+    apply()
+    plt.rcParams.update({
+        "font.size": 8.5, "axes.titlesize": 8.5, "axes.labelsize": 8.5, "xtick.labelsize": 8, "ytick.labelsize": 8,
+        "legend.fontsize": 8, "lines.linewidth": 1.5, "lines.markersize": 4,
+    })
