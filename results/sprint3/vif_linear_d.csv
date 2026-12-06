@@ -1,0 +1,7 @@
+predictor,vif
+demand_lag_2d,2.018
+demand_lag_7d,4.595
+demand_lag_14d,4.158
+temperature_fcst_c,1.384
+relative_humidity_fcst_pct,1.706
+solar_radiation_fcst_j_m2,1.810

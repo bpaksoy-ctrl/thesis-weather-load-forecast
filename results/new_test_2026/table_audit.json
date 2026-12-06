@@ -1,0 +1,16 @@
+{
+  "days": 169,
+  "rows": 4056,
+  "first_day": "2026-01-09",
+  "last_day": "2026-06-30",
+  "scored_days": 146,
+  "dropped_days": [
+    "2026-03-29",
+    "2026-03-31",
+    "2026-04-05",
+    "2026-04-12"
+  ],
+  "lead_hour_min": 16,
+  "lead_hour_max": 40,
+  "sha256": "9d33c304f32fa46a79f9bf373d7518abe8d335bee3449294d682f5627887deaf"
+}

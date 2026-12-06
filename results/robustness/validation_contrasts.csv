@@ -1,0 +1,52 @@
+period,group,reference,candidate,ref_mae_mw,cand_mae_mw,mean_diff_mw,ci95_low_mw,ci95_high_mw,ci95_low_14d_mw,ci95_high_14d_mw,median_daily_diff_mw,win_rate_candidate_pct,cohens_dz,dm_stat,dm_p,n_days,fold_corrected_t,fold_corrected_t_p,dm_p_holm
+validation folds,RQ2 per-set tuned,Linear Regression A,Linear Regression B,599.2482,608.0163,-8.7680,-15.4265,-4.1196,-14.8246,-4.5648,-1.4361,48.4594,-0.1716,-2.8331,0.0049,357,-2.6132,0.0795,0.0341
+validation folds,RQ2 equal information,Linear Regression A+,Linear Regression B+,590.6102,594.1269,-3.5167,-6.7578,0.2344,-5.8197,0.6845,-0.4584,48.1793,-0.1224,-1.9807,0.0484,357,-2.3856,0.0971,0.1452
+validation folds,RQ2 per-set tuned,Linear Regression A,Linear Regression C,599.2482,619.6155,-20.3673,-43.2103,-9.1756,-44.4863,-12.7652,-2.7887,49.5798,-0.1493,-1.9021,0.0580,357,-0.8351,0.4649,0.2319
+validation folds,RQ2 equal information,Linear Regression A+,Linear Regression C+,590.6102,606.5961,-15.9859,-30.9181,-5.5814,-31.1010,-8.3709,0.6293,50.1401,-0.1367,-2.1971,0.0287,357,-0.9658,0.4054,0.1146
+validation folds,RQ2 per-set tuned,Linear Regression B,Linear Regression C,608.0163,619.6155,-11.5992,-30.5766,-2.2305,-31.3045,-6.1481,-1.0675,49.8599,-0.0992,-1.3184,0.1882,357,-0.5367,0.6287,0.3764
+validation folds,RQ2 equal information,Linear Regression B+,Linear Regression C+,594.1269,606.5961,-12.4692,-27.9651,-2.2953,-28.6068,-5.8624,0.6334,50.1401,-0.1116,-1.6863,0.0926,357,-0.7030,0.5327,0.1852
+validation folds,RQ2 per-set tuned,Linear Regression C,Linear Regression D,619.6155,528.8214,90.7941,67.4631,115.0122,68.7248,117.6414,88.9049,70.0280,0.4480,6.6143,0.0000,357,7.4392,0.0050,0.0000
+validation folds,RQ2 equal information,Linear Regression C+,Linear Regression D+,606.5961,505.8518,100.7443,76.2539,121.6373,77.6557,122.3399,87.1790,70.8683,0.4791,7.8180,0.0000,357,7.8982,0.0042,0.0000
+validation folds,value of recent load,Linear Regression A,Linear Regression A+,599.2482,590.6102,8.6380,-5.1438,14.0990,-6.0072,11.6106,6.2037,56.3025,0.0951,1.3876,0.1661,357,1.6020,0.2075,0.8647
+validation folds,value of recent load,Linear Regression B,Linear Regression B+,608.0163,594.1269,13.8894,1.1259,20.3569,1.0001,19.3052,4.5345,54.6218,0.1607,2.4160,0.0162,357,1.4735,0.2370,0.1661
+validation folds,value of recent load,Linear Regression C,Linear Regression C+,619.6155,606.5961,13.0194,3.1832,21.1954,2.7398,20.3932,3.3377,58.5434,0.1939,2.5649,0.0107,357,1.0401,0.3748,0.1395
+validation folds,value of recent load,Linear Regression D,Linear Regression D+,528.8214,505.8518,22.9695,4.5752,36.9355,1.5866,36.7399,9.0886,56.5826,0.2172,2.6125,0.0094,357,2.0330,0.1350,0.1312
+validation folds,against SARIMAX D,SARIMAX D,Linear Regression D+,487.6488,505.8518,-18.2030,-48.9990,0.4677,-53.1197,-8.1607,-32.1533,42.8571,-0.0755,-1.3946,0.1640,357,-4.4914,0.0206,0.4920
+validation folds,"against SARIMAX D, protocol inputs",SARIMAX D,Linear Regression D,487.6488,528.8214,-41.1725,-77.5540,-12.0264,-80.8295,-17.7911,-35.6435,43.9776,-0.1605,-2.5664,0.0107,357,-3.4308,0.0415,0.0427
+validation folds,RQ2 per-set tuned,Polynomial LR B,Polynomial LR C,605.3674,617.6117,-12.2443,-36.3425,1.9380,-37.3012,-2.3331,4.0316,50.7003,-0.0841,-1.0783,0.2816,357,-0.4118,0.7082,0.3764
+validation folds,RQ2 equal information,Polynomial LR B+,Polynomial LR C+,599.6766,607.1252,-7.4486,-25.7410,4.2733,-26.4479,-0.7060,2.4981,50.9804,-0.0588,-0.8591,0.3909,357,-0.3451,0.7528,0.3909
+validation folds,RQ2 per-set tuned,Polynomial LR C,Polynomial LR D,617.6117,491.5802,126.0314,106.1438,148.6760,107.8025,148.7564,110.3829,74.2297,0.6123,9.2543,0.0000,357,4.0499,0.0271,0.0000
+validation folds,RQ2 equal information,Polynomial LR C+,Polynomial LR D+,607.1252,482.4733,124.6519,102.9379,146.4900,103.8633,146.5998,117.8060,74.5098,0.5935,9.3764,0.0000,357,4.7166,0.0180,0.0000
+validation folds,value of recent load,Polynomial LR B,Polynomial LR B+,605.3674,599.6766,5.6908,-3.0974,9.8169,-2.7404,8.3663,0.8735,51.8207,0.0913,1.4916,0.1367,357,2.5448,0.0843,0.8647
+validation folds,value of recent load,Polynomial LR C,Polynomial LR C+,617.6117,607.1252,10.4865,1.9545,17.6002,1.4633,16.5616,3.5365,57.1429,0.1693,2.4418,0.0151,357,1.1887,0.3201,0.1661
+validation folds,value of recent load,Polynomial LR D,Polynomial LR D+,491.5802,482.4733,9.1069,-3.9212,18.5543,-5.8500,18.0989,7.3382,56.3025,0.1115,1.5042,0.1334,357,1.5527,0.2183,0.8647
+validation folds,against SARIMAX D,SARIMAX D,Polynomial LR D+,487.6488,482.4733,5.1755,-24.7274,24.1017,-27.9743,16.5295,-5.4508,48.4594,0.0241,0.4040,0.6864,357,0.2238,0.8373,1.0000
+validation folds,"against SARIMAX D, protocol inputs",SARIMAX D,Polynomial LR D,487.6488,491.5802,-3.9314,-34.6708,20.3712,-36.4712,13.5284,-17.2342,45.6583,-0.0148,-0.2484,0.8040,357,-0.2031,0.8521,0.8040
+validation folds,RQ2 per-set tuned,Random Forest A,Random Forest B,603.7651,617.7408,-13.9758,-24.2578,-2.2990,-22.6615,-1.9698,-5.4720,47.3389,-0.1373,-2.2877,0.0227,357,-1.4468,0.2438,0.1137
+validation folds,RQ2 equal information,Random Forest A+,Random Forest B+,585.6708,597.8156,-12.1448,-18.0895,-5.2431,-18.9158,-4.9828,-5.7826,42.8571,-0.1959,-3.3535,0.0009,357,-2.3356,0.1016,0.0053
+validation folds,RQ2 per-set tuned,Random Forest A,Random Forest C,603.7651,589.7122,14.0529,5.0497,19.9212,4.0104,20.9252,11.6343,60.7843,0.2375,3.5696,0.0004,357,2.4359,0.0928,0.0033
+validation folds,RQ2 equal information,Random Forest A+,Random Forest C+,585.6708,575.3104,10.3604,6.4180,13.1858,6.5317,12.9567,9.8806,63.5854,0.2895,5.6325,0.0000,357,3.3895,0.0428,0.0000
+validation folds,RQ2 per-set tuned,Random Forest B,Random Forest C,617.7408,589.7122,28.0287,14.6246,37.9704,13.8242,36.0859,16.8360,60.2241,0.2713,4.4246,0.0000,357,6.2535,0.0083,0.0001
+validation folds,RQ2 equal information,Random Forest B+,Random Forest C+,597.8156,575.3104,22.5052,14.4178,28.3964,14.3606,28.8828,13.6140,64.9860,0.3438,6.0539,0.0000,357,7.5932,0.0047,0.0000
+validation folds,RQ2 per-set tuned,Random Forest C,Random Forest D,589.7122,501.8881,87.8240,75.2317,106.4317,76.2707,105.9481,83.5012,77.3109,0.6082,8.8851,0.0000,357,3.8893,0.0301,0.0000
+validation folds,RQ2 equal information,Random Forest C+,Random Forest D+,575.3104,495.8453,79.4651,67.0175,97.1639,65.7503,97.1084,61.2941,76.4706,0.5975,8.7014,0.0000,357,4.1331,0.0257,0.0000
+validation folds,value of recent load,Random Forest A,Random Forest A+,603.7651,585.6708,18.0942,2.3876,28.2654,2.3874,29.3988,14.4949,57.1429,0.1557,2.3425,0.0197,357,1.6352,0.2005,0.1773
+validation folds,value of recent load,Random Forest B,Random Forest B+,617.7408,597.8156,19.9252,5.0358,27.4539,4.2999,26.2773,19.2803,63.3053,0.1960,2.7724,0.0059,357,1.5524,0.2184,0.0878
+validation folds,value of recent load,Random Forest C,Random Forest C+,589.7122,575.3104,14.4018,-1.1882,25.4683,-1.1058,26.8746,11.3068,56.8627,0.1277,1.8227,0.0692,357,1.2816,0.2901,0.5536
+validation folds,value of recent load,Random Forest D,Random Forest D+,501.8881,495.8453,6.0428,-8.3755,15.2525,-10.1752,16.4818,2.5292,52.1008,0.0636,0.7988,0.4249,357,0.5612,0.6139,0.8647
+validation folds,against SARIMAX D,SARIMAX D,Random Forest D+,487.6488,495.8453,-8.1965,-36.7412,14.5305,-34.4203,10.8261,-16.6563,47.3389,-0.0347,-0.6013,0.5480,357,-0.7199,0.5236,1.0000
+validation folds,"against SARIMAX D, protocol inputs",SARIMAX D,Random Forest D,487.6488,501.8881,-14.2393,-43.4686,13.8699,-42.2394,11.7910,-16.5730,46.2185,-0.0562,-0.8784,0.3803,357,-0.6445,0.5651,0.7606
+validation folds,RQ2 per-set tuned,XGBoost A,XGBoost B,604.6289,629.9238,-25.2949,-42.7197,-8.3065,-44.2687,-7.7429,-6.2487,46.7787,-0.1737,-2.5505,0.0112,357,-1.3100,0.2815,0.0670
+validation folds,RQ2 equal information,XGBoost A+,XGBoost B+,594.0291,607.1732,-13.1441,-23.3070,-3.1517,-24.9163,-3.3769,-7.4340,42.5770,-0.1407,-2.4471,0.0149,357,-1.8663,0.1588,0.0744
+validation folds,RQ2 per-set tuned,XGBoost A,XGBoost C,604.6289,591.6962,12.9327,0.2046,25.4641,-0.0749,24.2822,17.4193,57.7031,0.1125,1.7657,0.0783,357,0.8147,0.4749,0.2349
+validation folds,RQ2 equal information,XGBoost A+,XGBoost C+,594.0291,576.2590,17.7701,8.6891,25.4065,9.3004,24.5508,10.7087,58.2633,0.2457,4.1858,0.0000,357,5.9017,0.0097,0.0003
+validation folds,RQ2 per-set tuned,XGBoost B,XGBoost C,629.9238,591.6962,38.2276,20.0077,57.1180,19.3751,58.6107,23.5853,57.1429,0.2465,3.8819,0.0001,357,6.1240,0.0088,0.0011
+validation folds,RQ2 equal information,XGBoost B+,XGBoost C+,607.1732,576.2590,30.9142,17.2956,44.0987,17.3730,44.7958,24.9734,62.4650,0.2844,4.4446,0.0000,357,6.7593,0.0066,0.0001
+validation folds,RQ2 per-set tuned,XGBoost C,XGBoost D,591.6962,469.3988,122.2975,100.1725,145.4288,97.0019,147.1376,101.7904,76.1905,0.6135,9.2136,0.0000,357,6.5051,0.0074,0.0000
+validation folds,RQ2 equal information,XGBoost C+,XGBoost D+,576.2590,458.8537,117.4054,97.7007,141.7026,97.2200,144.6490,88.1603,75.9104,0.5904,9.0084,0.0000,357,5.1409,0.0143,0.0000
+validation folds,value of recent load,XGBoost A,XGBoost A+,604.6289,594.0291,10.5998,-12.1592,24.7549,-11.5447,25.7507,7.0914,51.8207,0.0659,1.0337,0.3020,357,0.8681,0.4492,0.8647
+validation folds,value of recent load,XGBoost B,XGBoost B+,629.9238,607.1732,22.7506,3.8798,33.3882,3.9692,31.5069,16.4368,55.1821,0.1619,2.5170,0.0123,357,1.2593,0.2970,0.1473
+validation folds,value of recent load,XGBoost C,XGBoost C+,591.6962,576.2590,15.4372,-6.1956,26.7930,-6.2633,27.9325,13.4421,54.0616,0.1016,1.5438,0.1235,357,1.2509,0.2997,0.8647
+validation folds,value of recent load,XGBoost D,XGBoost D+,469.3988,458.8537,10.5451,-6.4261,22.6578,-7.3247,25.7583,5.4516,51.2605,0.0850,1.1730,0.2416,357,0.6665,0.5527,0.8647
+validation folds,against SARIMAX D,SARIMAX D,XGBoost D+,487.6488,458.8537,28.7952,-3.3186,50.7760,-1.9962,49.4075,-0.5629,49.5798,0.1177,2.0484,0.0413,357,4.6037,0.0193,0.1650
+validation folds,"against SARIMAX D, protocol inputs",SARIMAX D,XGBoost D,487.6488,469.3988,18.2501,-14.8406,46.5387,-16.9509,43.2916,9.3922,52.1008,0.0731,1.1627,0.2457,357,0.8639,0.4512,0.7371

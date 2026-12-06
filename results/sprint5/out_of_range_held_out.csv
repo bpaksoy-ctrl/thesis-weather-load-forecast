@@ -1,0 +1,49 @@
+model,period,feature,pre_test_min,pre_test_max,n_hours,n_hours_outside,n_days_outside,mae_outside_mw,bias_outside_mw,mae_inside_mw
+Polynomial LR D,held-out after change,forecast temperature,-9.015,34.561,4344,0,0,,,676.674
+Polynomial LR D,held-out before change,forecast temperature,-9.015,34.561,4224,0,0,,,550.778
+Random Forest D,held-out after change,forecast temperature,-9.015,34.561,4344,0,0,,,695.141
+Random Forest D,held-out before change,forecast temperature,-9.015,34.561,4224,0,0,,,541.674
+SARIMAX D,held-out after change,forecast temperature,-9.015,34.561,4344,0,0,,,382.897
+SARIMAX D,held-out before change,forecast temperature,-9.015,34.561,4224,0,0,,,508.769
+XGBoost A,held-out after change,forecast temperature,-9.015,34.561,4344,0,0,,,452.307
+XGBoost A,held-out before change,forecast temperature,-9.015,34.561,4224,0,0,,,606.624
+XGBoost C,held-out after change,forecast temperature,-9.015,34.561,4344,0,0,,,454.642
+XGBoost C,held-out before change,forecast temperature,-9.015,34.561,4224,0,0,,,580.112
+XGBoost D,held-out after change,forecast temperature,-9.015,34.561,4344,0,0,,,732.906
+XGBoost D,held-out before change,forecast temperature,-9.015,34.561,4224,0,0,,,508.165
+Polynomial LR D,held-out after change,forecast humidity,23.919,99.991,4344,4,1,2624.155,-2624.155,674.879
+Polynomial LR D,held-out before change,forecast humidity,23.919,99.991,4224,2,1,224.309,224.309,550.932
+Random Forest D,held-out after change,forecast humidity,23.919,99.991,4344,4,1,2811.457,-2811.457,693.190
+Random Forest D,held-out before change,forecast humidity,23.919,99.991,4224,2,1,315.762,315.762,541.781
+SARIMAX D,held-out after change,forecast humidity,23.919,99.991,4344,4,1,498.495,-498.495,382.790
+SARIMAX D,held-out before change,forecast humidity,23.919,99.991,4224,2,1,27.031,-16.520,508.997
+XGBoost A,held-out after change,forecast humidity,23.919,99.991,4344,4,1,732.507,-732.507,452.049
+XGBoost A,held-out before change,forecast humidity,23.919,99.991,4224,2,1,188.116,188.116,606.823
+XGBoost C,held-out after change,forecast humidity,23.919,99.991,4344,4,1,508.532,-508.532,454.592
+XGBoost C,held-out before change,forecast humidity,23.919,99.991,4224,2,1,52.215,-36.702,580.362
+XGBoost D,held-out after change,forecast humidity,23.919,99.991,4344,4,1,2231.182,-2231.182,731.525
+XGBoost D,held-out before change,forecast humidity,23.919,99.991,4224,2,1,52.625,38.811,508.381
+Polynomial LR D,held-out after change,forecast radiation,0.000,3251113.000,4344,2,1,3314.343,-3314.343,675.459
+Polynomial LR D,held-out before change,forecast radiation,0.000,3251113.000,4224,0,0,,,550.778
+Random Forest D,held-out after change,forecast radiation,0.000,3251113.000,4344,2,1,2926.633,-2926.633,694.113
+Random Forest D,held-out before change,forecast radiation,0.000,3251113.000,4224,0,0,,,541.674
+SARIMAX D,held-out after change,forecast radiation,0.000,3251113.000,4344,2,1,566.227,-566.227,382.813
+SARIMAX D,held-out before change,forecast radiation,0.000,3251113.000,4224,0,0,,,508.769
+XGBoost A,held-out after change,forecast radiation,0.000,3251113.000,4344,2,1,828.566,-828.566,452.134
+XGBoost A,held-out before change,forecast radiation,0.000,3251113.000,4224,0,0,,,606.624
+XGBoost C,held-out after change,forecast radiation,0.000,3251113.000,4344,2,1,515.698,-515.698,454.614
+XGBoost C,held-out before change,forecast radiation,0.000,3251113.000,4224,0,0,,,580.112
+XGBoost D,held-out after change,forecast radiation,0.000,3251113.000,4344,2,1,2419.951,-2419.951,732.129
+XGBoost D,held-out before change,forecast radiation,0.000,3251113.000,4224,0,0,,,508.165
+Polynomial LR D,held-out after change,observed demand,5383.185,17749.410,4344,0,0,,,676.674
+Polynomial LR D,held-out before change,observed demand,5383.185,17749.410,4224,0,0,,,550.778
+Random Forest D,held-out after change,observed demand,5383.185,17749.410,4344,0,0,,,695.141
+Random Forest D,held-out before change,observed demand,5383.185,17749.410,4224,0,0,,,541.674
+SARIMAX D,held-out after change,observed demand,5383.185,17749.410,4344,0,0,,,382.897
+SARIMAX D,held-out before change,observed demand,5383.185,17749.410,4224,0,0,,,508.769
+XGBoost A,held-out after change,observed demand,5383.185,17749.410,4344,0,0,,,452.307
+XGBoost A,held-out before change,observed demand,5383.185,17749.410,4224,0,0,,,606.624
+XGBoost C,held-out after change,observed demand,5383.185,17749.410,4344,0,0,,,454.642
+XGBoost C,held-out before change,observed demand,5383.185,17749.410,4224,0,0,,,580.112
+XGBoost D,held-out after change,observed demand,5383.185,17749.410,4344,0,0,,,732.906
+XGBoost D,held-out before change,observed demand,5383.185,17749.410,4224,0,0,,,508.165

@@ -1,0 +1,337 @@
+model,period,group,level,n_days,mae_mw,bias_mw
+Polynomial LR D,held-out after change,daypart,evening 16-20,181,581.223,-354.826
+Polynomial LR D,held-out after change,daypart,late 21-23,181,345.579,-171.148
+Polynomial LR D,held-out after change,daypart,midday 11-15,181,1355.135,-1224.041
+Polynomial LR D,held-out after change,daypart,morning 06-10,181,671.076,-417.434
+Polynomial LR D,held-out after change,daypart,night 00-05,181,361.043,-128.248
+Polynomial LR D,held-out before change,daypart,evening 16-20,176,414.743,189.062
+Polynomial LR D,held-out before change,daypart,late 21-23,176,345.019,249.301
+Polynomial LR D,held-out before change,daypart,midday 11-15,176,960.029,545.342
+Polynomial LR D,held-out before change,daypart,morning 06-10,176,556.849,309.474
+Polynomial LR D,held-out before change,daypart,night 00-05,176,420.917,279.460
+Polynomial LR D,training,daypart,evening 16-20,713,396.629,0.000
+Polynomial LR D,training,daypart,late 21-23,713,267.209,0.000
+Polynomial LR D,training,daypart,midday 11-15,713,754.766,0.000
+Polynomial LR D,training,daypart,morning 06-10,713,498.053,0.000
+Polynomial LR D,training,daypart,night 00-05,713,316.289,0.000
+Polynomial LR D,validation,daypart,evening 16-20,357,427.202,77.870
+Polynomial LR D,validation,daypart,late 21-23,357,318.250,-47.867
+Polynomial LR D,validation,daypart,midday 11-15,357,805.288,200.781
+Polynomial LR D,validation,daypart,morning 06-10,357,512.163,105.278
+Polynomial LR D,validation,daypart,night 00-05,357,356.845,-26.180
+Random Forest D,held-out after change,daypart,evening 16-20,181,758.826,-622.696
+Random Forest D,held-out after change,daypart,late 21-23,181,303.534,-44.709
+Random Forest D,held-out after change,daypart,midday 11-15,181,1453.386,-1416.618
+Random Forest D,held-out after change,daypart,morning 06-10,181,666.624,-370.057
+Random Forest D,held-out after change,daypart,night 00-05,181,229.766,34.820
+Random Forest D,held-out before change,daypart,evening 16-20,176,452.283,73.629
+Random Forest D,held-out before change,daypart,late 21-23,176,318.088,56.358
+Random Forest D,held-out before change,daypart,midday 11-15,176,1027.524,283.023
+Random Forest D,held-out before change,daypart,morning 06-10,176,583.645,219.688
+Random Forest D,held-out before change,daypart,night 00-05,176,288.107,118.824
+Random Forest D,training,daypart,evening 16-20,713,293.714,-61.771
+Random Forest D,training,daypart,late 21-23,713,160.612,13.315
+Random Forest D,training,daypart,midday 11-15,713,469.726,-28.403
+Random Forest D,training,daypart,morning 06-10,713,322.820,62.411
+Random Forest D,training,daypart,night 00-05,713,124.933,16.041
+Random Forest D,validation,daypart,evening 16-20,357,467.145,25.096
+Random Forest D,validation,daypart,late 21-23,357,262.170,45.743
+Random Forest D,validation,daypart,midday 11-15,357,975.908,350.300
+Random Forest D,validation,daypart,morning 06-10,357,554.907,255.303
+Random Forest D,validation,daypart,night 00-05,357,214.581,65.393
+XGBoost C,held-out after change,daypart,evening 16-20,181,497.204,-242.643
+XGBoost C,held-out after change,daypart,late 21-23,181,366.978,-120.818
+XGBoost C,held-out after change,daypart,midday 11-15,181,597.099,-409.637
+XGBoost C,held-out after change,daypart,morning 06-10,181,541.416,-238.266
+XGBoost C,held-out after change,daypart,night 00-05,181,271.980,15.291
+XGBoost C,held-out before change,daypart,evening 16-20,176,445.244,13.654
+XGBoost C,held-out before change,daypart,late 21-23,176,290.849,23.762
+XGBoost C,held-out before change,daypart,midday 11-15,176,1212.400,7.931
+XGBoost C,held-out before change,daypart,morning 06-10,176,587.621,-50.743
+XGBoost C,held-out before change,daypart,night 00-05,176,303.968,130.423
+XGBoost C,training,daypart,evening 16-20,713,407.444,-30.476
+XGBoost C,training,daypart,late 21-23,713,247.039,-2.234
+XGBoost C,training,daypart,midday 11-15,713,792.282,-5.826
+XGBoost C,training,daypart,morning 06-10,713,484.470,1.398
+XGBoost C,training,daypart,night 00-05,713,204.184,29.960
+XGBoost C,validation,daypart,evening 16-20,357,548.139,9.233
+XGBoost C,validation,daypart,late 21-23,357,348.250,-47.190
+XGBoost C,validation,daypart,midday 11-15,357,1186.697,374.156
+XGBoost C,validation,daypart,morning 06-10,357,601.612,92.960
+XGBoost C,validation,daypart,night 00-05,357,269.719,34.551
+XGBoost D,held-out after change,daypart,evening 16-20,181,738.406,-595.584
+XGBoost D,held-out after change,daypart,late 21-23,181,301.269,-48.888
+XGBoost D,held-out after change,daypart,midday 11-15,181,1577.550,-1508.351
+XGBoost D,held-out after change,daypart,morning 06-10,181,739.902,-527.568
+XGBoost D,held-out after change,daypart,night 00-05,181,234.442,31.955
+XGBoost D,held-out before change,daypart,evening 16-20,176,419.605,110.863
+XGBoost D,held-out before change,daypart,late 21-23,176,290.679,7.397
+XGBoost D,held-out before change,daypart,midday 11-15,176,959.500,424.140
+XGBoost D,held-out before change,daypart,morning 06-10,176,551.522,188.678
+XGBoost D,held-out before change,daypart,night 00-05,176,278.465,117.596
+XGBoost D,training,daypart,evening 16-20,713,321.961,-24.421
+XGBoost D,training,daypart,late 21-23,713,216.377,3.578
+XGBoost D,training,daypart,midday 11-15,713,553.210,-23.961
+XGBoost D,training,daypart,morning 06-10,713,374.804,12.256
+XGBoost D,training,daypart,night 00-05,713,181.592,27.676
+XGBoost D,validation,daypart,evening 16-20,357,445.986,72.084
+XGBoost D,validation,daypart,late 21-23,357,275.640,-7.879
+XGBoost D,validation,daypart,midday 11-15,357,878.713,416.470
+XGBoost D,validation,daypart,morning 06-10,357,502.547,184.359
+XGBoost D,validation,daypart,night 00-05,357,220.157,46.992
+Polynomial LR D,held-out after change,day_type,Saturday,27,648.680,-427.670
+Polynomial LR D,held-out after change,day_type,Sunday,23,648.180,-474.324
+Polynomial LR D,held-out after change,day_type,day next to a holiday,8,888.467,-580.674
+Polynomial LR D,held-out after change,day_type,public holiday,7,761.797,173.278
+Polynomial LR D,held-out after change,day_type,working day,116,669.096,-509.169
+Polynomial LR D,held-out before change,day_type,Saturday,26,510.445,275.471
+Polynomial LR D,held-out before change,day_type,Sunday,20,517.180,246.189
+Polynomial LR D,held-out before change,day_type,day next to a holiday,2,939.967,910.727
+Polynomial LR D,held-out before change,day_type,public holiday,3,1442.775,1427.809
+Polynomial LR D,held-out before change,day_type,working day,125,536.907,302.924
+Polynomial LR D,training,day_type,Saturday,101,422.298,-26.216
+Polynomial LR D,training,day_type,Sunday,88,504.083,-10.214
+Polynomial LR D,training,day_type,day next to a holiday,23,584.577,256.798
+Polynomial LR D,training,day_type,public holiday,21,1056.822,865.167
+Polynomial LR D,training,day_type,working day,480,421.991,-42.767
+Polynomial LR D,validation,day_type,Saturday,50,478.785,13.412
+Polynomial LR D,validation,day_type,Sunday,43,579.396,4.466
+Polynomial LR D,validation,day_type,day next to a holiday,12,594.767,330.258
+Polynomial LR D,validation,day_type,public holiday,11,966.241,825.424
+Polynomial LR D,validation,day_type,working day,241,453.070,42.227
+Random Forest D,held-out after change,day_type,Saturday,27,503.815,-196.622
+Random Forest D,held-out after change,day_type,Sunday,23,499.707,-288.907
+Random Forest D,held-out after change,day_type,day next to a holiday,8,981.665,-675.280
+Random Forest D,held-out after change,day_type,public holiday,7,749.152,149.405
+Random Forest D,held-out after change,day_type,working day,116,755.404,-637.752
+Random Forest D,held-out before change,day_type,Saturday,26,555.384,265.953
+Random Forest D,held-out before change,day_type,Sunday,20,491.058,122.801
+Random Forest D,held-out before change,day_type,day next to a holiday,2,1027.901,634.225
+Random Forest D,held-out before change,day_type,public holiday,3,1714.627,1714.627
+Random Forest D,held-out before change,day_type,working day,125,510.990,94.540
+Random Forest D,training,day_type,Saturday,101,248.821,64.950
+Random Forest D,training,day_type,Sunday,88,255.123,75.924
+Random Forest D,training,day_type,day next to a holiday,23,356.022,149.573
+Random Forest D,training,day_type,public holiday,21,642.223,527.096
+Random Forest D,training,day_type,working day,480,268.087,-57.976
+Random Forest D,validation,day_type,Saturday,50,498.516,298.438
+Random Forest D,validation,day_type,Sunday,43,514.139,290.149
+Random Forest D,validation,day_type,day next to a holiday,12,629.729,508.894
+Random Forest D,validation,day_type,public holiday,11,1049.129,948.115
+Random Forest D,validation,day_type,working day,241,470.199,45.028
+XGBoost C,held-out after change,day_type,Saturday,27,417.494,-139.287
+XGBoost C,held-out after change,day_type,Sunday,23,362.974,-180.738
+XGBoost C,held-out after change,day_type,day next to a holiday,8,713.566,-359.312
+XGBoost C,held-out after change,day_type,public holiday,7,957.473,305.421
+XGBoost C,held-out after change,day_type,working day,116,433.264,-232.485
+XGBoost C,held-out before change,day_type,Saturday,26,508.568,32.018
+XGBoost C,held-out before change,day_type,Sunday,20,510.554,-68.730
+XGBoost C,held-out before change,day_type,day next to a holiday,2,1106.835,530.847
+XGBoost C,held-out before change,day_type,public holiday,3,1359.242,1359.102
+XGBoost C,held-out before change,day_type,working day,125,578.996,4.763
+XGBoost C,training,day_type,Saturday,101,379.643,-1.095
+XGBoost C,training,day_type,Sunday,88,387.079,16.550
+XGBoost C,training,day_type,day next to a holiday,23,508.923,212.701
+XGBoost C,training,day_type,public holiday,21,781.990,609.206
+XGBoost C,training,day_type,working day,480,433.443,-39.739
+XGBoost C,validation,day_type,Saturday,50,537.231,152.289
+XGBoost C,validation,day_type,Sunday,43,582.690,114.191
+XGBoost C,validation,day_type,day next to a holiday,12,705.090,404.425
+XGBoost C,validation,day_type,public holiday,11,1032.300,816.218
+XGBoost C,validation,day_type,working day,241,587.771,41.702
+XGBoost D,held-out after change,day_type,Saturday,27,556.080,-342.158
+XGBoost D,held-out after change,day_type,Sunday,23,592.206,-450.557
+XGBoost D,held-out after change,day_type,day next to a holiday,8,1070.128,-747.195
+XGBoost D,held-out after change,day_type,public holiday,7,779.523,4.646
+XGBoost D,held-out after change,day_type,working day,116,775.892,-632.273
+XGBoost D,held-out before change,day_type,Saturday,26,492.212,183.338
+XGBoost D,held-out before change,day_type,Sunday,20,450.158,96.730
+XGBoost D,held-out before change,day_type,day next to a holiday,2,950.622,519.588
+XGBoost D,held-out before change,day_type,public holiday,3,1460.079,1458.190
+XGBoost D,held-out before change,day_type,working day,125,490.839,158.054
+XGBoost D,training,day_type,Saturday,101,272.833,-0.388
+XGBoost D,training,day_type,Sunday,88,277.349,15.823
+XGBoost D,training,day_type,day next to a holiday,23,438.844,164.565
+XGBoost D,training,day_type,public holiday,21,772.891,641.995
+XGBoost D,training,day_type,working day,480,331.333,-39.030
+XGBoost D,validation,day_type,Saturday,50,395.938,165.178
+XGBoost D,validation,day_type,Sunday,43,444.513,183.316
+XGBoost D,validation,day_type,day next to a holiday,12,603.570,387.641
+XGBoost D,validation,day_type,public holiday,11,976.132,866.087
+XGBoost D,validation,day_type,working day,241,460.413,97.801
+Polynomial LR D,held-out after change,demand_band,high demand,138,946.592,-837.817
+Polynomial LR D,held-out after change,demand_band,low demand,170,438.711,-69.811
+Polynomial LR D,held-out after change,demand_band,middle demand,181,525.312,-317.764
+Polynomial LR D,held-out before change,demand_band,high demand,166,425.131,-6.234
+Polynomial LR D,held-out before change,demand_band,low demand,168,706.573,611.340
+Polynomial LR D,held-out before change,demand_band,middle demand,176,557.572,467.651
+Polynomial LR D,training,demand_band,high demand,565,446.680,-218.780
+Polynomial LR D,training,demand_band,low demand,600,512.287,192.343
+Polynomial LR D,training,demand_band,middle demand,713,409.359,26.437
+Polynomial LR D,validation,demand_band,high demand,273,431.563,-164.926
+Polynomial LR D,validation,demand_band,low demand,318,590.001,269.113
+Polynomial LR D,validation,demand_band,middle demand,357,428.024,39.014
+Random Forest D,held-out after change,demand_band,high demand,138,1118.967,-1073.490
+Random Forest D,held-out after change,demand_band,low demand,170,320.716,71.499
+Random Forest D,held-out after change,demand_band,middle demand,181,458.044,-223.531
+Random Forest D,held-out before change,demand_band,high demand,166,534.212,-152.357
+Random Forest D,held-out before change,demand_band,low demand,168,593.600,502.732
+Random Forest D,held-out before change,demand_band,middle demand,176,490.944,218.422
+Random Forest D,training,demand_band,high demand,565,319.849,-171.113
+Random Forest D,training,demand_band,low demand,600,276.353,173.648
+Random Forest D,training,demand_band,middle demand,713,236.639,-2.862
+Random Forest D,validation,demand_band,high demand,273,496.137,-226.509
+Random Forest D,validation,demand_band,low demand,318,609.721,517.901
+Random Forest D,validation,demand_band,middle demand,357,372.569,62.700
+XGBoost C,held-out after change,demand_band,high demand,138,603.592,-498.564
+XGBoost C,held-out after change,demand_band,low demand,170,322.011,129.928
+XGBoost C,held-out after change,demand_band,middle demand,181,372.085,-72.323
+XGBoost C,held-out before change,demand_band,high demand,166,633.449,-322.653
+XGBoost C,held-out before change,demand_band,low demand,168,576.553,449.562
+XGBoost C,held-out before change,demand_band,middle demand,176,502.247,68.428
+XGBoost C,training,demand_band,high demand,565,498.745,-256.777
+XGBoost C,training,demand_band,low demand,600,433.094,270.761
+XGBoost C,training,demand_band,middle demand,713,366.561,-14.167
+XGBoost C,validation,demand_band,high demand,273,609.594,-322.137
+XGBoost C,validation,demand_band,low demand,318,707.627,527.922
+XGBoost C,validation,demand_band,middle demand,357,445.907,-23.764
+XGBoost D,held-out after change,demand_band,high demand,138,1132.454,-1038.294
+XGBoost D,held-out after change,demand_band,low demand,170,367.407,-31.163
+XGBoost D,held-out after change,demand_band,middle demand,181,518.618,-330.526
+XGBoost D,held-out before change,demand_band,high demand,166,483.322,-77.073
+XGBoost D,held-out before change,demand_band,low demand,168,569.684,483.928
+XGBoost D,held-out before change,demand_band,middle demand,176,472.705,215.747
+XGBoost D,training,demand_band,high demand,565,367.404,-154.882
+XGBoost D,training,demand_band,low demand,600,334.696,166.717
+XGBoost D,training,demand_band,middle demand,713,296.470,-12.316
+XGBoost D,validation,demand_band,high demand,273,451.130,-164.204
+XGBoost D,validation,demand_band,low demand,318,575.310,469.846
+XGBoost D,validation,demand_band,middle demand,357,354.853,54.484
+Polynomial LR D,held-out after change,peak_hour,other hours,181,675.156,-466.102
+Polynomial LR D,held-out after change,peak_hour,top 10% demand,13,858.258,-858.258
+Polynomial LR D,held-out before change,peak_hour,other hours,176,568.132,387.377
+Polynomial LR D,held-out before change,peak_hour,top 10% demand,93,401.908,-272.321
+Polynomial LR D,training,peak_hour,other hours,713,453.768,44.867
+Polynomial LR D,training,peak_hour,top 10% demand,248,477.162,-403.589
+Polynomial LR D,validation,peak_hour,other hours,357,500.705,105.275
+Polynomial LR D,validation,peak_hour,top 10% demand,112,407.651,-321.633
+Random Forest D,held-out after change,peak_hour,other hours,181,690.105,-492.160
+Random Forest D,held-out after change,peak_hour,top 10% demand,13,1297.757,-1297.757
+Random Forest D,held-out before change,peak_hour,other hours,176,544.332,215.075
+Random Forest D,held-out before change,peak_hour,top 10% demand,93,518.872,-342.891
+Random Forest D,training,peak_hour,other hours,713,274.998,25.864
+Random Forest D,training,peak_hour,top 10% demand,248,301.145,-233.748
+Random Forest D,validation,peak_hour,other hours,357,507.532,200.839
+Random Forest D,validation,peak_hour,top 10% demand,112,452.517,-333.983
+XGBoost C,held-out after change,peak_hour,other hours,181,448.961,-188.988
+XGBoost C,held-out after change,peak_hour,top 10% demand,13,1134.537,-1132.816
+XGBoost C,held-out before change,peak_hour,other hours,176,582.001,76.353
+XGBoost C,held-out before change,peak_hour,top 10% demand,93,563.907,-372.403
+XGBoost C,training,peak_hour,other hours,713,430.523,34.669
+XGBoost C,training,peak_hour,top 10% demand,248,453.282,-312.467
+XGBoost C,validation,peak_hour,other hours,357,605.299,145.735
+XGBoost C,validation,peak_hour,top 10% demand,112,519.754,-348.214
+XGBoost D,held-out after change,peak_hour,other hours,181,731.468,-543.552
+XGBoost D,held-out after change,peak_hour,top 10% demand,13,905.057,-881.452
+XGBoost D,held-out before change,peak_hour,other hours,176,517.566,226.796
+XGBoost D,held-out before change,peak_hour,top 10% demand,93,427.526,-210.983
+XGBoost D,training,peak_hour,other hours,713,333.361,21.266
+XGBoost D,training,peak_hour,top 10% demand,248,328.317,-192.892
+XGBoost D,validation,peak_hour,other hours,357,476.367,186.623
+XGBoost D,validation,peak_hour,top 10% demand,112,406.420,-216.034
+Polynomial LR D,held-out after change,extreme_day,hot day,3,830.296,-822.088
+Polynomial LR D,held-out after change,extreme_day,normal day,178,674.084,-463.407
+Polynomial LR D,held-out before change,extreme_day,cold day,8,605.408,292.815
+Polynomial LR D,held-out before change,extreme_day,normal day,168,548.176,319.725
+Polynomial LR D,training,extreme_day,cold day,12,411.945,-14.640
+Polynomial LR D,training,extreme_day,hot day,8,472.876,-292.118
+Polynomial LR D,training,extreme_day,normal day,693,456.680,3.626
+Polynomial LR D,validation,extreme_day,cold day,2,383.714,323.535
+Polynomial LR D,validation,extreme_day,hot day,7,490.249,-256.824
+Polynomial LR D,validation,extreme_day,normal day,348,493.131,72.508
+Random Forest D,held-out after change,extreme_day,hot day,3,723.004,-688.623
+Random Forest D,held-out after change,extreme_day,normal day,178,694.671,-495.637
+Random Forest D,held-out before change,extreme_day,cold day,8,634.279,-165.267
+Random Forest D,held-out before change,extreme_day,normal day,168,537.264,172.159
+Random Forest D,training,extreme_day,cold day,12,270.998,-171.632
+Random Forest D,training,extreme_day,hot day,8,309.542,-171.119
+Random Forest D,training,extreme_day,normal day,693,277.360,4.835
+Random Forest D,validation,extreme_day,cold day,2,307.905,25.788
+Random Forest D,validation,extreme_day,hot day,7,473.426,-110.646
+Random Forest D,validation,extreme_day,normal day,348,504.366,159.508
+XGBoost C,held-out after change,extreme_day,hot day,3,388.180,-206.452
+XGBoost C,held-out after change,extreme_day,normal day,178,455.762,-196.647
+XGBoost C,held-out before change,extreme_day,cold day,8,708.568,41.208
+XGBoost C,held-out before change,extreme_day,normal day,168,573.995,28.944
+XGBoost C,training,extreme_day,cold day,12,408.168,92.564
+XGBoost C,training,extreme_day,hot day,8,403.780,-123.009
+XGBoost C,training,extreme_day,normal day,693,433.562,-0.246
+XGBoost C,validation,extreme_day,cold day,2,382.742,232.398
+XGBoost C,validation,extreme_day,hot day,7,615.513,-19.848
+XGBoost C,validation,extreme_day,normal day,348,598.599,103.679
+XGBoost D,held-out after change,extreme_day,hot day,3,644.571,-620.264
+XGBoost D,held-out after change,extreme_day,normal day,178,734.395,-545.106
+XGBoost D,held-out before change,extreme_day,cold day,8,577.022,-62.713
+XGBoost D,held-out before change,extreme_day,normal day,168,504.886,192.700
+XGBoost D,training,extreme_day,cold day,12,220.843,-55.913
+XGBoost D,training,extreme_day,hot day,8,274.020,-132.769
+XGBoost D,training,extreme_day,normal day,693,335.475,2.336
+XGBoost D,validation,extreme_day,cold day,2,323.596,138.755
+XGBoost D,validation,extreme_day,hot day,7,404.389,17.755
+XGBoost D,validation,extreme_day,normal day,348,472.336,153.703
+Polynomial LR D,held-out after change,season,autumn,30,609.347,-426.652
+Polynomial LR D,held-out after change,season,spring,59,755.540,-507.985
+Polynomial LR D,held-out after change,season,summer,92,648.051,-458.500
+Polynomial LR D,held-out before change,season,autumn,57,497.167,360.622
+Polynomial LR D,held-out before change,season,spring,29,705.107,449.742
+Polynomial LR D,held-out before change,season,winter,90,535.002,249.538
+Polynomial LR D,training,season,autumn,173,379.021,0.000
+Polynomial LR D,training,season,spring,176,530.554,0.000
+Polynomial LR D,training,season,summer,184,474.616,0.000
+Polynomial LR D,training,season,winter,180,438.489,0.000
+Polynomial LR D,validation,season,autumn,87,430.510,160.008
+Polynomial LR D,validation,season,spring,88,552.157,10.123
+Polynomial LR D,validation,season,summer,92,558.441,107.928
+Polynomial LR D,validation,season,winter,90,426.535,-7.321
+Random Forest D,held-out after change,season,autumn,30,745.985,-461.413
+Random Forest D,held-out after change,season,spring,59,763.282,-535.497
+Random Forest D,held-out after change,season,summer,92,634.862,-487.528
+Random Forest D,held-out before change,season,autumn,57,446.097,78.418
+Random Forest D,held-out before change,season,spring,29,701.054,402.578
+Random Forest D,held-out before change,season,winter,90,550.850,127.289
+Random Forest D,training,season,autumn,173,232.256,-53.321
+Random Forest D,training,season,spring,176,324.599,26.904
+Random Forest D,training,season,summer,184,288.585,8.912
+Random Forest D,training,season,winter,180,264.051,15.399
+Random Forest D,validation,season,autumn,87,413.016,13.549
+Random Forest D,validation,season,spring,88,599.465,285.821
+Random Forest D,validation,season,summer,92,569.142,248.761
+Random Forest D,validation,season,winter,90,426.697,61.876
+XGBoost C,held-out after change,season,autumn,30,438.879,-48.756
+XGBoost C,held-out after change,season,spring,59,658.516,-396.086
+XGBoost C,held-out after change,season,summer,92,329.037,-117.291
+XGBoost C,held-out before change,season,autumn,57,520.383,47.527
+XGBoost C,held-out before change,season,spring,29,692.556,48.709
+XGBoost C,held-out before change,season,winter,90,581.708,11.896
+XGBoost C,training,season,autumn,173,371.718,-14.786
+XGBoost C,training,season,spring,176,503.549,18.124
+XGBoost C,training,season,summer,184,454.551,-0.271
+XGBoost C,training,season,winter,180,400.096,-3.474
+XGBoost C,validation,season,autumn,87,479.439,74.836
+XGBoost C,validation,season,spring,88,753.182,166.965
+XGBoost C,validation,season,summer,92,663.829,215.330
+XGBoost C,validation,season,winter,90,492.478,-51.197
+XGBoost D,held-out after change,season,autumn,30,703.866,-407.085
+XGBoost D,held-out after change,season,spring,59,840.143,-647.331
+XGBoost D,held-out after change,season,summer,92,673.605,-527.007
+XGBoost D,held-out before change,season,autumn,57,428.605,204.223
+XGBoost D,held-out before change,season,spring,29,671.797,421.517
+XGBoost D,held-out before change,season,winter,90,505.827,88.969
+XGBoost D,training,season,autumn,173,277.513,-14.906
+XGBoost D,training,season,spring,176,386.006,7.431
+XGBoost D,training,season,summer,184,356.661,6.823
+XGBoost D,training,season,winter,180,309.745,-0.548
+XGBoost D,validation,season,autumn,87,393.481,142.743
+XGBoost D,validation,season,spring,88,538.901,191.363
+XGBoost D,validation,season,summer,92,551.642,293.402
+XGBoost D,validation,season,winter,90,393.819,-26.236

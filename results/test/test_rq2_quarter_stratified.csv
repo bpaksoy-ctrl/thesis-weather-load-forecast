@@ -1,0 +1,19 @@
+family,reference,candidate,mean_of_quarter_means_gain_mw,ci95_low_mw,ci95_high_mw
+Linear Regression,Linear Regression A,Linear Regression B,1.130,-1.820,4.452
+Linear Regression,Linear Regression A,Linear Regression C,-11.734,-36.976,5.675
+Linear Regression,Linear Regression B,Linear Regression C,-12.864,-37.685,3.890
+Linear Regression,Linear Regression C,Linear Regression D,-116.853,-156.771,-76.329
+Polynomial LR,Polynomial LR B,Polynomial LR C,-2.515,-28.634,14.442
+Polynomial LR,Polynomial LR C,Polynomial LR D,-79.661,-117.085,-42.875
+Random Forest,Random Forest A,Random Forest B,4.105,-6.896,16.834
+Random Forest,Random Forest A,Random Forest C,10.610,-0.173,19.646
+Random Forest,Random Forest B,Random Forest C,6.505,-5.225,15.035
+Random Forest,Random Forest C,Random Forest D,-98.926,-136.876,-61.645
+XGBoost,XGBoost A,XGBoost B,3.408,-10.901,21.101
+XGBoost,XGBoost A,XGBoost C,11.942,-4.218,26.069
+XGBoost,XGBoost B,XGBoost C,8.533,-13.737,23.742
+XGBoost,XGBoost C,XGBoost D,-103.289,-147.069,-60.385
+SARIMA/SARIMAX,SARIMA A,SARIMAX B,0.259,-0.017,0.578
+SARIMA/SARIMAX,SARIMA A,SARIMAX C,1.605,-3.536,7.020
+SARIMA/SARIMAX,SARIMAX B,SARIMAX C,1.346,-4.037,6.868
+SARIMA/SARIMAX,SARIMAX C,SARIMAX D,7.289,3.904,11.199

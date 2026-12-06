@@ -1,0 +1,29 @@
+path,bytes,sha256,reason
+data/external/energy_charts_nl_2021.json,3395435,817d6f6a4548a1114c947d89750e675130540c024442492ffff65439b4d72f97,Energy-Charts response with the 15-minute load series re-published from ENTSO-E
+data/external/energy_charts_nl_2022.json,3410123,cb226e90bcdb3ff5f28c42dd68a29460232dfdd6be2d3c39fdc825c6a1e57dc0,Energy-Charts response with the 15-minute load series re-published from ENTSO-E
+data/external/energy_charts_nl_2023.json,3415270,18e83bd53a32326c7c3f92500a1fa72d637a91828798bdfb3e835d5046449f29,Energy-Charts response with the 15-minute load series re-published from ENTSO-E
+data/external/energy_charts_nl_2024.json,3406603,512f2c545abdbb3f8e43c74d73af9548f43407d009a14d013fe8045bb20df1c7,Energy-Charts response with the 15-minute load series re-published from ENTSO-E
+data/model_ready_2026.csv,793831,9d33c304f32fa46a79f9bf373d7518abe8d335bee3449294d682f5627887deaf,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+data/model_ready_v2.csv,7089893,445e6bbbda20f3d1ae3fbe7bb80f00bd8492de679437d4419aa6c2dcc04f3cf3,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+data/raw/01_ENTSOE_Origineel/monthly_hourly_load_values_2019.csv,1243693,db1081b47c041ece8a112d2a097270467210753e2a1a1f0deeddb617090caa37,raw ENTSO-E Power Statistics file (ENTSO-E terms of use: no redistribution)
+data/raw/01_ENTSOE_Origineel/monthly_hourly_load_values_2020.csv,1246095,4297001368355441c5d5e40b1275a2fd10872602d2a4d88a56852220f03542e2,raw ENTSO-E Power Statistics file (ENTSO-E terms of use: no redistribution)
+data/raw/01_ENTSOE_Origineel/monthly_hourly_load_values_2021.csv,8036747,900747fe87d0c53332977f723cf1c506ee878c02063ec3e59f96edd452aebf14,raw ENTSO-E Power Statistics file (ENTSO-E terms of use: no redistribution)
+data/raw/01_ENTSOE_Origineel/monthly_hourly_load_values_2022.csv,7609735,e46dae17bf19a7b149be06703188b053b2f9906368c2d3356da15ba73a036d19,raw ENTSO-E Power Statistics file (ENTSO-E terms of use: no redistribution)
+data/raw/01_ENTSOE_Origineel/monthly_hourly_load_values_2023.csv,9848379,d10d3d88dd675bb3430406cc09102267745713d8372c620dcb40b7d1a4250dba,raw ENTSO-E Power Statistics file (ENTSO-E terms of use: no redistribution)
+data/raw/01_ENTSOE_Origineel/monthly_hourly_load_values_2024.csv,9876861,4a9553057946f1c18b69343804451f5684babcd2434462439c435476d58e959f,raw ENTSO-E Power Statistics file (ENTSO-E terms of use: no redistribution)
+data/raw/01_ENTSOE_Origineel/monthly_hourly_load_values_2025.csv,1243923,8fb338edfc3018772e292113846c03ec0ab39afe08465e40cbb7ee6bb8c20f28,raw ENTSO-E Power Statistics file (ENTSO-E terms of use: no redistribution)
+data/raw/03_OPSD_Raw/time_series_60min_singleindex.csv,1657199,f86806fda7ae919a1e34d9d96d8ac771893cec28063bb465146297478bf41603,raw OPSD file (re-publishes ENTSO-E Transparency data)
+data/raw/07_ENTSOE_2025_2026/01_ENTSOE_Origineel/monthly_hourly_load_values_2025.csv,1243923,8fb338edfc3018772e292113846c03ec0ab39afe08465e40cbb7ee6bb8c20f28,raw ENTSO-E Power Statistics file (ENTSO-E terms of use: no redistribution)
+data/raw/07_ENTSOE_2025_2026/01_ENTSOE_Origineel/monthly_hourly_load_values_2026.csv,616939,f2aa3f0d198ce6ae61ecbe99c2f8be324ff307f5602e08be98f02b78cccba582,raw ENTSO-E Power Statistics file (ENTSO-E terms of use: no redistribution)
+data/reference/model_ready_v1_misaligned_key_columns.csv.gz,419507,ac0601a16f2cdf53c19081e1fd1f5cba77ba2cb0c8cfa2c30e7f85654955f864,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+results/new_test_2026/predictions_1070.csv,4291978,5a5b898950fabc15b69ce643254a8935b85b9ccecfa7c54829ef85b63208afc3,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+results/new_test_2026/predictions_713.csv,4290388,9e6e9beff36239144adff2677134020273e7de2de737e197171e0b8efb4cd314,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+results/robustness/anchor_heldout_predictions.csv,3094236,226eec21a697ee278d9bf35b579d84dbf65ba8530c9c2bc8bbb72540695b1118,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+results/robustness/anchor_validation_predictions.csv,3014939,06fc423897472b210fd4cb93f4475d0f40f32283f26c72bd3f05bb85c98a7cb4,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+results/robustness/heldout_predictions.csv,8801664,f1930f42e8d03106eddb355c759b15db49cd37306daa2fefefff06fa7290852f,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+results/robustness/monthly_predictions.csv,3216441,7d5c9833f953fd2fe1ffabef2013de1916f4eff86bd7176e59b38cd08383d0cc,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+results/robustness/validation_predictions.csv,8696502,7fe9db6fb4b74a46b4fc555868a9418dede0d685f40d421d7a8b6f96803de64c,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+results/sprint6/shap_xgboost_seed42_rows.csv,3309663,eb5069e83b3e24c76a48606f23f8562ef6b6060c8189706e3f1194487224ec5a,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+results/test/test_predictions.csv,6078992,5226a98a218828f9369139b5f020fd3b001b55184cad8b51337ae64de488bc22,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+results/validation/ml_predictions.csv,5567568,1163d511e5a49dec238ffffe5592c7a7b2115a9e1dc1880f9b3947d2823759fd,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py
+results/validation/sarima_predictions.csv,904573,172370ede91cfc376df0d5c739b451548096bf7f37be5ed29a394650d762675d,contains the hourly ENTSO-E load series (column demand_mw or its lags); rebuilt by run_pipeline.py

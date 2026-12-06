@@ -1,0 +1,17 @@
+{
+  "days_sampled": 20,
+  "days_compared": 20,
+  "hours": 480,
+  "hours_outside_tolerance": 0,
+  "grib_header_problems": 0,
+  "max_abs_diff": {
+    "temperature_fcst_c": 1.7763568394002505e-15,
+    "relative_humidity_fcst_pct": 1.4210854715202004e-14,
+    "solar_radiation_fcst_j_m2": 0.0
+  },
+  "tolerance": {
+    "temperature_fcst_c": 1e-06,
+    "relative_humidity_fcst_pct": 1e-06,
+    "solar_radiation_fcst_j_m2": 0.01
+  }
+}

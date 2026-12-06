@@ -1,0 +1,10 @@
+reference,candidate,gain_mw,ci_low_mw,ci_high_mw,dm_stat,dm_p,n_days,hypothesis,expectation,p_holm,result
+XGBoost D,SARIMAX D,470.9642,369.1096,575.7667,8.7746,0.0000,146.0000,H1,SARIMAX D better than XGBoost D,0.0000,supported
+Linear Regression C,Linear Regression D,-300.5021,-378.1384,-208.4203,-6.8838,0.0000,146.0000,H2,Linear Regression: D worse than C,0.0000,supported
+Polynomial LR C,Polynomial LR D,-245.5068,-321.8482,-166.7818,-6.4415,0.0000,146.0000,H2,Polynomial LR: D worse than C,0.0000,supported
+Random Forest C,Random Forest D,-264.1652,-358.1637,-172.8097,-5.6802,0.0000,146.0000,H2,Random Forest: D worse than C,0.0000,supported
+XGBoost C,XGBoost D,-281.8130,-379.9838,-187.1581,-5.6977,0.0000,146.0000,H2,XGBoost: D worse than C,0.0000,supported
+SARIMAX C,SARIMAX D,9.5126,1.7873,17.8428,2.3336,0.0210,146.0000,H2 (descriptive),SARIMAX C to D smaller in absolute value than every tabular family,,supported
+XGBoost D,XGBoost D~,392.8635,280.9553,484.0839,7.8069,0.0000,146.0000,H3,anchored XGBoost D~ better than XGBoost D,0.0000,supported
+XGBoost D,XGBoost D~,749.0792,,,,,,H3 (bias),mean bias of XGBoost D~ closer to zero than that of XGBoost D,,supported
+XGBoost D+,SARIMAX D,357.5013,258.0202,457.7432,7.0684,0.0000,146.0000,H4,SARIMAX D better than XGBoost D+,0.0000,supported

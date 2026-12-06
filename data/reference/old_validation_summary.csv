@@ -1,0 +1,14 @@
+model,mean_fold_mae_mw
+Weekly seasonal naive,684.44266
+Linear regression A,598.914607
+XGBoost A,605.432479
+Linear Regression A,598.914607
+Linear Regression B,607.149125
+Linear Regression C,612.049845
+Linear Regression D,555.734797
+Polynomial LR B,604.545876
+Polynomial LR C,605.836175
+Polynomial LR D,516.160295
+XGBoost B,631.143381
+XGBoost C,600.509748
+XGBoost D,526.177695

@@ -1,0 +1,22 @@
+{
+  "xgboost_config": "depth4_more",
+  "xgboost_params": {
+    "n_estimators": 500,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "min_child_weight": 10,
+    "subsample": 0.8,
+    "colsample_bytree": 0.9,
+    "reg_lambda": 10.0
+  },
+  "random_forest_config": "leaf5_feat33",
+  "random_forest_params": {
+    "min_samples_leaf": 5,
+    "max_features": 0.33,
+    "max_depth": null,
+    "n_estimators": 300
+  },
+  "rule": "Lowest unweighted mean of the four validation-fold MAEs on feature set D; ties decided by RMSE, stability, then simplicity.",
+  "xgboost_engine": "xgboost library",
+  "held_out_year_used": false
+}

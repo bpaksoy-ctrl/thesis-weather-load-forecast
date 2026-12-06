@@ -1,0 +1,39 @@
+{
+  "A~": {
+    "config": "depth2_slow",
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.85,
+      "colsample_bytree": 0.9,
+      "reg_lambda": 20.0
+    }
+  },
+  "C~": {
+    "config": "depth2_reg20",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.05,
+      "min_child_weight": 15,
+      "subsample": 0.9,
+      "colsample_bytree": 1.0,
+      "reg_lambda": 20.0
+    }
+  },
+  "D~": {
+    "config": "sprint3_original",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "min_child_weight": 10.0,
+      "subsample": 0.8,
+      "colsample_bytree": 0.9,
+      "reg_lambda": 10.0
+    }
+  },
+  "held_out_year_used": false
+}

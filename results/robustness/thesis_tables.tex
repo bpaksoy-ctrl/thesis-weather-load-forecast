@@ -1,0 +1,117 @@
+\begin{table}[htbp]
+\caption[Robustness analyses: all model variants]{Robustness analyses P8, P9 and P11: MAE of every model variant on the validation folds and the held-out year (one refit on the pre-test days), and the bias after the change. Random Forest and XGBoost are tuned per set (P9); + marks the recent-load sets (P8), \textasciitilde{} the anchored models (P11).}\label{tab:app-robust-all}
+\scriptsize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Model & Validation & Full year & Before & After & Bias after \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Linear Regression}} \\
+Linear Regression A & 599.2 & 536.8 & 616.5 & 459.3 & $-177$ \\
+Linear Regression B & 608.0 & 535.7 & 614.6 & 458.9 & $-176$ \\
+Linear Regression C & 619.6 & 549.4 & 576.7 & 522.9 & $-258$ \\
+Linear Regression D & 528.8 & 667.4 & 587.1 & 745.4 & $-523$ \\
+Linear Regression A+ & 590.6 & 537.7 & 608.1 & 469.3 & $-193$ \\
+Linear Regression B+ & 594.1 & 536.1 & 610.6 & 463.6 & $-173$ \\
+Linear Regression C+ & 606.6 & 555.4 & 578.4 & 533.2 & $-303$ \\
+Linear Regression D+ & 505.9 & 615.6 & 515.5 & 712.9 & $-457$ \\
+Linear Regression A\textasciitilde{} & 587.8 & 516.7 & 599.5 & 436.2 & $-42$ \\
+Linear Regression C\textasciitilde{} & 592.2 & 524.9 & 568.5 & 482.6 & $-48$ \\
+Linear Regression D\textasciitilde{} & 497.7 & 545.2 & 507.4 & 581.9 & $-57$ \\
+\multicolumn{6}{@{}l}{\emph{Polynomial LR}} \\
+Polynomial LR B & 605.4 & 530.9 & 608.0 & 455.9 & $-170$ \\
+Polynomial LR C & 617.6 & 534.0 & 574.2 & 494.9 & $-237$ \\
+Polynomial LR D & 491.6 & 614.6 & 550.8 & 676.7 & $-469$ \\
+Polynomial LR B+ & 599.7 & 530.2 & 599.3 & 463.1 & $-180$ \\
+Polynomial LR C+ & 607.1 & 547.6 & 576.3 & 519.7 & $-295$ \\
+Polynomial LR D+ & 482.5 & 582.2 & 497.1 & 664.9 & $-443$ \\
+\multicolumn{6}{@{}l}{\emph{Random Forest}} \\
+Random Forest A & 603.8 & 529.1 & 615.3 & 445.4 & $-146$ \\
+Random Forest B & 617.7 & 525.0 & 611.8 & 440.6 & $-156$ \\
+Random Forest C & 589.7 & 518.6 & 597.2 & 442.2 & $-180$ \\
+Random Forest D & 501.9 & 619.5 & 541.7 & 695.1 & $-499$ \\
+Random Forest A+ & 585.7 & 515.7 & 600.1 & 433.6 & $-117$ \\
+Random Forest B+ & 597.8 & 513.7 & 596.0 & 433.7 & $-121$ \\
+Random Forest C+ & 575.3 & 509.3 & 584.8 & 435.9 & $-147$ \\
+Random Forest D+ & 495.8 & 597.8 & 524.9 & 668.7 & $-447$ \\
+\multicolumn{6}{@{}l}{\emph{XGBoost}} \\
+XGBoost A & 604.6 & 521.0 & 602.5 & 441.7 & $-142$ \\
+XGBoost B & 629.9 & 525.4 & 612.6 & 440.6 & $-174$ \\
+XGBoost C & 591.7 & 518.9 & 598.1 & 441.9 & $-143$ \\
+XGBoost D & 469.4 & 622.1 & 508.2 & 732.9 & $-546$ \\
+XGBoost A+ & 594.0 & 527.4 & 612.4 & 444.7 & $-134$ \\
+XGBoost B+ & 607.2 & 520.7 & 604.3 & 439.4 & $-147$ \\
+XGBoost C+ & 576.3 & 514.0 & 576.3 & 453.4 & $-208$ \\
+XGBoost D+ & 458.9 & 603.0 & 488.0 & 714.8 & $-518$ \\
+XGBoost A\textasciitilde{} & 573.0 & 501.4 & 593.7 & 411.7 & $+14$ \\
+XGBoost C\textasciitilde{} & 575.5 & 506.1 & 567.3 & 446.6 & $-2$ \\
+XGBoost D\textasciitilde{} & 485.1 & 504.7 & 480.4 & 528.3 & $-5$ \\
+\multicolumn{6}{@{}l}{\emph{Benchmarks}} \\
+SARIMA A & 508.0 & 453.4 & 539.9 & 369.4 & $-28$ \\
+SARIMAX D & 487.6 & 445.0 & 508.8 & 382.9 & $-25$ \\
+Weekly naive & 682.6 & 623.1 & 761.6 & 488.4 & $-54$ \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[htbp]
+\caption[Monthly refits over the held-out year]{Monthly refits over the held-out year (P10): MAE by period, compared with the one-time refit after the change.}\label{tab:app-robust-monthly}
+\scriptsize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Model & Full year & Before & After & Bias after & After, one refit \\
+\midrule
+Linear Regression D & 620.2 & 576.4 & 662.7 & $-417$ & 745.4 \\
+Linear Regression D+ & 578.9 & 512.6 & 643.4 & $-343$ & 712.9 \\
+Polynomial LR D & 568.0 & 546.1 & 589.3 & $-362$ & 676.7 \\
+Polynomial LR D+ & 541.8 & 496.7 & 585.7 & $-313$ & 664.9 \\
+Random Forest D & 537.2 & 535.3 & 539.2 & $-339$ & 695.1 \\
+Random Forest D+ & 521.3 & 516.0 & 526.4 & $-300$ & 668.7 \\
+XGBoost C & 507.8 & 577.5 & 440.0 & $-197$ & 454.6 \\
+XGBoost D & 520.2 & 504.9 & 535.1 & $-343$ & 732.9 \\
+XGBoost D+ & 509.5 & 482.5 & 535.8 & $-319$ & 714.8 \\
+SARIMA A & 453.4 & 540.2 & 368.9 & $-28$ & 369.4 \\
+SARIMAX D & 443.5 & 508.5 & 380.2 & $-25$ & 382.9 \\
+Weekly naive & 623.1 & 761.6 & 488.4 & $-54$ & 488.4 \\
+\bottomrule
+\end{tabular*}
+\tablenote{Random Forest and XGBoost use the protocol settings for the original sets and the P8 selections for the plus sets. The weekly naive forecast is not refitted.}
+\end{table}
+
+\begin{table}[htbp]
+\caption[Gain of humidity and radiation under each variant]{Gain (MW) of adding humidity and radiation to the temperature forecast (C$\to$D) under each variant, with 95\% block-bootstrap intervals.}\label{tab:app-robust-rq2}
+\scriptsize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Family & Variant & Validation folds & Before change & After change \\
+\midrule
+Random Forest & protocol settings & 87.8 [75.2, 106.4] & 55.6 [29.2, 86.8] & $-$253.0 [$-$325.8, $-$184.3] \\
+Random Forest & tuned per set (P9) & 87.8 [75.2, 106.4] & 55.6 [29.2, 86.8] & $-$253.0 [$-$325.8, $-$184.3] \\
+Random Forest & recent load (P8) & 79.5 [67.0, 97.2] & 59.9 [31.7, 88.9] & $-$232.7 [$-$300.5, $-$171.3] \\
+XGBoost & protocol settings & 127.4 [108.3, 153.2] & 71.9 [38.9, 106.0] & $-$278.3 [$-$357.6, $-$203.6] \\
+XGBoost & tuned per set (P9) & 122.3 [100.2, 145.4] & 89.9 [58.9, 126.7] & $-$291.0 [$-$364.8, $-$230.8] \\
+XGBoost & recent load (P8) & 117.4 [97.7, 141.7] & 88.3 [59.9, 120.4] & $-$261.4 [$-$338.5, $-$197.3] \\
+XGBoost & anchored (P11) & 90.4 [65.1, 112.8] & 86.8 [49.0, 117.3] & $-$81.7 [$-$110.7, $-$49.8] \\
+\bottomrule
+\end{tabular*}
+\tablenote{Anchored variant: C\textasciitilde{} to D\textasciitilde{}, the changes of humidity and radiation against the week before.}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Settings selected per information set on the validation folds (P8, P9 and P11; seed 42, protocol rule).}\label{tab:app-perset}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Set & Random Forest & XGBoost & XGBoost, anchored (P11) \\
+\midrule
+A & leaf5\_feat33 & depth8\_slow & depth2\_slow \\
+B & leaf5\_feat33 & depth6\_slow & -- \\
+C & leaf5\_feat33 & depth4\_check & depth2\_reg20 \\
+D & leaf5\_feat33 & depth4\_more & sprint3\_original \\
+A+ & leaf5\_feat33 & depth8\_slow & -- \\
+B+ & leaf5\_feat33 & depth8\_slow & -- \\
+C+ & leaf5\_feat33 & depth8\_slow & -- \\
+D+ & leaf5\_feat33 & depth4\_more & -- \\
+\bottomrule
+\end{tabular*}
+\tablenote{For set D the per-set search reproduces the protocol choices (depth4\_more and leaf5\_feat33). The anchored models use the sets A\textasciitilde{}, C\textasciitilde{} and D\textasciitilde{}, shown in the rows A, C and D.}
+\end{table}

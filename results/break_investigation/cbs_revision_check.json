@@ -1,0 +1,57 @@
+{
+  "description": "reconcile_with_cbs() repeated with the CBS version used in the thesis and with the CBS revision of 13 November 2026; 'revision_max_abs_change_pct' is the largest monthly relative change, January 2021 to December 2024, per CBS column.",
+  "versions": {
+    "version_2026-10-30": {
+      "file": "data/external/cbs_84575NED_monthly.json",
+      "sha256": "d93987535fd46a9495e01ba9cb2d7d286abcc020b02f6056db228d9662f4aaa0",
+      "last_month": "2026-08",
+      "coverage_ratio_mar_2023": 0.8788914358736059,
+      "coverage_ratio_apr_2023": 1.0069423521224774,
+      "mean_coverage_pre": 0.8951264765449115,
+      "mean_coverage_post": 0.9926829278918916,
+      "min_coverage_pre": 0.820256185199303,
+      "max_coverage_pre": 0.9626072824249055,
+      "min_coverage_post": 0.953056809865421,
+      "max_coverage_post": 1.021102163883795,
+      "b_pre": 0.4109244842098852,
+      "b_pre_se": 0.03988158839568552,
+      "b_post": 0.14251764194948247,
+      "b_shift": -0.26840684226040273,
+      "b_shift_se": 0.049696976962482646,
+      "c_shift_mw": -1021.711380643691,
+      "c_shift_se": 113.88975947889818,
+      "r2": 0.9311943036323352,
+      "n_months": 48
+    },
+    "revision_2026-11-13": {
+      "file": "data/external/cbs_84575NED_monthly_rev20261113.json",
+      "sha256": "9aa887b6bc2c173b0d235652e4c3d278cbdd8be3f376d297fa307d15b3d0d7fc",
+      "last_month": "2026-08",
+      "coverage_ratio_mar_2023": 0.8785285574938066,
+      "coverage_ratio_apr_2023": 1.0069423521224774,
+      "mean_coverage_pre": 0.8950192659224101,
+      "mean_coverage_post": 0.9914994112628539,
+      "min_coverage_pre": 0.8209714729125791,
+      "max_coverage_pre": 0.9607915831926933,
+      "min_coverage_post": 0.9508359717598758,
+      "max_coverage_post": 1.0195277556133757,
+      "b_pre": 0.399038283753649,
+      "b_pre_se": 0.04101197243187835,
+      "b_post": 0.13620602333210202,
+      "b_shift": -0.262832260421547,
+      "b_shift_se": 0.05105725078692141,
+      "c_shift_mw": -1010.3740490039643,
+      "c_shift_se": 117.14369698651096,
+      "r2": 0.92537804353711,
+      "n_months": 48
+    }
+  },
+  "revision_max_abs_change_pct": {
+    "NettoProductieTotaal_3": 0.3712978153872723,
+    "Zonnestroom_15": 1.4925373134328357,
+    "InvoerTotaal_17": 0.0,
+    "UitvoerTotaal_23": 0.0,
+    "Distributieverliezen_29": 16.62049861495845,
+    "NettoVerbruikBerekend_30": 0.7775683317624882
+  }
+}

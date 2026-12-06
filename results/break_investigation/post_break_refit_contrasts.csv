@@ -1,0 +1,15 @@
+scheme,family,reference,candidate,gain_mw,ci95_low_mw,ci95_high_mw,n_days
+"frozen, trained before the change",Linear Regression,Linear Regression A,Linear Regression C,-87.443,-142.198,-50.992,122
+"frozen, trained before the change",Linear Regression,Linear Regression C,Linear Regression D,-260.552,-346.280,-173.381,122
+"frozen, trained before the change",Polynomial LR,Polynomial LR C,Polynomial LR D,-199.698,-274.239,-121.165,122
+"frozen, trained before the change",Random Forest,Random Forest A,Random Forest C,2.977,-9.794,13.909,122
+"frozen, trained before the change",Random Forest,Random Forest C,Random Forest D,-293.069,-385.588,-206.063,122
+"frozen, trained before the change",XGBoost,XGBoost A,XGBoost C,11.975,1.378,22.809,122
+"frozen, trained before the change",XGBoost,XGBoost C,XGBoost D,-324.999,-412.096,-240.986,122
+refit after the change,Linear Regression,Linear Regression A,Linear Regression C,-41.819,-106.092,12.680,122
+refit after the change,Linear Regression,Linear Regression C,Linear Regression D,-45.268,-104.654,11.383,122
+refit after the change,Polynomial LR,Polynomial LR C,Polynomial LR D,16.368,-29.652,78.680,122
+refit after the change,Random Forest,Random Forest A,Random Forest C,4.258,-17.004,30.973,122
+refit after the change,Random Forest,Random Forest C,Random Forest D,-4.716,-36.628,23.704,122
+refit after the change,XGBoost,XGBoost A,XGBoost C,9.387,-16.662,41.879,122
+refit after the change,XGBoost,XGBoost C,XGBoost D,23.828,-17.679,62.651,122

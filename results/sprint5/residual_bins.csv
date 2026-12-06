@@ -1,0 +1,1681 @@
+model,period,feature,n_hours,x_mean,bias_mw,mae_mw,sd_error
+Polynomial LR D,held-out after change,forecast,435,9473.644,-953.852,1010.059,886.188
+Polynomial LR D,held-out after change,forecast,434,10240.184,-527.231,709.072,914.681
+Polynomial LR D,held-out after change,forecast,434,10607.347,-384.485,610.123,879.845
+Polynomial LR D,held-out after change,forecast,435,10951.408,-576.356,776.347,987.771
+Polynomial LR D,held-out after change,forecast,434,11333.013,-613.427,795.750,889.001
+Polynomial LR D,held-out after change,forecast,434,11739.396,-546.727,731.930,786.269
+Polynomial LR D,held-out after change,forecast,435,12135.023,-495.300,703.527,765.024
+Polynomial LR D,held-out after change,forecast,434,12573.826,-348.632,571.002,649.773
+Polynomial LR D,held-out after change,forecast,434,13070.214,-214.014,440.759,538.963
+Polynomial LR D,held-out after change,forecast,435,13847.993,-33.075,417.704,520.597
+Polynomial LR D,held-out after change,demand_mw,435,9912.153,56.395,434.674,529.995
+Polynomial LR D,held-out after change,demand_mw,434,10499.669,-127.816,401.302,567.992
+Polynomial LR D,held-out after change,demand_mw,434,10892.606,-302.790,539.858,706.199
+Polynomial LR D,held-out after change,demand_mw,435,11324.183,-306.204,559.733,706.329
+Polynomial LR D,held-out after change,demand_mw,434,11834.392,-263.093,450.244,577.729
+Polynomial LR D,held-out after change,demand_mw,434,12426.824,-399.031,589.141,710.039
+Polynomial LR D,held-out after change,demand_mw,435,12873.344,-711.856,887.614,998.895
+Polynomial LR D,held-out after change,demand_mw,434,13177.642,-899.890,1022.239,939.983
+Polynomial LR D,held-out after change,demand_mw,434,13520.116,-848.617,952.009,926.283
+Polynomial LR D,held-out after change,demand_mw,435,14204.567,-890.671,929.680,814.696
+Polynomial LR D,held-out after change,temperature_fcst_c,435,6.280,-327.460,621.079,888.877
+Polynomial LR D,held-out after change,temperature_fcst_c,434,10.070,-361.559,693.925,920.523
+Polynomial LR D,held-out after change,temperature_fcst_c,434,12.371,-252.313,565.965,781.527
+Polynomial LR D,held-out after change,temperature_fcst_c,435,14.056,-330.647,543.310,746.491
+Polynomial LR D,held-out after change,temperature_fcst_c,434,15.589,-180.804,447.016,630.625
+Polynomial LR D,held-out after change,temperature_fcst_c,434,16.783,-276.533,546.770,732.894
+Polynomial LR D,held-out after change,temperature_fcst_c,435,17.938,-467.796,603.630,711.506
+Polynomial LR D,held-out after change,temperature_fcst_c,434,19.278,-566.919,690.781,701.751
+Polynomial LR D,held-out after change,temperature_fcst_c,434,21.209,-788.614,871.024,791.637
+Polynomial LR D,held-out after change,temperature_fcst_c,435,25.469,-1139.975,1182.673,870.357
+Polynomial LR D,held-out after change,relative_humidity_fcst_pct,435,43.019,-1224.852,1304.437,1010.215
+Polynomial LR D,held-out after change,relative_humidity_fcst_pct,434,56.291,-1030.453,1118.206,906.876
+Polynomial LR D,held-out after change,relative_humidity_fcst_pct,434,63.484,-835.928,916.326,836.230
+Polynomial LR D,held-out after change,relative_humidity_fcst_pct,435,70.052,-563.748,688.241,734.806
+Polynomial LR D,held-out after change,relative_humidity_fcst_pct,434,75.598,-400.478,609.080,733.068
+Polynomial LR D,held-out after change,relative_humidity_fcst_pct,434,80.630,-282.027,502.288,637.495
+Polynomial LR D,held-out after change,relative_humidity_fcst_pct,435,84.924,-212.958,422.090,565.688
+Polynomial LR D,held-out after change,relative_humidity_fcst_pct,434,88.881,-92.575,388.054,520.266
+Polynomial LR D,held-out after change,relative_humidity_fcst_pct,434,92.744,-42.228,416.492,584.815
+Polynomial LR D,held-out after change,relative_humidity_fcst_pct,435,96.141,-7.964,401.269,520.280
+Polynomial LR D,held-out after change,solar_radiation_fcst_j_m2,306,736.705,-187.934,364.234,429.428
+Polynomial LR D,held-out after change,solar_radiation_fcst_j_m2,305,24952.046,-40.700,367.862,471.983
+Polynomial LR D,held-out after change,solar_radiation_fcst_j_m2,305,110612.253,10.549,416.882,565.688
+Polynomial LR D,held-out after change,solar_radiation_fcst_j_m2,305,297111.216,23.492,468.896,651.292
+Polynomial LR D,held-out after change,solar_radiation_fcst_j_m2,305,540085.120,-109.226,426.923,560.348
+Polynomial LR D,held-out after change,solar_radiation_fcst_j_m2,305,870814.199,-319.797,487.539,570.505
+Polynomial LR D,held-out after change,solar_radiation_fcst_j_m2,305,1257647.923,-632.268,696.746,562.453
+Polynomial LR D,held-out after change,solar_radiation_fcst_j_m2,305,1678779.606,-1093.615,1129.723,611.764
+Polynomial LR D,held-out after change,solar_radiation_fcst_j_m2,305,2185342.246,-1537.161,1567.674,638.553
+Polynomial LR D,held-out after change,solar_radiation_fcst_j_m2,305,2774836.727,-2160.540,2162.745,615.444
+Polynomial LR D,held-out after change,t_fcst_error_c,435,-2.779,-521.624,780.278,871.244
+Polynomial LR D,held-out after change,t_fcst_error_c,434,-1.670,-558.605,830.837,980.173
+Polynomial LR D,held-out after change,t_fcst_error_c,434,-1.157,-622.650,828.849,926.239
+Polynomial LR D,held-out after change,t_fcst_error_c,435,-0.727,-499.631,715.007,863.846
+Polynomial LR D,held-out after change,t_fcst_error_c,434,-0.317,-536.439,699.803,858.246
+Polynomial LR D,held-out after change,t_fcst_error_c,434,0.080,-458.096,684.569,838.738
+Polynomial LR D,held-out after change,t_fcst_error_c,435,0.497,-447.795,652.477,828.721
+Polynomial LR D,held-out after change,t_fcst_error_c,434,1.036,-368.199,565.747,768.882
+Polynomial LR D,held-out after change,t_fcst_error_c,434,1.878,-249.390,472.352,646.273
+Polynomial LR D,held-out after change,t_fcst_error_c,435,3.448,-431.034,536.867,588.100
+Polynomial LR D,held-out after change,q_fcst_error_mj,306,-0.919,-82.264,555.214,691.465
+Polynomial LR D,held-out after change,q_fcst_error_mj,305,-0.365,-383.344,700.994,848.121
+Polynomial LR D,held-out after change,q_fcst_error_mj,305,-0.164,-587.602,849.653,949.746
+Polynomial LR D,held-out after change,q_fcst_error_mj,305,-0.072,-766.281,958.946,981.587
+Polynomial LR D,held-out after change,q_fcst_error_mj,305,-0.022,-608.305,804.895,958.696
+Polynomial LR D,held-out after change,q_fcst_error_mj,305,-0.002,-325.818,476.299,631.343
+Polynomial LR D,held-out after change,q_fcst_error_mj,305,0.005,-393.334,595.800,851.909
+Polynomial LR D,held-out after change,q_fcst_error_mj,305,0.047,-680.308,817.058,900.243
+Polynomial LR D,held-out after change,q_fcst_error_mj,305,0.196,-807.985,904.754,850.167
+Polynomial LR D,held-out after change,q_fcst_error_mj,305,0.738,-1412.305,1424.985,769.089
+Polynomial LR D,held-out before change,forecast,423,9774.892,192.610,475.708,657.194
+Polynomial LR D,held-out before change,forecast,422,10539.507,434.522,518.416,574.146
+Polynomial LR D,held-out before change,forecast,422,11024.896,522.784,614.901,633.612
+Polynomial LR D,held-out before change,forecast,423,11557.821,461.998,628.622,704.590
+Polynomial LR D,held-out before change,forecast,422,12149.365,446.121,648.917,736.294
+Polynomial LR D,held-out before change,forecast,422,12737.763,358.842,621.653,774.578
+Polynomial LR D,held-out before change,forecast,423,13308.788,260.369,552.083,715.653
+Polynomial LR D,held-out before change,forecast,422,13864.964,277.397,533.554,701.476
+Polynomial LR D,held-out before change,forecast,422,14443.598,195.154,517.766,708.603
+Polynomial LR D,held-out before change,forecast,423,15379.804,35.989,396.511,566.442
+Polynomial LR D,held-out before change,demand_mw,423,9237.034,912.537,1002.435,913.315
+Polynomial LR D,held-out before change,demand_mw,422,10067.305,472.369,580.513,616.894
+Polynomial LR D,held-out before change,demand_mw,422,10535.783,466.579,553.028,584.189
+Polynomial LR D,held-out before change,demand_mw,423,11046.658,484.572,579.671,618.083
+Polynomial LR D,held-out before change,demand_mw,422,11678.822,500.252,581.273,599.455
+Polynomial LR D,held-out before change,demand_mw,422,12350.566,397.741,508.407,548.223
+Polynomial LR D,held-out before change,demand_mw,423,13062.657,244.645,485.243,615.103
+Polynomial LR D,held-out before change,demand_mw,422,13692.004,50.716,447.564,605.869
+Polynomial LR D,held-out before change,demand_mw,422,14406.673,-58.278,364.996,485.048
+Polynomial LR D,held-out before change,demand_mw,423,15518.595,-286.304,404.011,453.788
+Polynomial LR D,held-out before change,temperature_fcst_c,423,-1.378,150.552,437.788,548.090
+Polynomial LR D,held-out before change,temperature_fcst_c,422,1.232,71.505,501.442,677.020
+Polynomial LR D,held-out before change,temperature_fcst_c,422,3.131,287.472,601.306,801.014
+Polynomial LR D,held-out before change,temperature_fcst_c,423,5.070,342.668,565.016,740.494
+Polynomial LR D,held-out before change,temperature_fcst_c,423,6.697,351.426,589.082,760.700
+Polynomial LR D,held-out before change,temperature_fcst_c,421,7.915,328.192,525.190,643.588
+Polynomial LR D,held-out before change,temperature_fcst_c,423,9.046,346.671,534.329,656.751
+Polynomial LR D,held-out before change,temperature_fcst_c,422,10.226,301.539,479.599,595.682
+Polynomial LR D,held-out before change,temperature_fcst_c,422,12.085,445.438,597.376,713.198
+Polynomial LR D,held-out before change,temperature_fcst_c,423,15.069,559.206,676.472,659.420
+Polynomial LR D,held-out before change,relative_humidity_fcst_pct,423,66.168,619.161,941.314,1058.561
+Polynomial LR D,held-out before change,relative_humidity_fcst_pct,422,78.649,382.944,628.310,786.217
+Polynomial LR D,held-out before change,relative_humidity_fcst_pct,422,83.607,312.864,575.153,759.080
+Polynomial LR D,held-out before change,relative_humidity_fcst_pct,423,86.986,253.216,500.727,625.094
+Polynomial LR D,held-out before change,relative_humidity_fcst_pct,422,89.646,290.480,521.357,650.805
+Polynomial LR D,held-out before change,relative_humidity_fcst_pct,422,91.768,322.639,515.800,635.215
+Polynomial LR D,held-out before change,relative_humidity_fcst_pct,423,93.280,252.215,455.121,529.012
+Polynomial LR D,held-out before change,relative_humidity_fcst_pct,422,94.598,240.888,414.471,466.296
+Polynomial LR D,held-out before change,relative_humidity_fcst_pct,422,95.951,233.552,454.747,548.112
+Polynomial LR D,held-out before change,relative_humidity_fcst_pct,423,98.078,276.759,500.315,623.103
+Polynomial LR D,held-out before change,solar_radiation_fcst_j_m2,194,435.767,171.338,418.603,562.672
+Polynomial LR D,held-out before change,solar_radiation_fcst_j_m2,193,8644.388,77.252,448.286,556.393
+Polynomial LR D,held-out before change,solar_radiation_fcst_j_m2,193,34139.159,118.917,477.416,638.846
+Polynomial LR D,held-out before change,solar_radiation_fcst_j_m2,193,84374.769,237.174,599.202,783.343
+Polynomial LR D,held-out before change,solar_radiation_fcst_j_m2,193,157973.470,236.407,698.147,872.941
+Polynomial LR D,held-out before change,solar_radiation_fcst_j_m2,193,260320.026,187.324,655.789,836.768
+Polynomial LR D,held-out before change,solar_radiation_fcst_j_m2,193,389885.420,550.650,844.287,913.500
+Polynomial LR D,held-out before change,solar_radiation_fcst_j_m2,193,561056.115,517.709,926.243,1035.301
+Polynomial LR D,held-out before change,solar_radiation_fcst_j_m2,193,826988.336,851.975,1154.954,1079.037
+Polynomial LR D,held-out before change,solar_radiation_fcst_j_m2,193,1426554.584,1337.792,1367.226,849.561
+Polynomial LR D,held-out before change,t_fcst_error_c,423,-2.658,737.988,849.259,808.642
+Polynomial LR D,held-out before change,t_fcst_error_c,422,-1.681,487.810,661.176,754.398
+Polynomial LR D,held-out before change,t_fcst_error_c,422,-1.261,367.044,563.206,671.538
+Polynomial LR D,held-out before change,t_fcst_error_c,423,-0.947,337.249,535.572,650.681
+Polynomial LR D,held-out before change,t_fcst_error_c,422,-0.687,359.710,544.837,693.387
+Polynomial LR D,held-out before change,t_fcst_error_c,422,-0.412,313.100,536.727,674.288
+Polynomial LR D,held-out before change,t_fcst_error_c,423,-0.085,272.200,499.694,653.456
+Polynomial LR D,held-out before change,t_fcst_error_c,422,0.348,197.029,480.076,620.366
+Polynomial LR D,held-out before change,t_fcst_error_c,422,1.030,76.072,433.908,589.301
+Polynomial LR D,held-out before change,t_fcst_error_c,423,2.725,36.558,403.120,530.535
+Polynomial LR D,held-out before change,q_fcst_error_mj,194,-0.527,1272.537,1346.982,971.534
+Polynomial LR D,held-out before change,q_fcst_error_mj,193,-0.211,552.572,847.211,863.006
+Polynomial LR D,held-out before change,q_fcst_error_mj,193,-0.105,251.806,642.617,795.742
+Polynomial LR D,held-out before change,q_fcst_error_mj,193,-0.049,440.032,662.134,792.319
+Polynomial LR D,held-out before change,q_fcst_error_mj,193,-0.017,231.464,564.244,725.387
+Polynomial LR D,held-out before change,q_fcst_error_mj,193,-0.005,275.333,581.482,749.265
+Polynomial LR D,held-out before change,q_fcst_error_mj,193,0.004,305.996,542.851,716.734
+Polynomial LR D,held-out before change,q_fcst_error_mj,193,0.034,596.665,827.989,933.557
+Polynomial LR D,held-out before change,q_fcst_error_mj,193,0.113,258.128,747.350,935.809
+Polynomial LR D,held-out before change,q_fcst_error_mj,193,0.357,96.299,822.479,1020.763
+Polynomial LR D,validation,forecast,857,8603.971,-69.513,676.590,870.891
+Polynomial LR D,validation,forecast,857,9869.908,-32.394,595.837,796.295
+Polynomial LR D,validation,forecast,857,10425.879,45.303,455.997,664.926
+Polynomial LR D,validation,forecast,856,10824.612,128.146,453.284,638.473
+Polynomial LR D,validation,forecast,857,11242.616,189.594,487.913,661.228
+Polynomial LR D,validation,forecast,857,11755.714,197.017,495.697,690.916
+Polynomial LR D,validation,forecast,856,12381.017,128.668,482.582,651.267
+Polynomial LR D,validation,forecast,857,13086.857,132.367,448.320,587.733
+Polynomial LR D,validation,forecast,857,14041.751,35.839,413.450,578.249
+Polynomial LR D,validation,forecast,857,15290.570,-80.318,414.892,537.244
+Polynomial LR D,validation,demand_mw,857,8281.683,702.667,876.657,870.880
+Polynomial LR D,validation,demand_mw,857,9797.353,173.971,573.318,716.528
+Polynomial LR D,validation,demand_mw,857,10320.375,130.653,480.339,620.821
+Polynomial LR D,validation,demand_mw,856,10720.220,43.540,409.041,546.706
+Polynomial LR D,validation,demand_mw,857,11151.991,8.109,429.848,595.560
+Polynomial LR D,validation,demand_mw,857,11659.952,63.762,425.631,566.120
+Polynomial LR D,validation,demand_mw,856,12293.200,50.693,432.382,584.097
+Polynomial LR D,validation,demand_mw,857,13052.140,-52.739,463.422,695.384
+Polynomial LR D,validation,demand_mw,857,14075.271,-140.348,431.076,620.897
+Polynomial LR D,validation,demand_mw,857,15496.075,-305.788,402.738,426.969
+Polynomial LR D,validation,temperature_fcst_c,857,1.399,96.243,430.857,588.927
+Polynomial LR D,validation,temperature_fcst_c,857,4.462,-19.829,398.727,542.086
+Polynomial LR D,validation,temperature_fcst_c,857,6.430,-27.570,441.404,623.353
+Polynomial LR D,validation,temperature_fcst_c,856,8.180,31.044,458.265,654.097
+Polynomial LR D,validation,temperature_fcst_c,857,9.906,1.694,433.202,597.971
+Polynomial LR D,validation,temperature_fcst_c,857,11.933,133.653,491.674,659.069
+Polynomial LR D,validation,temperature_fcst_c,856,13.941,201.578,526.639,721.346
+Polynomial LR D,validation,temperature_fcst_c,857,16.156,134.053,515.409,682.482
+Polynomial LR D,validation,temperature_fcst_c,857,18.737,32.407,601.567,821.973
+Polynomial LR D,validation,temperature_fcst_c,857,23.500,91.409,626.875,826.160
+Polynomial LR D,validation,relative_humidity_fcst_pct,857,46.701,218.331,661.681,838.798
+Polynomial LR D,validation,relative_humidity_fcst_pct,857,59.127,91.483,616.277,835.222
+Polynomial LR D,validation,relative_humidity_fcst_pct,857,67.134,20.104,585.357,804.410
+Polynomial LR D,validation,relative_humidity_fcst_pct,856,74.248,-13.357,527.951,719.117
+Polynomial LR D,validation,relative_humidity_fcst_pct,857,80.334,27.481,456.123,653.174
+Polynomial LR D,validation,relative_humidity_fcst_pct,857,85.067,87.986,450.734,632.857
+Polynomial LR D,validation,relative_humidity_fcst_pct,856,89.066,101.226,433.673,618.799
+Polynomial LR D,validation,relative_humidity_fcst_pct,857,92.156,69.826,433.619,585.161
+Polynomial LR D,validation,relative_humidity_fcst_pct,857,94.616,22.788,395.292,521.422
+Polynomial LR D,validation,relative_humidity_fcst_pct,857,97.546,48.643,363.884,466.552
+Polynomial LR D,validation,solar_radiation_fcst_j_m2,499,564.085,-84.163,374.603,475.979
+Polynomial LR D,validation,solar_radiation_fcst_j_m2,498,16882.549,-33.366,398.691,520.595
+Polynomial LR D,validation,solar_radiation_fcst_j_m2,499,69914.750,-34.983,454.957,613.867
+Polynomial LR D,validation,solar_radiation_fcst_j_m2,498,169207.295,41.517,581.665,777.968
+Polynomial LR D,validation,solar_radiation_fcst_j_m2,499,329119.273,193.377,594.228,782.936
+Polynomial LR D,validation,solar_radiation_fcst_j_m2,498,570789.641,287.488,683.009,851.766
+Polynomial LR D,validation,solar_radiation_fcst_j_m2,498,896831.322,325.099,733.612,902.381
+Polynomial LR D,validation,solar_radiation_fcst_j_m2,499,1343982.773,319.325,747.395,911.605
+Polynomial LR D,validation,solar_radiation_fcst_j_m2,498,1866243.537,345.430,834.759,1014.684
+Polynomial LR D,validation,solar_radiation_fcst_j_m2,499,2592089.126,104.350,692.362,919.272
+Polynomial LR D,validation,t_fcst_error_c,857,-2.961,447.307,661.649,765.669
+Polynomial LR D,validation,t_fcst_error_c,857,-1.724,280.614,543.680,685.838
+Polynomial LR D,validation,t_fcst_error_c,857,-1.188,212.455,523.103,694.665
+Polynomial LR D,validation,t_fcst_error_c,856,-0.797,45.423,462.536,629.300
+Polynomial LR D,validation,t_fcst_error_c,857,-0.448,87.984,478.684,658.235
+Polynomial LR D,validation,t_fcst_error_c,857,-0.055,25.029,473.552,671.898
+Polynomial LR D,validation,t_fcst_error_c,856,0.372,-22.858,476.253,662.336
+Polynomial LR D,validation,t_fcst_error_c,857,0.908,-84.049,450.189,609.903
+Polynomial LR D,validation,t_fcst_error_c,857,1.677,-110.926,408.807,547.001
+Polynomial LR D,validation,t_fcst_error_c,857,3.407,-206.542,446.112,602.767
+Polynomial LR D,validation,q_fcst_error_mj,499,-0.819,860.528,1036.485,909.611
+Polynomial LR D,validation,q_fcst_error_mj,498,-0.286,261.933,675.228,850.316
+Polynomial LR D,validation,q_fcst_error_mj,499,-0.131,158.294,569.366,720.068
+Polynomial LR D,validation,q_fcst_error_mj,498,-0.057,153.386,515.532,645.683
+Polynomial LR D,validation,q_fcst_error_mj,499,-0.020,122.899,429.225,559.982
+Polynomial LR D,validation,q_fcst_error_mj,498,-0.005,91.990,450.066,596.267
+Polynomial LR D,validation,q_fcst_error_mj,498,0.003,32.462,418.996,554.264
+Polynomial LR D,validation,q_fcst_error_mj,499,0.036,175.118,565.960,746.703
+Polynomial LR D,validation,q_fcst_error_mj,498,0.137,38.514,598.560,792.472
+Polynomial LR D,validation,q_fcst_error_mj,499,0.606,-431.825,834.711,1027.012
+Random Forest D,held-out after change,forecast,435,9802.163,-674.871,790.108,953.286
+Random Forest D,held-out after change,forecast,434,10341.959,-356.543,547.987,855.018
+Random Forest D,held-out after change,forecast,434,10648.178,-470.284,662.976,981.460
+Random Forest D,held-out after change,forecast,435,10988.309,-732.901,936.856,1117.574
+Random Forest D,held-out after change,forecast,434,11291.097,-860.991,1021.203,1077.339
+Random Forest D,held-out after change,forecast,434,11658.375,-574.338,772.198,865.786
+Random Forest D,held-out after change,forecast,435,12032.260,-463.012,718.094,835.636
+Random Forest D,held-out after change,forecast,434,12450.219,-290.261,519.870,645.418
+Random Forest D,held-out after change,forecast,434,12891.937,-315.066,488.194,559.876
+Random Forest D,held-out after change,forecast,435,13572.464,-249.804,493.556,607.480
+Random Forest D,held-out after change,demand_mw,435,9912.153,236.515,323.803,470.540
+Random Forest D,held-out after change,demand_mw,434,10499.669,-23.973,275.484,451.382
+Random Forest D,held-out after change,demand_mw,434,10892.606,-146.576,423.095,598.504
+Random Forest D,held-out after change,demand_mw,435,11324.183,-187.121,444.738,611.221
+Random Forest D,held-out after change,demand_mw,434,11834.392,-169.138,431.966,601.353
+Random Forest D,held-out after change,demand_mw,434,12426.824,-380.384,558.512,716.613
+Random Forest D,held-out after change,demand_mw,435,12873.344,-827.202,904.546,943.369
+Random Forest D,held-out after change,demand_mw,434,13177.642,-1132.826,1183.071,918.455
+Random Forest D,held-out after change,demand_mw,434,13520.116,-1119.649,1156.141,905.080
+Random Forest D,held-out after change,demand_mw,435,14204.567,-1237.961,1249.723,895.511
+Random Forest D,held-out after change,temperature_fcst_c,435,6.280,-334.698,655.238,938.107
+Random Forest D,held-out after change,temperature_fcst_c,434,10.070,-345.386,681.650,973.201
+Random Forest D,held-out after change,temperature_fcst_c,434,12.371,-168.071,543.626,823.619
+Random Forest D,held-out after change,temperature_fcst_c,435,14.056,-311.544,533.896,794.925
+Random Forest D,held-out after change,temperature_fcst_c,434,15.589,-140.086,392.393,618.698
+Random Forest D,held-out after change,temperature_fcst_c,434,16.783,-294.707,486.121,698.032
+Random Forest D,held-out after change,temperature_fcst_c,435,17.938,-447.167,571.511,729.765
+Random Forest D,held-out after change,temperature_fcst_c,434,19.278,-591.397,682.169,717.815
+Random Forest D,held-out after change,temperature_fcst_c,434,21.209,-896.413,939.148,805.272
+Random Forest D,held-out after change,temperature_fcst_c,435,25.469,-1457.612,1464.632,884.757
+Random Forest D,held-out after change,relative_humidity_fcst_pct,435,43.019,-1270.223,1332.863,1024.307
+Random Forest D,held-out after change,relative_humidity_fcst_pct,434,56.291,-1203.001,1290.921,1010.821
+Random Forest D,held-out after change,relative_humidity_fcst_pct,434,63.484,-921.434,1018.019,944.735
+Random Forest D,held-out after change,relative_humidity_fcst_pct,435,70.052,-593.980,724.752,808.233
+Random Forest D,held-out after change,relative_humidity_fcst_pct,434,75.598,-379.098,617.315,774.329
+Random Forest D,held-out after change,relative_humidity_fcst_pct,434,80.630,-251.285,485.683,672.302
+Random Forest D,held-out after change,relative_humidity_fcst_pct,435,84.924,-187.979,399.184,575.607
+Random Forest D,held-out after change,relative_humidity_fcst_pct,434,88.881,-70.040,345.411,517.374
+Random Forest D,held-out after change,relative_humidity_fcst_pct,434,92.744,-42.061,387.233,610.851
+Random Forest D,held-out after change,relative_humidity_fcst_pct,435,96.141,-68.969,349.966,521.553
+Random Forest D,held-out after change,solar_radiation_fcst_j_m2,306,736.705,-57.267,273.021,370.790
+Random Forest D,held-out after change,solar_radiation_fcst_j_m2,305,24952.046,-80.896,372.511,493.564
+Random Forest D,held-out after change,solar_radiation_fcst_j_m2,305,110612.253,-162.416,437.853,595.394
+Random Forest D,held-out after change,solar_radiation_fcst_j_m2,305,297111.216,-102.056,463.910,677.108
+Random Forest D,held-out after change,solar_radiation_fcst_j_m2,305,540085.120,-231.370,453.644,574.102
+Random Forest D,held-out after change,solar_radiation_fcst_j_m2,305,870814.199,-437.403,620.119,674.471
+Random Forest D,held-out after change,solar_radiation_fcst_j_m2,305,1257647.923,-854.962,926.474,697.720
+Random Forest D,held-out after change,solar_radiation_fcst_j_m2,305,1678779.606,-1396.221,1417.901,699.605
+Random Forest D,held-out after change,solar_radiation_fcst_j_m2,305,2185342.246,-1791.098,1797.581,727.189
+Random Forest D,held-out after change,solar_radiation_fcst_j_m2,305,2774836.727,-2018.488,2018.957,688.221
+Random Forest D,held-out after change,t_fcst_error_c,435,-2.779,-652.685,816.401,888.619
+Random Forest D,held-out after change,t_fcst_error_c,434,-1.670,-630.531,848.526,995.115
+Random Forest D,held-out after change,t_fcst_error_c,434,-1.157,-712.111,871.577,952.008
+Random Forest D,held-out after change,t_fcst_error_c,435,-0.727,-540.670,754.496,930.775
+Random Forest D,held-out after change,t_fcst_error_c,434,-0.317,-562.035,723.970,909.439
+Random Forest D,held-out after change,t_fcst_error_c,434,0.080,-521.191,725.630,921.974
+Random Forest D,held-out after change,t_fcst_error_c,435,0.497,-506.555,696.119,911.026
+Random Forest D,held-out after change,t_fcst_error_c,434,1.036,-357.707,562.575,848.737
+Random Forest D,held-out after change,t_fcst_error_c,434,1.878,-220.093,493.341,730.212
+Random Forest D,held-out after change,t_fcst_error_c,435,3.448,-284.805,458.899,629.113
+Random Forest D,held-out after change,q_fcst_error_mj,306,-0.919,-496.148,654.075,743.389
+Random Forest D,held-out after change,q_fcst_error_mj,305,-0.365,-680.593,838.650,874.324
+Random Forest D,held-out after change,q_fcst_error_mj,305,-0.164,-791.002,974.960,991.953
+Random Forest D,held-out after change,q_fcst_error_mj,305,-0.072,-885.974,1079.011,1080.490
+Random Forest D,held-out after change,q_fcst_error_mj,305,-0.022,-583.367,802.501,963.556
+Random Forest D,held-out after change,q_fcst_error_mj,305,-0.002,-197.854,388.712,620.448
+Random Forest D,held-out after change,q_fcst_error_mj,305,0.005,-328.609,591.175,879.075
+Random Forest D,held-out after change,q_fcst_error_mj,305,0.047,-691.418,870.197,940.674
+Random Forest D,held-out after change,q_fcst_error_mj,305,0.196,-912.265,1007.671,896.542
+Random Forest D,held-out after change,q_fcst_error_mj,305,0.738,-1563.506,1573.769,785.169
+Random Forest D,held-out before change,forecast,423,9904.534,302.501,438.731,590.616
+Random Forest D,held-out before change,forecast,422,10339.240,176.716,370.936,530.021
+Random Forest D,held-out before change,forecast,422,10759.547,258.260,501.892,711.233
+Random Forest D,held-out before change,forecast,423,11279.482,202.665,547.512,786.017
+Random Forest D,held-out before change,forecast,422,11859.358,62.932,642.720,890.380
+Random Forest D,held-out before change,forecast,422,12469.023,125.490,653.517,873.777
+Random Forest D,held-out before change,forecast,423,13078.471,-9.761,647.492,862.119
+Random Forest D,held-out before change,forecast,422,13690.051,112.455,542.845,750.578
+Random Forest D,held-out before change,forecast,422,14370.266,179.838,592.981,782.599
+Random Forest D,held-out before change,forecast,423,15413.905,157.060,478.241,686.864
+Random Forest D,held-out before change,demand_mw,423,9237.034,996.029,1009.144,782.231
+Random Forest D,held-out before change,demand_mw,422,10067.305,339.267,395.926,545.965
+Random Forest D,held-out before change,demand_mw,422,10535.783,224.018,395.416,573.927
+Random Forest D,held-out before change,demand_mw,423,11046.658,223.191,466.283,683.878
+Random Forest D,held-out before change,demand_mw,422,11678.822,238.400,510.751,694.328
+Random Forest D,held-out before change,demand_mw,422,12350.566,171.164,493.666,662.627
+Random Forest D,held-out before change,demand_mw,423,13062.657,67.137,537.169,713.638
+Random Forest D,held-out before change,demand_mw,422,13692.004,-130.269,551.499,732.825
+Random Forest D,held-out before change,demand_mw,422,14406.673,-206.940,534.481,668.795
+Random Forest D,held-out before change,demand_mw,423,15518.595,-354.503,521.532,640.847
+Random Forest D,held-out before change,temperature_fcst_c,423,-1.378,-223.559,392.971,499.558
+Random Forest D,held-out before change,temperature_fcst_c,422,1.232,-220.779,489.966,709.847
+Random Forest D,held-out before change,temperature_fcst_c,422,3.131,155.143,511.338,760.474
+Random Forest D,held-out before change,temperature_fcst_c,423,5.070,202.070,562.924,796.644
+Random Forest D,held-out before change,temperature_fcst_c,423,6.697,291.632,605.977,801.925
+Random Forest D,held-out before change,temperature_fcst_c,421,7.915,267.536,548.665,713.260
+Random Forest D,held-out before change,temperature_fcst_c,423,9.046,279.256,581.897,771.121
+Random Forest D,held-out before change,temperature_fcst_c,422,10.226,162.187,494.447,680.802
+Random Forest D,held-out before change,temperature_fcst_c,422,12.085,305.222,608.465,782.856
+Random Forest D,held-out before change,temperature_fcst_c,423,15.069,349.499,619.976,768.308
+Random Forest D,held-out before change,relative_humidity_fcst_pct,423,66.168,545.065,918.456,1056.123
+Random Forest D,held-out before change,relative_humidity_fcst_pct,422,78.649,253.513,643.842,845.532
+Random Forest D,held-out before change,relative_humidity_fcst_pct,422,83.607,102.867,594.330,836.719
+Random Forest D,held-out before change,relative_humidity_fcst_pct,423,86.986,95.789,485.542,681.680
+Random Forest D,held-out before change,relative_humidity_fcst_pct,422,89.646,123.298,519.789,711.931
+Random Forest D,held-out before change,relative_humidity_fcst_pct,422,91.768,98.928,464.629,706.676
+Random Forest D,held-out before change,relative_humidity_fcst_pct,423,93.280,63.444,443.560,613.001
+Random Forest D,held-out before change,relative_humidity_fcst_pct,422,94.598,97.594,415.302,541.030
+Random Forest D,held-out before change,relative_humidity_fcst_pct,422,95.951,77.513,414.433,594.918
+Random Forest D,held-out before change,relative_humidity_fcst_pct,423,98.078,109.762,516.387,746.716
+Random Forest D,held-out before change,solar_radiation_fcst_j_m2,194,435.767,113.756,469.172,665.542
+Random Forest D,held-out before change,solar_radiation_fcst_j_m2,193,8644.388,-37.758,471.004,611.757
+Random Forest D,held-out before change,solar_radiation_fcst_j_m2,193,34139.159,-91.910,628.221,828.718
+Random Forest D,held-out before change,solar_radiation_fcst_j_m2,193,84374.769,21.003,707.514,922.379
+Random Forest D,held-out before change,solar_radiation_fcst_j_m2,193,157973.470,-12.080,740.919,968.990
+Random Forest D,held-out before change,solar_radiation_fcst_j_m2,193,260320.026,-103.979,776.523,990.374
+Random Forest D,held-out before change,solar_radiation_fcst_j_m2,193,389885.420,291.410,855.257,1044.124
+Random Forest D,held-out before change,solar_radiation_fcst_j_m2,193,561056.115,328.141,911.504,1102.695
+Random Forest D,held-out before change,solar_radiation_fcst_j_m2,193,826988.336,659.484,1074.107,1107.404
+Random Forest D,held-out before change,solar_radiation_fcst_j_m2,193,1426554.584,1324.022,1358.684,780.276
+Random Forest D,held-out before change,t_fcst_error_c,423,-2.658,539.416,802.251,886.344
+Random Forest D,held-out before change,t_fcst_error_c,422,-1.681,258.104,615.247,830.570
+Random Forest D,held-out before change,t_fcst_error_c,422,-1.261,243.681,564.483,737.353
+Random Forest D,held-out before change,t_fcst_error_c,423,-0.947,188.222,519.126,704.487
+Random Forest D,held-out before change,t_fcst_error_c,422,-0.687,208.521,580.850,802.990
+Random Forest D,held-out before change,t_fcst_error_c,422,-0.412,168.538,525.672,757.409
+Random Forest D,held-out before change,t_fcst_error_c,423,-0.085,126.481,521.857,744.588
+Random Forest D,held-out before change,t_fcst_error_c,422,0.348,62.531,493.524,699.587
+Random Forest D,held-out before change,t_fcst_error_c,422,1.030,-80.174,436.400,629.657
+Random Forest D,held-out before change,t_fcst_error_c,423,2.725,-147.293,357.246,522.570
+Random Forest D,held-out before change,q_fcst_error_mj,194,-0.527,1021.528,1217.548,1068.259
+Random Forest D,held-out before change,q_fcst_error_mj,193,-0.211,302.515,869.541,996.049
+Random Forest D,held-out before change,q_fcst_error_mj,193,-0.105,-32.197,773.697,977.140
+Random Forest D,held-out before change,q_fcst_error_mj,193,-0.049,239.750,765.765,940.916
+Random Forest D,held-out before change,q_fcst_error_mj,193,-0.017,128.069,631.426,829.921
+Random Forest D,held-out before change,q_fcst_error_mj,193,-0.005,194.416,577.512,801.466
+Random Forest D,held-out before change,q_fcst_error_mj,193,0.004,236.348,575.684,768.549
+Random Forest D,held-out before change,q_fcst_error_mj,193,0.034,398.177,843.890,997.252
+Random Forest D,held-out before change,q_fcst_error_mj,193,0.113,44.607,826.092,1080.199
+Random Forest D,held-out before change,q_fcst_error_mj,193,0.357,-45.828,907.876,1141.817
+Random Forest D,validation,forecast,857,9194.612,524.262,800.213,898.202
+Random Forest D,validation,forecast,857,10173.717,296.987,489.033,684.706
+Random Forest D,validation,forecast,857,10533.071,202.752,420.475,622.344
+Random Forest D,validation,forecast,856,10891.392,158.561,445.222,682.385
+Random Forest D,validation,forecast,857,11270.465,116.012,545.349,815.597
+Random Forest D,validation,forecast,857,11720.382,112.430,501.546,715.482
+Random Forest D,validation,forecast,856,12299.395,88.309,483.377,689.929
+Random Forest D,validation,forecast,857,12978.991,43.505,498.099,693.699
+Random Forest D,validation,forecast,857,13989.496,1.525,452.533,648.858
+Random Forest D,validation,forecast,857,15331.209,-9.794,390.646,532.631
+Random Forest D,validation,demand_mw,857,8281.683,1200.760,1222.499,737.962
+Random Forest D,validation,demand_mw,857,9797.353,434.863,509.555,545.472
+Random Forest D,validation,demand_mw,857,10320.375,234.830,349.470,464.021
+Random Forest D,validation,demand_mw,856,10720.220,163.604,330.167,459.039
+Random Forest D,validation,demand_mw,857,11151.991,74.430,341.345,500.327
+Random Forest D,validation,demand_mw,857,11659.952,89.218,370.162,494.203
+Random Forest D,validation,demand_mw,856,12293.200,19.936,411.019,571.003
+Random Forest D,validation,demand_mw,857,13052.140,-151.859,515.432,739.320
+Random Forest D,validation,demand_mw,857,14075.271,-209.802,521.700,760.999
+Random Forest D,validation,demand_mw,857,15496.075,-321.505,454.927,564.774
+Random Forest D,validation,temperature_fcst_c,857,1.399,-29.335,389.547,592.719
+Random Forest D,validation,temperature_fcst_c,857,4.462,-34.876,361.851,559.209
+Random Forest D,validation,temperature_fcst_c,857,6.430,30.452,424.584,676.784
+Random Forest D,validation,temperature_fcst_c,856,8.180,145.840,451.330,680.124
+Random Forest D,validation,temperature_fcst_c,857,9.906,76.535,414.847,608.585
+Random Forest D,validation,temperature_fcst_c,857,11.933,236.851,505.637,685.902
+Random Forest D,validation,temperature_fcst_c,856,13.941,320.532,565.126,750.084
+Random Forest D,validation,temperature_fcst_c,857,16.156,350.099,581.222,734.826
+Random Forest D,validation,temperature_fcst_c,857,18.737,273.678,641.489,841.236
+Random Forest D,validation,temperature_fcst_c,857,23.500,165.030,690.963,885.228
+Random Forest D,validation,relative_humidity_fcst_pct,857,46.701,552.843,828.276,896.323
+Random Forest D,validation,relative_humidity_fcst_pct,857,59.127,346.508,669.891,854.062
+Random Forest D,validation,relative_humidity_fcst_pct,857,67.134,243.905,569.527,771.796
+Random Forest D,validation,relative_humidity_fcst_pct,856,74.248,193.328,512.917,708.723
+Random Forest D,validation,relative_humidity_fcst_pct,857,80.334,141.419,440.162,647.659
+Random Forest D,validation,relative_humidity_fcst_pct,857,85.067,109.061,430.822,629.606
+Random Forest D,validation,relative_humidity_fcst_pct,856,89.066,44.914,408.630,631.183
+Random Forest D,validation,relative_humidity_fcst_pct,857,92.156,-15.557,407.879,603.743
+Random Forest D,validation,relative_humidity_fcst_pct,857,94.616,-74.727,395.532,607.711
+Random Forest D,validation,relative_humidity_fcst_pct,857,97.546,-7.155,362.850,539.840
+Random Forest D,validation,solar_radiation_fcst_j_m2,499,564.085,42.036,298.813,426.574
+Random Forest D,validation,solar_radiation_fcst_j_m2,498,16882.549,-38.742,392.099,572.310
+Random Forest D,validation,solar_radiation_fcst_j_m2,499,69914.750,-221.006,590.299,792.266
+Random Forest D,validation,solar_radiation_fcst_j_m2,498,169207.295,-118.971,665.942,883.404
+Random Forest D,validation,solar_radiation_fcst_j_m2,499,329119.273,78.426,659.834,866.830
+Random Forest D,validation,solar_radiation_fcst_j_m2,498,570789.641,242.546,703.294,884.561
+Random Forest D,validation,solar_radiation_fcst_j_m2,498,896831.322,367.053,804.315,938.043
+Random Forest D,validation,solar_radiation_fcst_j_m2,499,1343982.773,521.022,845.931,899.605
+Random Forest D,validation,solar_radiation_fcst_j_m2,498,1866243.537,653.029,958.853,973.350
+Random Forest D,validation,solar_radiation_fcst_j_m2,499,2592089.126,796.793,1009.997,945.648
+Random Forest D,validation,t_fcst_error_c,857,-2.961,510.990,725.702,818.059
+Random Forest D,validation,t_fcst_error_c,857,-1.724,356.798,635.216,786.662
+Random Forest D,validation,t_fcst_error_c,857,-1.188,275.972,619.291,832.378
+Random Forest D,validation,t_fcst_error_c,856,-0.797,119.482,520.767,740.608
+Random Forest D,validation,t_fcst_error_c,857,-0.448,201.990,507.039,714.380
+Random Forest D,validation,t_fcst_error_c,857,-0.055,131.794,462.470,690.004
+Random Forest D,validation,t_fcst_error_c,856,0.372,50.710,445.071,655.743
+Random Forest D,validation,t_fcst_error_c,857,0.908,5.326,406.745,588.034
+Random Forest D,validation,t_fcst_error_c,857,1.677,-19.763,370.351,544.310
+Random Forest D,validation,t_fcst_error_c,857,3.407,-98.840,333.886,543.154
+Random Forest D,validation,q_fcst_error_mj,499,-0.819,804.928,1035.881,985.402
+Random Forest D,validation,q_fcst_error_mj,498,-0.286,142.982,824.167,1040.259
+Random Forest D,validation,q_fcst_error_mj,499,-0.131,118.695,704.703,908.021
+Random Forest D,validation,q_fcst_error_mj,498,-0.057,253.548,686.238,854.796
+Random Forest D,validation,q_fcst_error_mj,499,-0.020,262.527,494.484,612.788
+Random Forest D,validation,q_fcst_error_mj,498,-0.005,216.412,451.213,604.969
+Random Forest D,validation,q_fcst_error_mj,498,0.003,175.982,429.230,590.060
+Random Forest D,validation,q_fcst_error_mj,499,0.036,334.125,758.684,901.073
+Random Forest D,validation,q_fcst_error_mj,498,0.137,152.572,734.149,957.964
+Random Forest D,validation,q_fcst_error_mj,499,0.606,-139.912,809.827,1051.262
+SARIMA A,held-out after change,forecast,435,9927.756,-143.945,308.620,650.556
+SARIMA A,held-out after change,forecast,434,10494.373,-34.730,221.917,325.145
+SARIMA A,held-out after change,forecast,434,10913.711,-70.751,280.152,431.508
+SARIMA A,held-out after change,forecast,435,11366.203,-1.387,310.449,450.665
+SARIMA A,held-out after change,forecast,434,11871.779,-11.340,383.047,549.783
+SARIMA A,held-out after change,forecast,434,12415.032,-125.302,434.778,555.339
+SARIMA A,held-out after change,forecast,435,12817.329,-48.509,456.856,649.096
+SARIMA A,held-out after change,forecast,434,13127.642,-24.467,402.124,567.610
+SARIMA A,held-out after change,forecast,434,13460.115,27.489,383.009,544.542
+SARIMA A,held-out after change,forecast,435,13990.669,151.663,512.686,683.534
+SARIMA A,held-out after change,demand_mw,435,9912.153,166.357,284.229,456.594
+SARIMA A,held-out after change,demand_mw,434,10499.669,81.053,269.999,488.314
+SARIMA A,held-out after change,demand_mw,434,10892.606,134.356,344.012,602.799
+SARIMA A,held-out after change,demand_mw,435,11324.183,83.048,328.357,481.474
+SARIMA A,held-out after change,demand_mw,434,11834.392,14.919,330.554,450.960
+SARIMA A,held-out after change,demand_mw,434,12426.824,26.862,396.436,606.218
+SARIMA A,held-out after change,demand_mw,435,12873.344,-83.478,380.843,590.273
+SARIMA A,held-out after change,demand_mw,434,13177.642,-41.808,371.983,488.619
+SARIMA A,held-out after change,demand_mw,434,13520.116,-149.659,384.572,498.965
+SARIMA A,held-out after change,demand_mw,435,14204.567,-512.229,602.637,550.100
+SARIMA A,held-out after change,temperature_fcst_c,435,6.280,-134.791,440.654,724.551
+SARIMA A,held-out after change,temperature_fcst_c,434,10.070,-61.511,471.058,824.693
+SARIMA A,held-out after change,temperature_fcst_c,434,12.371,141.858,413.471,622.669
+SARIMA A,held-out after change,temperature_fcst_c,435,14.056,9.720,332.094,491.676
+SARIMA A,held-out after change,temperature_fcst_c,434,15.589,71.960,305.162,452.588
+SARIMA A,held-out after change,temperature_fcst_c,434,16.783,-5.084,311.731,442.624
+SARIMA A,held-out after change,temperature_fcst_c,435,17.938,43.263,311.451,418.954
+SARIMA A,held-out after change,temperature_fcst_c,434,19.278,0.277,347.312,453.489
+SARIMA A,held-out after change,temperature_fcst_c,434,21.209,-80.920,358.595,438.664
+SARIMA A,held-out after change,temperature_fcst_c,435,25.469,-265.349,402.345,413.775
+SARIMA A,held-out after change,relative_humidity_fcst_pct,435,43.019,53.137,494.956,707.899
+SARIMA A,held-out after change,relative_humidity_fcst_pct,434,56.291,104.601,416.766,557.840
+SARIMA A,held-out after change,relative_humidity_fcst_pct,434,63.484,19.061,349.131,480.022
+SARIMA A,held-out after change,relative_humidity_fcst_pct,435,70.052,-24.597,388.414,545.101
+SARIMA A,held-out after change,relative_humidity_fcst_pct,434,75.598,-34.699,370.721,538.202
+SARIMA A,held-out after change,relative_humidity_fcst_pct,434,80.630,-37.960,327.428,474.557
+SARIMA A,held-out after change,relative_humidity_fcst_pct,435,84.924,-65.176,286.131,410.997
+SARIMA A,held-out after change,relative_humidity_fcst_pct,434,88.881,-13.233,278.909,415.449
+SARIMA A,held-out after change,relative_humidity_fcst_pct,434,92.744,-94.602,366.196,631.565
+SARIMA A,held-out after change,relative_humidity_fcst_pct,435,96.141,-187.391,414.997,667.005
+SARIMA A,held-out after change,solar_radiation_fcst_j_m2,306,736.705,-46.077,245.406,332.783
+SARIMA A,held-out after change,solar_radiation_fcst_j_m2,305,24952.046,-180.841,394.681,515.152
+SARIMA A,held-out after change,solar_radiation_fcst_j_m2,305,110612.253,-279.920,488.043,699.924
+SARIMA A,held-out after change,solar_radiation_fcst_j_m2,305,297111.216,-132.849,479.360,744.619
+SARIMA A,held-out after change,solar_radiation_fcst_j_m2,305,540085.120,-72.626,383.344,571.763
+SARIMA A,held-out after change,solar_radiation_fcst_j_m2,305,870814.199,33.920,432.102,605.873
+SARIMA A,held-out after change,solar_radiation_fcst_j_m2,305,1257647.923,97.013,434.329,592.012
+SARIMA A,held-out after change,solar_radiation_fcst_j_m2,305,1678779.606,65.810,428.494,592.576
+SARIMA A,held-out after change,solar_radiation_fcst_j_m2,305,2185342.246,77.435,479.250,686.970
+SARIMA A,held-out after change,solar_radiation_fcst_j_m2,305,2774836.727,39.335,487.408,658.380
+SARIMA A,held-out after change,t_fcst_error_c,435,-2.779,-2.305,347.203,495.798
+SARIMA A,held-out after change,t_fcst_error_c,434,-1.670,-68.750,437.206,709.919
+SARIMA A,held-out after change,t_fcst_error_c,434,-1.157,-74.392,419.518,582.254
+SARIMA A,held-out after change,t_fcst_error_c,435,-0.727,-7.765,407.343,637.279
+SARIMA A,held-out after change,t_fcst_error_c,434,-0.317,17.071,358.210,542.806
+SARIMA A,held-out after change,t_fcst_error_c,434,0.080,-0.789,433.761,674.299
+SARIMA A,held-out after change,t_fcst_error_c,435,0.497,19.110,372.309,549.327
+SARIMA A,held-out after change,t_fcst_error_c,434,1.036,-13.188,301.916,437.043
+SARIMA A,held-out after change,t_fcst_error_c,434,1.878,-23.901,310.063,427.177
+SARIMA A,held-out after change,t_fcst_error_c,435,3.448,-126.198,306.469,399.444
+SARIMA A,held-out after change,q_fcst_error_mj,306,-0.919,25.465,407.287,619.813
+SARIMA A,held-out after change,q_fcst_error_mj,305,-0.365,-97.312,533.335,789.132
+SARIMA A,held-out after change,q_fcst_error_mj,305,-0.164,-86.585,506.000,737.521
+SARIMA A,held-out after change,q_fcst_error_mj,305,-0.072,-50.645,472.462,707.504
+SARIMA A,held-out after change,q_fcst_error_mj,305,-0.022,-61.802,379.610,533.603
+SARIMA A,held-out after change,q_fcst_error_mj,305,-0.002,-39.095,257.025,375.572
+SARIMA A,held-out after change,q_fcst_error_mj,305,0.005,-24.652,339.957,502.205
+SARIMA A,held-out after change,q_fcst_error_mj,305,0.047,-25.567,449.307,634.696
+SARIMA A,held-out after change,q_fcst_error_mj,305,0.196,34.633,442.896,608.873
+SARIMA A,held-out after change,q_fcst_error_mj,305,0.738,-73.476,464.008,585.834
+SARIMA A,held-out before change,forecast,423,9445.180,-328.357,567.516,960.646
+SARIMA A,held-out before change,forecast,422,10153.816,-63.011,340.153,624.089
+SARIMA A,held-out before change,forecast,422,10610.899,22.590,381.930,683.419
+SARIMA A,held-out before change,forecast,423,11117.995,48.229,563.985,967.805
+SARIMA A,held-out before change,forecast,422,11735.987,135.426,634.941,967.574
+SARIMA A,held-out before change,forecast,422,12369.747,71.648,659.950,946.521
+SARIMA A,held-out before change,forecast,423,13028.870,9.248,581.667,842.892
+SARIMA A,held-out before change,forecast,422,13658.358,70.873,537.059,803.075
+SARIMA A,held-out before change,forecast,422,14365.763,194.042,599.578,804.829
+SARIMA A,held-out before change,forecast,423,15517.608,248.072,531.534,744.226
+SARIMA A,held-out before change,demand_mw,423,9237.034,672.786,827.012,1117.523
+SARIMA A,held-out before change,demand_mw,422,10067.305,189.213,355.662,611.677
+SARIMA A,held-out before change,demand_mw,422,10535.783,89.903,367.584,651.365
+SARIMA A,held-out before change,demand_mw,423,11046.658,118.028,470.157,781.241
+SARIMA A,held-out before change,demand_mw,422,11678.822,114.852,516.514,784.055
+SARIMA A,held-out before change,demand_mw,422,12350.566,23.159,530.337,780.098
+SARIMA A,held-out before change,demand_mw,423,13062.657,-109.430,656.388,1020.210
+SARIMA A,held-out before change,demand_mw,422,13692.004,-210.315,573.050,838.589
+SARIMA A,held-out before change,demand_mw,422,14406.673,-232.923,577.069,765.406
+SARIMA A,held-out before change,demand_mw,423,15518.595,-247.595,523.989,662.061
+SARIMA A,held-out before change,temperature_fcst_c,423,-1.378,-132.452,332.987,470.970
+SARIMA A,held-out before change,temperature_fcst_c,422,1.232,-238.950,497.457,755.689
+SARIMA A,held-out before change,temperature_fcst_c,422,3.131,52.842,554.393,952.852
+SARIMA A,held-out before change,temperature_fcst_c,423,5.070,223.053,541.903,886.076
+SARIMA A,held-out before change,temperature_fcst_c,423,6.697,196.260,661.552,1010.476
+SARIMA A,held-out before change,temperature_fcst_c,421,7.915,143.023,583.633,861.223
+SARIMA A,held-out before change,temperature_fcst_c,423,9.046,104.075,600.773,886.054
+SARIMA A,held-out before change,temperature_fcst_c,422,10.226,26.351,525.791,773.739
+SARIMA A,held-out before change,temperature_fcst_c,422,12.085,-7.234,588.029,932.658
+SARIMA A,held-out before change,temperature_fcst_c,423,15.069,41.053,512.220,804.396
+SARIMA A,held-out before change,relative_humidity_fcst_pct,423,66.168,746.763,1071.901,1271.533
+SARIMA A,held-out before change,relative_humidity_fcst_pct,422,78.649,96.729,665.362,959.102
+SARIMA A,held-out before change,relative_humidity_fcst_pct,422,83.607,-6.829,586.952,869.866
+SARIMA A,held-out before change,relative_humidity_fcst_pct,423,86.986,-36.886,495.709,753.587
+SARIMA A,held-out before change,relative_humidity_fcst_pct,422,89.646,-25.278,467.879,718.540
+SARIMA A,held-out before change,relative_humidity_fcst_pct,422,91.768,-20.750,444.980,746.409
+SARIMA A,held-out before change,relative_humidity_fcst_pct,423,93.280,-130.935,444.627,732.181
+SARIMA A,held-out before change,relative_humidity_fcst_pct,422,94.598,-68.244,362.654,554.746
+SARIMA A,held-out before change,relative_humidity_fcst_pct,422,95.951,-91.477,345.445,548.946
+SARIMA A,held-out before change,relative_humidity_fcst_pct,423,98.078,-55.629,512.140,813.960
+SARIMA A,held-out before change,solar_radiation_fcst_j_m2,194,435.767,70.611,370.386,531.391
+SARIMA A,held-out before change,solar_radiation_fcst_j_m2,193,8644.388,-145.825,475.736,607.788
+SARIMA A,held-out before change,solar_radiation_fcst_j_m2,193,34139.159,-346.699,695.895,917.759
+SARIMA A,held-out before change,solar_radiation_fcst_j_m2,193,84374.769,-301.567,759.340,1026.471
+SARIMA A,held-out before change,solar_radiation_fcst_j_m2,193,157973.470,-423.230,906.223,1253.306
+SARIMA A,held-out before change,solar_radiation_fcst_j_m2,193,260320.026,-316.630,845.099,1048.842
+SARIMA A,held-out before change,solar_radiation_fcst_j_m2,193,389885.420,24.636,923.354,1129.653
+SARIMA A,held-out before change,solar_radiation_fcst_j_m2,193,561056.115,138.143,996.938,1266.699
+SARIMA A,held-out before change,solar_radiation_fcst_j_m2,193,826988.336,545.952,1229.487,1403.134
+SARIMA A,held-out before change,solar_radiation_fcst_j_m2,193,1426554.584,1405.520,1587.654,1297.405
+SARIMA A,held-out before change,t_fcst_error_c,423,-2.658,314.297,743.383,1004.127
+SARIMA A,held-out before change,t_fcst_error_c,422,-1.681,95.694,616.920,944.259
+SARIMA A,held-out before change,t_fcst_error_c,422,-1.261,70.966,542.156,842.262
+SARIMA A,held-out before change,t_fcst_error_c,423,-0.947,62.372,501.098,785.414
+SARIMA A,held-out before change,t_fcst_error_c,422,-0.687,78.605,590.426,916.289
+SARIMA A,held-out before change,t_fcst_error_c,422,-0.412,7.101,541.543,883.610
+SARIMA A,held-out before change,t_fcst_error_c,423,-0.085,49.709,531.137,843.391
+SARIMA A,held-out before change,t_fcst_error_c,422,0.348,3.309,573.950,911.268
+SARIMA A,held-out before change,t_fcst_error_c,422,1.030,-95.487,456.874,769.496
+SARIMA A,held-out before change,t_fcst_error_c,423,2.725,-178.449,301.225,449.776
+SARIMA A,held-out before change,q_fcst_error_mj,194,-0.527,492.755,1215.107,1437.904
+SARIMA A,held-out before change,q_fcst_error_mj,193,-0.211,-212.108,1136.960,1443.371
+SARIMA A,held-out before change,q_fcst_error_mj,193,-0.105,-482.849,932.579,1111.661
+SARIMA A,held-out before change,q_fcst_error_mj,193,-0.049,-24.743,887.793,1204.309
+SARIMA A,held-out before change,q_fcst_error_mj,193,-0.017,48.389,564.158,820.363
+SARIMA A,held-out before change,q_fcst_error_mj,193,-0.005,191.140,548.776,818.570
+SARIMA A,held-out before change,q_fcst_error_mj,193,0.004,197.057,561.020,779.862
+SARIMA A,held-out before change,q_fcst_error_mj,193,0.034,457.329,899.372,1157.371
+SARIMA A,held-out before change,q_fcst_error_mj,193,0.113,25.395,962.778,1284.113
+SARIMA A,held-out before change,q_fcst_error_mj,193,0.357,-43.640,1077.191,1404.793
+SARIMA A,validation,forecast,857,8397.507,-430.215,1016.822,1347.178
+SARIMA A,validation,forecast,857,9871.699,-44.747,528.742,871.014
+SARIMA A,validation,forecast,857,10344.024,11.031,367.166,621.379
+SARIMA A,validation,forecast,856,10723.107,-3.626,397.102,691.322
+SARIMA A,validation,forecast,857,11137.798,47.691,444.510,750.385
+SARIMA A,validation,forecast,857,11627.879,92.582,460.807,731.739
+SARIMA A,validation,forecast,856,12251.474,59.415,485.340,729.151
+SARIMA A,validation,forecast,857,12991.721,90.642,482.134,703.663
+SARIMA A,validation,forecast,857,14041.589,42.984,467.222,685.688
+SARIMA A,validation,forecast,857,15488.385,161.275,439.905,626.304
+SARIMA A,validation,demand_mw,857,8281.683,625.979,1022.530,1132.890
+SARIMA A,validation,demand_mw,857,9797.353,104.454,464.337,731.404
+SARIMA A,validation,demand_mw,857,10320.375,19.054,359.751,667.439
+SARIMA A,validation,demand_mw,856,10720.220,34.964,340.781,591.178
+SARIMA A,validation,demand_mw,857,11151.991,-38.330,376.743,627.824
+SARIMA A,validation,demand_mw,857,11659.952,-33.153,437.263,678.471
+SARIMA A,validation,demand_mw,856,12293.200,-78.211,465.310,712.290
+SARIMA A,validation,demand_mw,857,13052.140,-236.811,622.871,988.741
+SARIMA A,validation,demand_mw,857,14075.271,-181.666,570.214,912.324
+SARIMA A,validation,demand_mw,857,15496.075,-189.364,429.861,582.556
+SARIMA A,validation,temperature_fcst_c,857,1.399,-94.340,338.795,561.791
+SARIMA A,validation,temperature_fcst_c,857,4.462,-48.496,349.687,612.202
+SARIMA A,validation,temperature_fcst_c,857,6.430,35.646,423.713,729.420
+SARIMA A,validation,temperature_fcst_c,856,8.180,102.026,472.177,773.874
+SARIMA A,validation,temperature_fcst_c,857,9.906,-6.167,439.853,767.653
+SARIMA A,validation,temperature_fcst_c,857,11.933,40.887,486.570,799.057
+SARIMA A,validation,temperature_fcst_c,856,13.941,60.242,547.172,862.121
+SARIMA A,validation,temperature_fcst_c,857,16.156,57.161,593.562,894.760
+SARIMA A,validation,temperature_fcst_c,857,18.737,-59.152,713.748,1063.531
+SARIMA A,validation,temperature_fcst_c,857,23.500,-60.652,724.632,949.138
+SARIMA A,validation,relative_humidity_fcst_pct,857,46.701,321.047,804.167,1013.719
+SARIMA A,validation,relative_humidity_fcst_pct,857,59.127,149.745,705.527,1014.654
+SARIMA A,validation,relative_humidity_fcst_pct,857,67.134,66.535,611.301,925.353
+SARIMA A,validation,relative_humidity_fcst_pct,856,74.248,5.462,517.553,840.092
+SARIMA A,validation,relative_humidity_fcst_pct,857,80.334,-15.549,439.107,738.412
+SARIMA A,validation,relative_humidity_fcst_pct,857,85.067,-39.755,423.812,689.447
+SARIMA A,validation,relative_humidity_fcst_pct,856,89.066,-80.252,415.527,722.315
+SARIMA A,validation,relative_humidity_fcst_pct,857,92.156,-129.659,404.336,634.522
+SARIMA A,validation,relative_humidity_fcst_pct,857,94.616,-177.877,425.360,758.717
+SARIMA A,validation,relative_humidity_fcst_pct,857,97.546,-72.817,343.119,575.826
+SARIMA A,validation,solar_radiation_fcst_j_m2,499,564.085,18.916,273.216,381.199
+SARIMA A,validation,solar_radiation_fcst_j_m2,498,16882.549,-133.437,396.245,574.309
+SARIMA A,validation,solar_radiation_fcst_j_m2,499,69914.750,-448.999,694.116,954.638
+SARIMA A,validation,solar_radiation_fcst_j_m2,498,169207.295,-315.101,664.558,912.878
+SARIMA A,validation,solar_radiation_fcst_j_m2,499,329119.273,-264.896,684.040,946.586
+SARIMA A,validation,solar_radiation_fcst_j_m2,498,570789.641,-81.671,751.670,1076.693
+SARIMA A,validation,solar_radiation_fcst_j_m2,498,896831.322,71.955,896.559,1184.159
+SARIMA A,validation,solar_radiation_fcst_j_m2,499,1343982.773,168.521,937.016,1236.205
+SARIMA A,validation,solar_radiation_fcst_j_m2,498,1866243.537,390.970,999.542,1268.021
+SARIMA A,validation,solar_radiation_fcst_j_m2,499,2592089.126,565.904,972.690,1081.985
+SARIMA A,validation,t_fcst_error_c,857,-2.961,121.562,661.820,943.639
+SARIMA A,validation,t_fcst_error_c,857,-1.724,124.881,630.298,913.397
+SARIMA A,validation,t_fcst_error_c,857,-1.188,74.075,617.285,937.549
+SARIMA A,validation,t_fcst_error_c,856,-0.797,-9.672,538.891,827.123
+SARIMA A,validation,t_fcst_error_c,857,-0.448,72.443,536.991,847.842
+SARIMA A,validation,t_fcst_error_c,857,-0.055,42.100,500.351,828.922
+SARIMA A,validation,t_fcst_error_c,856,0.372,-42.970,473.143,767.428
+SARIMA A,validation,t_fcst_error_c,857,0.908,-94.940,433.939,706.592
+SARIMA A,validation,t_fcst_error_c,857,1.677,-124.582,378.918,665.101
+SARIMA A,validation,t_fcst_error_c,857,3.407,-135.993,318.265,592.654
+SARIMA A,validation,q_fcst_error_mj,499,-0.819,-112.577,955.218,1233.158
+SARIMA A,validation,q_fcst_error_mj,498,-0.286,-276.089,966.362,1276.456
+SARIMA A,validation,q_fcst_error_mj,499,-0.131,-83.820,762.290,1039.027
+SARIMA A,validation,q_fcst_error_mj,498,-0.057,42.769,680.844,941.155
+SARIMA A,validation,q_fcst_error_mj,499,-0.020,81.401,445.465,643.630
+SARIMA A,validation,q_fcst_error_mj,498,-0.005,129.001,402.835,592.749
+SARIMA A,validation,q_fcst_error_mj,498,0.003,97.671,410.097,639.515
+SARIMA A,validation,q_fcst_error_mj,499,0.036,216.086,758.990,1049.205
+SARIMA A,validation,q_fcst_error_mj,498,0.137,134.804,844.944,1128.826
+SARIMA A,validation,q_fcst_error_mj,499,0.606,-256.692,1041.797,1399.906
+SARIMAX D,held-out after change,forecast,435,9920.432,-177.251,332.915,640.326
+SARIMAX D,held-out after change,forecast,434,10492.188,-40.914,254.968,382.146
+SARIMAX D,held-out after change,forecast,434,10908.508,-34.917,284.272,413.757
+SARIMAX D,held-out after change,forecast,435,11367.756,-43.445,349.500,508.043
+SARIMAX D,held-out after change,forecast,434,11876.291,5.051,395.668,540.975
+SARIMAX D,held-out after change,forecast,434,12399.526,-133.435,449.266,570.929
+SARIMAX D,held-out after change,forecast,435,12801.495,-19.886,448.447,631.620
+SARIMAX D,held-out after change,forecast,434,13139.004,-38.903,424.729,622.813
+SARIMAX D,held-out after change,forecast,434,13467.949,56.106,397.643,547.247
+SARIMAX D,held-out after change,forecast,435,14044.337,179.308,491.353,639.055
+SARIMAX D,held-out after change,demand_mw,435,9912.153,177.110,313.796,486.629
+SARIMAX D,held-out after change,demand_mw,434,10499.669,77.287,293.607,502.561
+SARIMAX D,held-out after change,demand_mw,434,10892.606,125.506,359.720,607.799
+SARIMAX D,held-out after change,demand_mw,435,11324.183,89.080,345.108,487.973
+SARIMAX D,held-out after change,demand_mw,434,11834.392,19.377,352.477,467.766
+SARIMAX D,held-out after change,demand_mw,434,12426.824,3.487,393.990,601.693
+SARIMAX D,held-out after change,demand_mw,435,12873.344,-103.351,404.168,606.440
+SARIMAX D,held-out after change,demand_mw,434,13177.642,-45.652,393.731,513.671
+SARIMAX D,held-out after change,demand_mw,434,13520.116,-115.572,395.853,514.643
+SARIMAX D,held-out after change,demand_mw,435,14204.567,-474.979,576.270,549.820
+SARIMAX D,held-out after change,temperature_fcst_c,435,6.280,-110.649,437.982,716.487
+SARIMAX D,held-out after change,temperature_fcst_c,434,10.070,-48.132,475.870,818.875
+SARIMAX D,held-out after change,temperature_fcst_c,434,12.371,166.480,419.245,618.303
+SARIMAX D,held-out after change,temperature_fcst_c,435,14.056,41.765,332.309,481.500
+SARIMAX D,held-out after change,temperature_fcst_c,434,15.589,100.537,315.751,456.708
+SARIMAX D,held-out after change,temperature_fcst_c,434,16.783,23.534,316.476,440.523
+SARIMAX D,held-out after change,temperature_fcst_c,435,17.938,47.435,328.944,429.140
+SARIMAX D,held-out after change,temperature_fcst_c,434,19.278,-11.717,356.813,462.830
+SARIMAX D,held-out after change,temperature_fcst_c,434,21.209,-102.235,366.465,440.792
+SARIMAX D,held-out after change,temperature_fcst_c,435,25.469,-354.578,479.008,451.317
+SARIMAX D,held-out after change,relative_humidity_fcst_pct,435,43.019,-20.383,537.742,743.918
+SARIMAX D,held-out after change,relative_humidity_fcst_pct,434,56.291,65.231,432.400,583.791
+SARIMAX D,held-out after change,relative_humidity_fcst_pct,434,63.484,-14.448,360.750,490.597
+SARIMAX D,held-out after change,relative_humidity_fcst_pct,435,70.052,-37.130,408.829,564.564
+SARIMAX D,held-out after change,relative_humidity_fcst_pct,434,75.598,-33.149,377.769,542.237
+SARIMAX D,held-out after change,relative_humidity_fcst_pct,434,80.630,-23.747,333.587,477.544
+SARIMAX D,held-out after change,relative_humidity_fcst_pct,435,84.924,-39.361,303.301,418.489
+SARIMAX D,held-out after change,relative_humidity_fcst_pct,434,88.881,25.937,294.468,422.675
+SARIMAX D,held-out after change,relative_humidity_fcst_pct,434,92.744,-33.717,375.861,629.263
+SARIMAX D,held-out after change,relative_humidity_fcst_pct,435,96.141,-137.120,403.980,659.236
+SARIMAX D,held-out after change,solar_radiation_fcst_j_m2,306,736.705,-42.150,282.077,375.946
+SARIMAX D,held-out after change,solar_radiation_fcst_j_m2,305,24952.046,-139.930,388.526,515.324
+SARIMAX D,held-out after change,solar_radiation_fcst_j_m2,305,110612.253,-230.606,466.752,684.969
+SARIMAX D,held-out after change,solar_radiation_fcst_j_m2,305,297111.216,-68.539,478.337,739.573
+SARIMAX D,held-out after change,solar_radiation_fcst_j_m2,305,540085.120,-29.705,395.094,574.872
+SARIMAX D,held-out after change,solar_radiation_fcst_j_m2,305,870814.199,53.959,441.985,613.400
+SARIMAX D,held-out after change,solar_radiation_fcst_j_m2,305,1257647.923,101.084,437.959,590.744
+SARIMAX D,held-out after change,solar_radiation_fcst_j_m2,305,1678779.606,31.643,431.048,599.273
+SARIMAX D,held-out after change,solar_radiation_fcst_j_m2,305,2185342.246,5.410,489.052,704.958
+SARIMAX D,held-out after change,solar_radiation_fcst_j_m2,305,2774836.727,-44.463,492.610,664.016
+SARIMAX D,held-out after change,t_fcst_error_c,435,-2.779,34.173,359.814,496.050
+SARIMAX D,held-out after change,t_fcst_error_c,434,-1.670,-51.896,443.822,710.714
+SARIMAX D,held-out after change,t_fcst_error_c,434,-1.157,-68.322,414.771,571.822
+SARIMAX D,held-out after change,t_fcst_error_c,435,-0.727,-6.459,414.229,636.942
+SARIMAX D,held-out after change,t_fcst_error_c,434,-0.317,8.453,364.813,539.349
+SARIMAX D,held-out after change,t_fcst_error_c,434,0.080,-6.948,450.302,687.237
+SARIMAX D,held-out after change,t_fcst_error_c,435,0.497,18.780,380.014,553.918
+SARIMAX D,held-out after change,t_fcst_error_c,434,1.036,-14.738,315.968,451.266
+SARIMAX D,held-out after change,t_fcst_error_c,434,1.878,-16.616,332.705,448.217
+SARIMAX D,held-out after change,t_fcst_error_c,435,3.448,-144.627,352.588,449.466
+SARIMAX D,held-out after change,q_fcst_error_mj,306,-0.919,118.595,411.920,602.990
+SARIMAX D,held-out after change,q_fcst_error_mj,305,-0.365,-47.708,504.134,760.813
+SARIMAX D,held-out after change,q_fcst_error_mj,305,-0.164,-87.976,505.568,732.795
+SARIMAX D,held-out after change,q_fcst_error_mj,305,-0.072,-79.020,485.498,706.799
+SARIMAX D,held-out after change,q_fcst_error_mj,305,-0.022,-75.521,400.362,545.924
+SARIMAX D,held-out after change,q_fcst_error_mj,305,-0.002,-44.823,295.289,421.363
+SARIMAX D,held-out after change,q_fcst_error_mj,305,0.005,-33.822,374.411,538.622
+SARIMAX D,held-out after change,q_fcst_error_mj,305,0.047,-53.284,453.291,634.720
+SARIMAX D,held-out after change,q_fcst_error_mj,305,0.196,22.672,436.681,601.849
+SARIMAX D,held-out after change,q_fcst_error_mj,305,0.738,-82.939,435.860,558.769
+SARIMAX D,held-out before change,forecast,423,9442.806,-299.652,525.280,900.381
+SARIMAX D,held-out before change,forecast,422,10150.546,-68.303,316.135,608.721
+SARIMAX D,held-out before change,forecast,422,10607.466,26.545,377.088,683.634
+SARIMAX D,held-out before change,forecast,423,11111.429,71.080,543.073,967.649
+SARIMAX D,held-out before change,forecast,422,11722.512,108.597,616.344,938.477
+SARIMAX D,held-out before change,forecast,422,12361.265,33.230,581.525,853.963
+SARIMAX D,held-out before change,forecast,423,13027.107,21.576,569.407,834.952
+SARIMAX D,held-out before change,forecast,422,13656.244,52.252,514.504,778.266
+SARIMAX D,held-out before change,forecast,422,14358.413,181.810,562.965,780.057
+SARIMAX D,held-out before change,forecast,423,15498.995,214.045,481.171,704.129
+SARIMAX D,held-out before change,demand_mw,423,9237.034,631.605,791.343,1088.003
+SARIMAX D,held-out before change,demand_mw,422,10067.305,170.247,332.858,591.506
+SARIMAX D,held-out before change,demand_mw,422,10535.783,83.354,337.251,619.317
+SARIMAX D,held-out before change,demand_mw,423,11046.658,116.336,440.339,759.920
+SARIMAX D,held-out before change,demand_mw,422,11678.822,109.830,487.883,760.360
+SARIMAX D,held-out before change,demand_mw,422,12350.566,21.196,505.628,752.009
+SARIMAX D,held-out before change,demand_mw,423,13062.657,-107.818,625.872,983.862
+SARIMAX D,held-out before change,demand_mw,422,13692.004,-210.200,543.899,808.157
+SARIMAX D,held-out before change,demand_mw,422,14406.673,-232.643,542.401,727.807
+SARIMAX D,held-out before change,demand_mw,423,15518.595,-241.652,479.500,613.699
+SARIMAX D,held-out before change,temperature_fcst_c,423,-1.378,-76.005,296.578,456.264
+SARIMAX D,held-out before change,temperature_fcst_c,422,1.232,-190.590,457.584,734.384
+SARIMAX D,held-out before change,temperature_fcst_c,422,3.131,93.339,528.098,926.936
+SARIMAX D,held-out before change,temperature_fcst_c,423,5.070,224.007,519.195,859.890
+SARIMAX D,held-out before change,temperature_fcst_c,423,6.697,183.680,631.661,980.829
+SARIMAX D,held-out before change,temperature_fcst_c,421,7.915,122.799,543.555,820.690
+SARIMAX D,held-out before change,temperature_fcst_c,423,9.046,62.899,551.345,844.437
+SARIMAX D,held-out before change,temperature_fcst_c,422,10.226,-18.163,499.124,738.141
+SARIMAX D,held-out before change,temperature_fcst_c,422,12.085,-48.220,563.075,887.098
+SARIMAX D,held-out before change,temperature_fcst_c,423,15.069,-13.162,497.668,784.360
+SARIMAX D,held-out before change,relative_humidity_fcst_pct,423,66.168,724.715,1025.268,1231.319
+SARIMAX D,held-out before change,relative_humidity_fcst_pct,422,78.649,87.257,626.544,917.416
+SARIMAX D,held-out before change,relative_humidity_fcst_pct,422,83.607,-3.491,554.529,839.938
+SARIMAX D,held-out before change,relative_humidity_fcst_pct,423,86.986,-40.305,464.561,715.751
+SARIMAX D,held-out before change,relative_humidity_fcst_pct,422,89.646,-30.934,441.597,692.194
+SARIMAX D,held-out before change,relative_humidity_fcst_pct,422,91.768,-14.169,417.907,720.064
+SARIMAX D,held-out before change,relative_humidity_fcst_pct,423,93.280,-132.806,420.397,698.743
+SARIMAX D,held-out before change,relative_humidity_fcst_pct,422,94.598,-86.935,341.789,527.518
+SARIMAX D,held-out before change,relative_humidity_fcst_pct,422,95.951,-97.084,320.165,521.699
+SARIMAX D,held-out before change,relative_humidity_fcst_pct,423,98.078,-66.202,474.104,779.992
+SARIMAX D,held-out before change,solar_radiation_fcst_j_m2,194,435.767,62.821,333.130,493.680
+SARIMAX D,held-out before change,solar_radiation_fcst_j_m2,193,8644.388,-150.235,446.799,574.426
+SARIMAX D,held-out before change,solar_radiation_fcst_j_m2,193,34139.159,-342.892,668.849,883.160
+SARIMAX D,held-out before change,solar_radiation_fcst_j_m2,193,84374.769,-286.596,714.439,979.742
+SARIMAX D,held-out before change,solar_radiation_fcst_j_m2,193,157973.470,-407.153,872.959,1206.016
+SARIMAX D,held-out before change,solar_radiation_fcst_j_m2,193,260320.026,-306.522,814.765,1014.475
+SARIMAX D,held-out before change,solar_radiation_fcst_j_m2,193,389885.420,14.768,898.581,1101.065
+SARIMAX D,held-out before change,solar_radiation_fcst_j_m2,193,561056.115,131.920,977.333,1234.258
+SARIMAX D,held-out before change,solar_radiation_fcst_j_m2,193,826988.336,517.649,1198.131,1375.075
+SARIMAX D,held-out before change,solar_radiation_fcst_j_m2,193,1426554.584,1347.115,1535.293,1278.118
+SARIMAX D,held-out before change,t_fcst_error_c,423,-2.658,313.161,709.865,964.834
+SARIMAX D,held-out before change,t_fcst_error_c,422,-1.681,85.583,588.343,916.682
+SARIMAX D,held-out before change,t_fcst_error_c,422,-1.261,64.095,515.099,812.841
+SARIMAX D,held-out before change,t_fcst_error_c,423,-0.947,51.073,476.294,755.911
+SARIMAX D,held-out before change,t_fcst_error_c,422,-0.687,58.735,552.446,884.162
+SARIMAX D,held-out before change,t_fcst_error_c,422,-0.412,-7.133,501.129,839.909
+SARIMAX D,held-out before change,t_fcst_error_c,423,-0.085,29.704,496.254,810.244
+SARIMAX D,held-out before change,t_fcst_error_c,422,0.348,-8.199,540.726,874.067
+SARIMAX D,held-out before change,t_fcst_error_c,422,1.030,-93.426,424.298,740.912
+SARIMAX D,held-out before change,t_fcst_error_c,423,2.725,-152.967,283.400,436.050
+SARIMAX D,held-out before change,q_fcst_error_mj,194,-0.527,491.963,1171.105,1382.362
+SARIMAX D,held-out before change,q_fcst_error_mj,193,-0.211,-206.173,1085.002,1386.421
+SARIMAX D,held-out before change,q_fcst_error_mj,193,-0.105,-462.479,903.573,1075.042
+SARIMAX D,held-out before change,q_fcst_error_mj,193,-0.049,-26.735,855.472,1161.369
+SARIMAX D,held-out before change,q_fcst_error_mj,193,-0.017,37.148,530.962,784.751
+SARIMAX D,held-out before change,q_fcst_error_mj,193,-0.005,181.102,519.240,787.997
+SARIMAX D,held-out before change,q_fcst_error_mj,193,0.004,188.392,527.044,752.653
+SARIMAX D,held-out before change,q_fcst_error_mj,193,0.034,439.398,872.176,1134.112
+SARIMAX D,held-out before change,q_fcst_error_mj,193,0.113,14.603,946.109,1263.813
+SARIMAX D,held-out before change,q_fcst_error_mj,193,0.357,-78.569,1045.254,1360.372
+SARIMAX D,validation,forecast,857,8409.187,-337.447,915.246,1212.493
+SARIMAX D,validation,forecast,857,9877.808,-47.447,527.788,867.187
+SARIMAX D,validation,forecast,857,10342.376,-13.259,367.746,616.988
+SARIMAX D,validation,forecast,856,10724.924,24.152,403.860,685.501
+SARIMAX D,validation,forecast,857,11136.764,31.160,447.043,740.263
+SARIMAX D,validation,forecast,857,11626.331,52.668,438.660,695.487
+SARIMAX D,validation,forecast,856,12253.475,68.359,482.077,713.915
+SARIMAX D,validation,forecast,857,12998.601,79.574,463.086,667.515
+SARIMAX D,validation,forecast,857,14041.972,47.986,441.106,655.625
+SARIMAX D,validation,forecast,857,15477.111,134.690,402.535,583.060
+SARIMAX D,validation,demand_mw,857,8281.683,578.666,963.245,1069.760
+SARIMAX D,validation,demand_mw,857,9797.353,104.779,454.388,698.402
+SARIMAX D,validation,demand_mw,857,10320.375,24.423,351.181,629.628
+SARIMAX D,validation,demand_mw,856,10720.220,33.692,333.816,561.784
+SARIMAX D,validation,demand_mw,857,11151.991,-29.711,372.183,606.565
+SARIMAX D,validation,demand_mw,857,11659.952,-26.523,427.897,651.109
+SARIMAX D,validation,demand_mw,856,12293.200,-67.627,456.145,687.949
+SARIMAX D,validation,demand_mw,857,13052.140,-220.147,595.532,933.341
+SARIMAX D,validation,demand_mw,857,14075.271,-176.612,537.941,858.995
+SARIMAX D,validation,demand_mw,857,15496.075,-180.653,396.706,544.641
+SARIMAX D,validation,temperature_fcst_c,857,1.399,-26.716,308.443,539.492
+SARIMAX D,validation,temperature_fcst_c,857,4.462,-24.812,329.665,580.715
+SARIMAX D,validation,temperature_fcst_c,857,6.430,33.873,403.525,698.671
+SARIMAX D,validation,temperature_fcst_c,856,8.180,81.292,440.746,732.881
+SARIMAX D,validation,temperature_fcst_c,857,9.906,-21.485,416.908,720.470
+SARIMAX D,validation,temperature_fcst_c,857,11.933,38.613,471.245,758.044
+SARIMAX D,validation,temperature_fcst_c,856,13.941,70.516,538.015,823.310
+SARIMAX D,validation,temperature_fcst_c,857,16.156,65.300,572.715,831.815
+SARIMAX D,validation,temperature_fcst_c,857,18.737,-45.962,684.017,986.809
+SARIMAX D,validation,temperature_fcst_c,857,23.500,-130.114,723.976,922.966
+SARIMAX D,validation,relative_humidity_fcst_pct,857,46.701,230.871,773.324,985.167
+SARIMAX D,validation,relative_humidity_fcst_pct,857,59.127,120.163,682.785,973.479
+SARIMAX D,validation,relative_humidity_fcst_pct,857,67.134,57.812,596.341,888.489
+SARIMAX D,validation,relative_humidity_fcst_pct,856,74.248,10.267,502.146,797.947
+SARIMAX D,validation,relative_humidity_fcst_pct,857,80.334,1.796,426.837,701.034
+SARIMAX D,validation,relative_humidity_fcst_pct,857,85.067,-5.380,411.760,657.310
+SARIMAX D,validation,relative_humidity_fcst_pct,856,89.066,-49.308,397.034,682.904
+SARIMAX D,validation,relative_humidity_fcst_pct,857,92.156,-98.947,381.433,600.334
+SARIMAX D,validation,relative_humidity_fcst_pct,857,94.616,-159.096,396.160,694.966
+SARIMAX D,validation,relative_humidity_fcst_pct,857,97.546,-67.896,321.341,539.251
+SARIMAX D,validation,solar_radiation_fcst_j_m2,499,564.085,20.946,278.978,386.358
+SARIMAX D,validation,solar_radiation_fcst_j_m2,498,16882.549,-124.705,383.007,549.695
+SARIMAX D,validation,solar_radiation_fcst_j_m2,499,69914.750,-410.740,658.277,892.587
+SARIMAX D,validation,solar_radiation_fcst_j_m2,498,169207.295,-283.392,635.374,860.874
+SARIMAX D,validation,solar_radiation_fcst_j_m2,499,329119.273,-225.931,659.448,895.505
+SARIMAX D,validation,solar_radiation_fcst_j_m2,498,570789.641,-43.297,733.527,1028.762
+SARIMAX D,validation,solar_radiation_fcst_j_m2,498,896831.322,89.531,862.596,1132.555
+SARIMAX D,validation,solar_radiation_fcst_j_m2,499,1343982.773,161.246,892.277,1174.358
+SARIMAX D,validation,solar_radiation_fcst_j_m2,498,1866243.537,351.168,947.384,1204.625
+SARIMAX D,validation,solar_radiation_fcst_j_m2,499,2592089.126,457.012,904.095,1044.028
+SARIMAX D,validation,t_fcst_error_c,857,-2.961,149.129,639.574,895.330
+SARIMAX D,validation,t_fcst_error_c,857,-1.724,124.053,602.789,868.539
+SARIMAX D,validation,t_fcst_error_c,857,-1.188,72.798,574.348,870.685
+SARIMAX D,validation,t_fcst_error_c,856,-0.797,-16.907,506.331,775.997
+SARIMAX D,validation,t_fcst_error_c,857,-0.448,54.877,503.742,790.553
+SARIMAX D,validation,t_fcst_error_c,857,-0.055,39.886,478.530,776.700
+SARIMAX D,validation,t_fcst_error_c,856,0.372,-39.110,456.979,733.627
+SARIMAX D,validation,t_fcst_error_c,857,0.908,-89.618,426.837,675.239
+SARIMAX D,validation,t_fcst_error_c,857,1.677,-113.156,370.052,632.874
+SARIMAX D,validation,t_fcst_error_c,857,3.407,-141.689,330.056,593.629
+SARIMAX D,validation,q_fcst_error_mj,499,-0.819,-19.391,908.670,1163.104
+SARIMAX D,validation,q_fcst_error_mj,498,-0.286,-235.142,909.986,1197.503
+SARIMAX D,validation,q_fcst_error_mj,499,-0.131,-76.440,724.618,976.689
+SARIMAX D,validation,q_fcst_error_mj,498,-0.057,22.738,639.136,879.644
+SARIMAX D,validation,q_fcst_error_mj,499,-0.020,73.203,429.865,613.181
+SARIMAX D,validation,q_fcst_error_mj,498,-0.005,117.221,391.302,569.517
+SARIMAX D,validation,q_fcst_error_mj,498,0.003,95.056,416.905,626.564
+SARIMAX D,validation,q_fcst_error_mj,499,0.036,173.627,734.116,1010.027
+SARIMAX D,validation,q_fcst_error_mj,498,0.137,103.306,809.401,1072.677
+SARIMAX D,validation,q_fcst_error_mj,499,0.606,-262.112,990.172,1325.827
+Weekly naive,held-out after change,forecast,435,9856.300,-429.930,547.475,988.617
+Weekly naive,held-out after change,forecast,434,10459.557,-128.296,371.289,582.781
+Weekly naive,held-out after change,forecast,434,10848.607,-131.538,436.250,638.982
+Weekly naive,held-out after change,forecast,435,11269.982,-96.258,425.339,628.750
+Weekly naive,held-out after change,forecast,434,11765.399,-100.540,435.154,603.915
+Weekly naive,held-out after change,forecast,434,12350.651,-104.848,451.737,596.279
+Weekly naive,held-out after change,forecast,435,12827.462,-184.517,521.622,643.580
+Weekly naive,held-out after change,forecast,434,13140.847,-16.370,453.159,648.169
+Weekly naive,held-out after change,forecast,434,13463.390,171.162,544.011,780.036
+Weekly naive,held-out after change,forecast,435,14140.324,478.187,697.778,797.342
+Weekly naive,held-out after change,demand_mw,435,9912.153,203.012,343.466,519.432
+Weekly naive,held-out after change,demand_mw,434,10499.669,103.055,366.780,600.851
+Weekly naive,held-out after change,demand_mw,434,10892.606,109.251,445.021,732.594
+Weekly naive,held-out after change,demand_mw,435,11324.183,46.579,415.415,599.610
+Weekly naive,held-out after change,demand_mw,434,11834.392,13.021,440.436,596.221
+Weekly naive,held-out after change,demand_mw,434,12426.824,-9.107,514.700,709.396
+Weekly naive,held-out after change,demand_mw,435,12873.344,-167.755,616.244,905.998
+Weekly naive,held-out after change,demand_mw,434,13177.642,-0.480,466.623,724.227
+Weekly naive,held-out after change,demand_mw,434,13520.116,-203.099,463.869,620.967
+Weekly naive,held-out after change,demand_mw,435,14204.567,-636.683,811.275,896.289
+Weekly naive,held-out after change,temperature_fcst_c,435,6.280,-281.385,731.949,1190.447
+Weekly naive,held-out after change,temperature_fcst_c,434,10.070,-1.644,616.112,989.188
+Weekly naive,held-out after change,temperature_fcst_c,434,12.371,170.243,477.560,715.962
+Weekly naive,held-out after change,temperature_fcst_c,435,14.056,71.159,438.137,645.766
+Weekly naive,held-out after change,temperature_fcst_c,434,15.589,82.342,392.206,562.513
+Weekly naive,held-out after change,temperature_fcst_c,434,16.783,-8.797,411.001,579.428
+Weekly naive,held-out after change,temperature_fcst_c,435,17.938,7.237,386.155,523.834
+Weekly naive,held-out after change,temperature_fcst_c,434,19.278,-24.720,481.042,600.872
+Weekly naive,held-out after change,temperature_fcst_c,434,21.209,-133.726,429.799,556.786
+Weekly naive,held-out after change,temperature_fcst_c,435,25.469,-422.751,520.122,470.737
+Weekly naive,held-out after change,relative_humidity_fcst_pct,435,43.019,-123.522,690.498,1024.028
+Weekly naive,held-out after change,relative_humidity_fcst_pct,434,56.291,61.760,612.769,861.648
+Weekly naive,held-out after change,relative_humidity_fcst_pct,434,63.484,8.468,506.226,701.548
+Weekly naive,held-out after change,relative_humidity_fcst_pct,435,70.052,-18.560,489.402,703.608
+Weekly naive,held-out after change,relative_humidity_fcst_pct,434,75.598,-35.957,517.766,748.979
+Weekly naive,held-out after change,relative_humidity_fcst_pct,434,80.630,-33.725,438.153,622.303
+Weekly naive,held-out after change,relative_humidity_fcst_pct,435,84.924,-68.271,417.855,591.715
+Weekly naive,held-out after change,relative_humidity_fcst_pct,434,88.881,17.960,344.464,527.321
+Weekly naive,held-out after change,relative_humidity_fcst_pct,434,92.744,-100.017,443.269,786.903
+Weekly naive,held-out after change,relative_humidity_fcst_pct,435,96.141,-250.559,423.809,623.883
+Weekly naive,held-out after change,solar_radiation_fcst_j_m2,306,736.705,-88.188,354.370,479.983
+Weekly naive,held-out after change,solar_radiation_fcst_j_m2,305,24952.046,-168.016,438.681,558.159
+Weekly naive,held-out after change,solar_radiation_fcst_j_m2,305,110612.253,-267.478,591.452,805.141
+Weekly naive,held-out after change,solar_radiation_fcst_j_m2,305,297111.216,-203.252,584.633,933.261
+Weekly naive,held-out after change,solar_radiation_fcst_j_m2,305,540085.120,-87.591,513.274,769.874
+Weekly naive,held-out after change,solar_radiation_fcst_j_m2,305,870814.199,53.908,531.721,769.985
+Weekly naive,held-out after change,solar_radiation_fcst_j_m2,305,1257647.923,82.321,570.789,837.221
+Weekly naive,held-out after change,solar_radiation_fcst_j_m2,305,1678779.606,28.972,582.155,829.246
+Weekly naive,held-out after change,solar_radiation_fcst_j_m2,305,2185342.246,-2.346,682.024,1008.685
+Weekly naive,held-out after change,solar_radiation_fcst_j_m2,305,2774836.727,-76.036,608.763,990.298
+Weekly naive,held-out after change,t_fcst_error_c,435,-2.779,-117.225,511.166,786.405
+Weekly naive,held-out after change,t_fcst_error_c,434,-1.670,-47.962,551.573,920.261
+Weekly naive,held-out after change,t_fcst_error_c,434,-1.157,-79.963,541.194,845.602
+Weekly naive,held-out after change,t_fcst_error_c,435,-0.727,21.194,512.674,799.860
+Weekly naive,held-out after change,t_fcst_error_c,434,-0.317,3.109,450.619,695.118
+Weekly naive,held-out after change,t_fcst_error_c,434,0.080,30.242,480.308,719.975
+Weekly naive,held-out after change,t_fcst_error_c,435,0.497,-7.377,494.202,729.641
+Weekly naive,held-out after change,t_fcst_error_c,434,1.036,-46.146,421.701,594.972
+Weekly naive,held-out after change,t_fcst_error_c,434,1.878,-82.590,453.850,600.027
+Weekly naive,held-out after change,t_fcst_error_c,435,3.448,-216.030,467.007,561.957
+Weekly naive,held-out after change,q_fcst_error_mj,306,-0.919,2.165,495.395,733.035
+Weekly naive,held-out after change,q_fcst_error_mj,305,-0.365,-143.825,674.688,1021.356
+Weekly naive,held-out after change,q_fcst_error_mj,305,-0.164,-76.088,594.118,894.125
+Weekly naive,held-out after change,q_fcst_error_mj,305,-0.072,-22.428,570.900,864.248
+Weekly naive,held-out after change,q_fcst_error_mj,305,-0.022,-153.046,489.506,726.146
+Weekly naive,held-out after change,q_fcst_error_mj,305,-0.002,-112.430,405.947,619.404
+Weekly naive,held-out after change,q_fcst_error_mj,305,0.005,-117.549,513.887,804.217
+Weekly naive,held-out after change,q_fcst_error_mj,305,0.047,-151.523,621.824,902.799
+Weekly naive,held-out after change,q_fcst_error_mj,305,0.196,86.612,552.327,803.934
+Weekly naive,held-out after change,q_fcst_error_mj,305,0.738,-39.890,538.806,742.059
+Weekly naive,held-out before change,forecast,423,9233.553,-807.368,981.067,1445.994
+Weekly naive,held-out before change,forecast,422,10083.295,-210.820,423.166,717.510
+Weekly naive,held-out before change,forecast,422,10542.744,-35.740,561.967,910.623
+Weekly naive,held-out before change,forecast,423,11054.293,-95.674,630.494,980.333
+Weekly naive,held-out before change,forecast,422,11687.068,-200.337,716.163,1022.162
+Weekly naive,held-out before change,forecast,422,12364.643,-26.860,741.793,1092.137
+Weekly naive,held-out before change,forecast,423,13079.882,159.862,812.186,1190.332
+Weekly naive,held-out before change,forecast,422,13700.603,307.772,900.611,1354.436
+Weekly naive,held-out before change,forecast,422,14409.015,403.582,906.361,1252.351
+Weekly naive,held-out before change,forecast,423,15518.595,583.605,941.455,1171.070
+Weekly naive,held-out before change,demand_mw,423,9237.034,834.869,1090.737,1596.986
+Weekly naive,held-out before change,demand_mw,422,10067.305,230.918,505.393,873.554
+Weekly naive,held-out before change,demand_mw,422,10535.783,111.145,514.994,839.439
+Weekly naive,held-out before change,demand_mw,423,11046.658,119.272,660.316,1061.993
+Weekly naive,held-out before change,demand_mw,422,11678.822,159.921,720.096,1025.788
+Weekly naive,held-out before change,demand_mw,422,12350.566,28.830,735.285,1057.586
+Weekly naive,held-out before change,demand_mw,423,13062.657,-199.233,871.037,1351.500
+Weekly naive,held-out before change,demand_mw,422,13692.004,-351.266,888.991,1234.343
+Weekly naive,held-out before change,demand_mw,422,14406.673,-335.512,830.746,1121.745
+Weekly naive,held-out before change,demand_mw,423,15518.595,-521.853,797.539,958.293
+Weekly naive,held-out before change,temperature_fcst_c,423,-1.378,-391.306,541.376,610.923
+Weekly naive,held-out before change,temperature_fcst_c,422,1.232,-475.521,827.610,1214.473
+Weekly naive,held-out before change,temperature_fcst_c,422,3.131,-5.913,778.747,1349.823
+Weekly naive,held-out before change,temperature_fcst_c,423,5.070,208.633,749.516,1159.491
+Weekly naive,held-out before change,temperature_fcst_c,423,6.697,379.826,949.532,1385.062
+Weekly naive,held-out before change,temperature_fcst_c,421,7.915,236.024,825.320,1190.917
+Weekly naive,held-out before change,temperature_fcst_c,423,9.046,126.040,805.128,1206.852
+Weekly naive,held-out before change,temperature_fcst_c,422,10.226,-21.118,689.804,1041.968
+Weekly naive,held-out before change,temperature_fcst_c,422,12.085,-31.073,645.509,1059.426
+Weekly naive,held-out before change,temperature_fcst_c,423,15.069,51.723,803.532,1241.936
+Weekly naive,held-out before change,relative_humidity_fcst_pct,423,66.168,824.995,1436.936,1808.008
+Weekly naive,held-out before change,relative_humidity_fcst_pct,422,78.649,97.802,947.996,1391.772
+Weekly naive,held-out before change,relative_humidity_fcst_pct,422,83.607,-131.936,791.840,1173.900
+Weekly naive,held-out before change,relative_humidity_fcst_pct,423,86.986,-129.181,666.124,982.219
+Weekly naive,held-out before change,relative_humidity_fcst_pct,422,89.646,-102.603,662.117,1008.602
+Weekly naive,held-out before change,relative_humidity_fcst_pct,422,91.768,-105.692,645.577,1063.045
+Weekly naive,held-out before change,relative_humidity_fcst_pct,423,93.280,-163.397,629.938,1014.039
+Weekly naive,held-out before change,relative_humidity_fcst_pct,422,94.598,-60.678,538.118,811.995
+Weekly naive,held-out before change,relative_humidity_fcst_pct,422,95.951,-108.681,532.375,857.874
+Weekly naive,held-out before change,relative_humidity_fcst_pct,423,98.078,-44.142,763.929,1134.358
+Weekly naive,held-out before change,solar_radiation_fcst_j_m2,194,435.767,22.226,590.887,807.129
+Weekly naive,held-out before change,solar_radiation_fcst_j_m2,193,8644.388,-257.470,682.280,872.891
+Weekly naive,held-out before change,solar_radiation_fcst_j_m2,193,34139.159,-400.998,937.368,1238.495
+Weekly naive,held-out before change,solar_radiation_fcst_j_m2,193,84374.769,-444.311,1129.737,1487.556
+Weekly naive,held-out before change,solar_radiation_fcst_j_m2,193,157973.470,-613.945,1267.742,1668.732
+Weekly naive,held-out before change,solar_radiation_fcst_j_m2,193,260320.026,-529.386,1172.172,1483.596
+Weekly naive,held-out before change,solar_radiation_fcst_j_m2,193,389885.420,-29.786,1166.059,1473.351
+Weekly naive,held-out before change,solar_radiation_fcst_j_m2,193,561056.115,57.846,1266.260,1622.064
+Weekly naive,held-out before change,solar_radiation_fcst_j_m2,193,826988.336,639.945,1686.574,1963.014
+Weekly naive,held-out before change,solar_radiation_fcst_j_m2,193,1426554.584,1740.537,2160.836,2116.470
+Weekly naive,held-out before change,t_fcst_error_c,423,-2.658,311.816,1040.356,1503.366
+Weekly naive,held-out before change,t_fcst_error_c,422,-1.681,53.532,832.575,1262.222
+Weekly naive,held-out before change,t_fcst_error_c,422,-1.261,91.160,795.940,1168.752
+Weekly naive,held-out before change,t_fcst_error_c,423,-0.947,16.891,706.427,1063.398
+Weekly naive,held-out before change,t_fcst_error_c,422,-0.687,79.041,821.151,1244.969
+Weekly naive,held-out before change,t_fcst_error_c,422,-0.412,29.578,714.189,1099.510
+Weekly naive,held-out before change,t_fcst_error_c,423,-0.085,8.076,728.214,1205.656
+Weekly naive,held-out before change,t_fcst_error_c,422,0.348,-36.891,811.528,1279.178
+Weekly naive,held-out before change,t_fcst_error_c,422,1.030,-186.709,689.549,1100.932
+Weekly naive,held-out before change,t_fcst_error_c,423,2.725,-288.963,476.316,745.191
+Weekly naive,held-out before change,q_fcst_error_mj,194,-0.527,435.408,1615.352,1961.046
+Weekly naive,held-out before change,q_fcst_error_mj,193,-0.211,-306.469,1416.651,1938.952
+Weekly naive,held-out before change,q_fcst_error_mj,193,-0.105,-443.058,1209.249,1516.778
+Weekly naive,held-out before change,q_fcst_error_mj,193,-0.049,-46.450,1083.626,1500.578
+Weekly naive,held-out before change,q_fcst_error_mj,193,-0.017,-99.181,923.916,1345.985
+Weekly naive,held-out before change,q_fcst_error_mj,193,-0.005,160.220,760.097,1143.561
+Weekly naive,held-out before change,q_fcst_error_mj,193,0.004,206.018,730.523,1091.455
+Weekly naive,held-out before change,q_fcst_error_mj,193,0.034,341.169,1217.578,1631.781
+Weekly naive,held-out before change,q_fcst_error_mj,193,0.113,9.875,1348.747,1783.315
+Weekly naive,held-out before change,q_fcst_error_mj,193,0.357,-75.016,1748.868,2194.336
+Weekly naive,validation,forecast,857,8287.773,-746.868,1184.726,1467.692
+Weekly naive,validation,forecast,857,9825.564,-236.518,665.046,1025.287
+Weekly naive,validation,forecast,857,10346.094,-43.846,502.502,838.467
+Weekly naive,validation,forecast,856,10741.849,-21.848,478.873,784.373
+Weekly naive,validation,forecast,857,11174.379,81.709,535.074,833.193
+Weekly naive,validation,forecast,857,11686.332,80.929,590.496,886.216
+Weekly naive,validation,forecast,856,12321.908,144.315,621.237,946.914
+Weekly naive,validation,forecast,857,13082.885,309.384,815.341,1240.605
+Weekly naive,validation,forecast,857,14108.629,336.595,822.060,1251.902
+Weekly naive,validation,forecast,857,15501.971,325.354,625.622,884.444
+Weekly naive,validation,demand_mw,857,8281.683,865.128,1281.966,1555.133
+Weekly naive,validation,demand_mw,857,9797.353,204.302,670.254,1042.002
+Weekly naive,validation,demand_mw,857,10320.375,82.458,529.232,894.901
+Weekly naive,validation,demand_mw,856,10720.220,21.897,475.970,764.951
+Weekly naive,validation,demand_mw,857,11151.991,-40.294,506.238,801.547
+Weekly naive,validation,demand_mw,857,11659.952,8.057,572.389,842.944
+Weekly naive,validation,demand_mw,856,12293.200,-50.130,626.194,950.576
+Weekly naive,validation,demand_mw,857,13052.140,-293.852,825.584,1257.038
+Weekly naive,validation,demand_mw,857,14075.271,-268.981,780.292,1179.631
+Weekly naive,validation,demand_mw,857,15496.075,-299.555,572.859,764.693
+Weekly naive,validation,temperature_fcst_c,857,1.399,-176.015,517.473,825.840
+Weekly naive,validation,temperature_fcst_c,857,4.462,-95.627,473.830,804.105
+Weekly naive,validation,temperature_fcst_c,857,6.430,18.653,562.137,960.232
+Weekly naive,validation,temperature_fcst_c,856,8.180,164.238,668.865,1113.206
+Weekly naive,validation,temperature_fcst_c,857,9.906,-5.659,577.679,1010.110
+Weekly naive,validation,temperature_fcst_c,857,11.933,98.953,638.732,977.022
+Weekly naive,validation,temperature_fcst_c,856,13.941,175.328,748.584,1124.087
+Weekly naive,validation,temperature_fcst_c,857,16.156,153.232,822.152,1211.764
+Weekly naive,validation,temperature_fcst_c,857,18.737,-61.511,833.542,1257.885
+Weekly naive,validation,temperature_fcst_c,857,23.500,-42.134,998.353,1356.334
+Weekly naive,validation,relative_humidity_fcst_pct,857,46.701,607.225,1118.287,1463.570
+Weekly naive,validation,relative_humidity_fcst_pct,857,59.127,300.313,949.804,1354.144
+Weekly naive,validation,relative_humidity_fcst_pct,857,67.134,121.309,788.463,1160.602
+Weekly naive,validation,relative_humidity_fcst_pct,856,74.248,-31.455,704.412,1068.318
+Weekly naive,validation,relative_humidity_fcst_pct,857,80.334,-35.354,600.730,969.492
+Weekly naive,validation,relative_humidity_fcst_pct,857,85.067,-37.219,548.752,897.687
+Weekly naive,validation,relative_humidity_fcst_pct,856,89.066,-129.333,549.468,940.864
+Weekly naive,validation,relative_humidity_fcst_pct,857,92.156,-192.136,548.685,838.700
+Weekly naive,validation,relative_humidity_fcst_pct,857,94.616,-251.133,553.663,912.096
+Weekly naive,validation,relative_humidity_fcst_pct,857,97.546,-123.343,478.892,717.620
+Weekly naive,validation,solar_radiation_fcst_j_m2,499,564.085,-8.953,377.250,539.758
+Weekly naive,validation,solar_radiation_fcst_j_m2,498,16882.549,-161.338,521.671,768.167
+Weekly naive,validation,solar_radiation_fcst_j_m2,499,69914.750,-506.500,873.746,1166.741
+Weekly naive,validation,solar_radiation_fcst_j_m2,498,169207.295,-414.908,885.489,1162.107
+Weekly naive,validation,solar_radiation_fcst_j_m2,499,329119.273,-266.819,889.581,1203.613
+Weekly naive,validation,solar_radiation_fcst_j_m2,498,570789.641,-79.368,998.668,1359.053
+Weekly naive,validation,solar_radiation_fcst_j_m2,498,896831.322,91.694,1136.643,1474.755
+Weekly naive,validation,solar_radiation_fcst_j_m2,499,1343982.773,271.581,1222.640,1558.703
+Weekly naive,validation,solar_radiation_fcst_j_m2,498,1866243.537,597.595,1423.726,1764.050
+Weekly naive,validation,solar_radiation_fcst_j_m2,499,2592089.126,775.753,1330.435,1685.168
+Weekly naive,validation,t_fcst_error_c,857,-2.961,234.019,924.057,1283.693
+Weekly naive,validation,t_fcst_error_c,857,-1.724,156.099,855.801,1238.543
+Weekly naive,validation,t_fcst_error_c,857,-1.188,146.103,852.632,1273.169
+Weekly naive,validation,t_fcst_error_c,856,-0.797,-39.947,693.685,1061.743
+Weekly naive,validation,t_fcst_error_c,857,-0.448,156.145,709.731,1128.656
+Weekly naive,validation,t_fcst_error_c,857,-0.055,24.420,612.793,1053.093
+Weekly naive,validation,t_fcst_error_c,856,0.372,-68.546,638.443,1045.603
+Weekly naive,validation,t_fcst_error_c,857,0.908,-118.549,577.588,936.243
+Weekly naive,validation,t_fcst_error_c,857,1.677,-98.106,544.850,881.000
+Weekly naive,validation,t_fcst_error_c,857,3.407,-162.703,431.668,717.183
+Weekly naive,validation,q_fcst_error_mj,499,-0.819,-16.057,1253.606,1600.067
+Weekly naive,validation,q_fcst_error_mj,498,-0.286,-262.956,1271.365,1651.030
+Weekly naive,validation,q_fcst_error_mj,499,-0.131,-108.377,1011.374,1402.909
+Weekly naive,validation,q_fcst_error_mj,498,-0.057,88.184,852.368,1249.275
+Weekly naive,validation,q_fcst_error_mj,499,-0.020,142.935,589.877,845.750
+Weekly naive,validation,q_fcst_error_mj,498,-0.005,197.510,560.767,866.834
+Weekly naive,validation,q_fcst_error_mj,498,0.003,91.440,570.937,893.077
+Weekly naive,validation,q_fcst_error_mj,499,0.036,313.265,1007.482,1376.639
+Weekly naive,validation,q_fcst_error_mj,498,0.137,123.029,1138.067,1562.654
+Weekly naive,validation,q_fcst_error_mj,499,0.606,-269.829,1402.859,1805.362
+XGBoost A,held-out after change,forecast,435,9953.791,-188.650,364.874,633.118
+XGBoost A,held-out after change,forecast,434,10505.388,-60.801,318.493,489.380
+XGBoost A,held-out after change,forecast,434,10884.424,-127.592,400.118,613.649
+XGBoost A,held-out after change,forecast,435,11289.448,-150.955,433.726,665.528
+XGBoost A,held-out after change,forecast,434,11710.307,-233.611,519.373,743.334
+XGBoost A,held-out after change,forecast,434,12183.071,-313.330,650.161,787.831
+XGBoost A,held-out after change,forecast,435,12599.656,-258.347,535.343,627.443
+XGBoost A,held-out after change,forecast,434,12888.134,-122.820,438.261,585.127
+XGBoost A,held-out after change,forecast,434,13237.237,-88.953,415.749,542.802
+XGBoost A,held-out after change,forecast,435,13948.029,79.036,447.037,583.017
+XGBoost A,held-out after change,demand_mw,435,9912.153,214.232,363.853,506.190
+XGBoost A,held-out after change,demand_mw,434,10499.669,95.910,276.204,431.775
+XGBoost A,held-out after change,demand_mw,434,10892.606,85.408,347.630,543.442
+XGBoost A,held-out after change,demand_mw,435,11324.183,15.843,340.145,460.130
+XGBoost A,held-out after change,demand_mw,434,11834.392,-43.853,346.461,452.184
+XGBoost A,held-out after change,demand_mw,434,12426.824,-63.395,467.362,646.577
+XGBoost A,held-out after change,demand_mw,435,12873.344,-339.149,490.948,663.260
+XGBoost A,held-out after change,demand_mw,434,13177.642,-335.285,517.264,616.334
+XGBoost A,held-out after change,demand_mw,434,13520.116,-402.096,568.465,607.689
+XGBoost A,held-out after change,demand_mw,435,14204.567,-692.984,804.300,793.102
+XGBoost A,held-out after change,temperature_fcst_c,435,6.280,-371.352,665.449,920.790
+XGBoost A,held-out after change,temperature_fcst_c,434,10.070,-187.520,600.074,887.402
+XGBoost A,held-out after change,temperature_fcst_c,434,12.371,1.089,496.744,713.684
+XGBoost A,held-out after change,temperature_fcst_c,435,14.056,-81.306,402.739,578.890
+XGBoost A,held-out after change,temperature_fcst_c,434,15.589,23.364,375.643,532.209
+XGBoost A,held-out after change,temperature_fcst_c,434,16.783,-74.788,360.838,496.144
+XGBoost A,held-out after change,temperature_fcst_c,435,17.938,-85.432,347.804,472.908
+XGBoost A,held-out after change,temperature_fcst_c,434,19.278,-115.260,403.214,514.584
+XGBoost A,held-out after change,temperature_fcst_c,434,21.209,-167.519,377.420,447.757
+XGBoost A,held-out after change,temperature_fcst_c,435,25.469,-406.317,492.916,481.995
+XGBoost A,held-out after change,relative_humidity_fcst_pct,435,43.019,-192.459,551.854,765.474
+XGBoost A,held-out after change,relative_humidity_fcst_pct,434,56.291,-105.217,469.532,641.552
+XGBoost A,held-out after change,relative_humidity_fcst_pct,434,63.484,-166.468,461.149,601.229
+XGBoost A,held-out after change,relative_humidity_fcst_pct,435,70.052,-124.136,411.065,565.485
+XGBoost A,held-out after change,relative_humidity_fcst_pct,434,75.598,-131.048,446.332,633.059
+XGBoost A,held-out after change,relative_humidity_fcst_pct,434,80.630,-117.967,420.034,587.549
+XGBoost A,held-out after change,relative_humidity_fcst_pct,435,84.924,-139.683,407.983,568.268
+XGBoost A,held-out after change,relative_humidity_fcst_pct,434,88.881,-61.923,384.836,554.299
+XGBoost A,held-out after change,relative_humidity_fcst_pct,434,92.744,-159.747,474.824,746.526
+XGBoost A,held-out after change,relative_humidity_fcst_pct,435,96.141,-266.903,495.331,689.890
+XGBoost A,held-out after change,solar_radiation_fcst_j_m2,306,736.705,-88.634,329.137,434.309
+XGBoost A,held-out after change,solar_radiation_fcst_j_m2,305,24952.046,-253.877,473.601,604.778
+XGBoost A,held-out after change,solar_radiation_fcst_j_m2,305,110612.253,-379.726,592.789,745.843
+XGBoost A,held-out after change,solar_radiation_fcst_j_m2,305,297111.216,-253.235,560.860,809.337
+XGBoost A,held-out after change,solar_radiation_fcst_j_m2,305,540085.120,-186.956,478.959,685.348
+XGBoost A,held-out after change,solar_radiation_fcst_j_m2,305,870814.199,-126.347,506.873,708.095
+XGBoost A,held-out after change,solar_radiation_fcst_j_m2,305,1257647.923,-140.035,551.380,757.668
+XGBoost A,held-out after change,solar_radiation_fcst_j_m2,305,1678779.606,-189.833,511.374,674.654
+XGBoost A,held-out after change,solar_radiation_fcst_j_m2,305,2185342.246,-200.656,569.630,766.630
+XGBoost A,held-out after change,solar_radiation_fcst_j_m2,305,2774836.727,-270.759,519.399,701.226
+XGBoost A,held-out after change,t_fcst_error_c,435,-2.779,-223.504,496.760,688.569
+XGBoost A,held-out after change,t_fcst_error_c,434,-1.670,-219.302,516.766,754.219
+XGBoost A,held-out after change,t_fcst_error_c,434,-1.157,-226.287,497.560,687.106
+XGBoost A,held-out after change,t_fcst_error_c,435,-0.727,-129.569,470.955,685.556
+XGBoost A,held-out after change,t_fcst_error_c,434,-0.317,-138.360,432.048,642.491
+XGBoost A,held-out after change,t_fcst_error_c,434,0.080,-106.701,490.062,688.445
+XGBoost A,held-out after change,t_fcst_error_c,435,0.497,-87.703,428.144,638.307
+XGBoost A,held-out after change,t_fcst_error_c,434,1.036,-62.140,403.666,555.954
+XGBoost A,held-out after change,t_fcst_error_c,434,1.878,-92.031,403.765,522.637
+XGBoost A,held-out after change,t_fcst_error_c,435,3.448,-180.192,383.414,469.502
+XGBoost A,held-out after change,q_fcst_error_mj,306,-0.919,-211.568,504.477,695.273
+XGBoost A,held-out after change,q_fcst_error_mj,305,-0.365,-316.432,626.506,847.219
+XGBoost A,held-out after change,q_fcst_error_mj,305,-0.164,-257.989,571.016,760.140
+XGBoost A,held-out after change,q_fcst_error_mj,305,-0.072,-189.111,541.039,763.844
+XGBoost A,held-out after change,q_fcst_error_mj,305,-0.022,-162.764,454.414,649.434
+XGBoost A,held-out after change,q_fcst_error_mj,305,-0.002,-99.432,336.878,466.951
+XGBoost A,held-out after change,q_fcst_error_mj,305,0.005,-118.087,410.662,605.860
+XGBoost A,held-out after change,q_fcst_error_mj,305,0.047,-220.625,533.915,704.580
+XGBoost A,held-out after change,q_fcst_error_mj,305,0.196,-161.640,530.961,712.441
+XGBoost A,held-out after change,q_fcst_error_mj,305,0.738,-352.005,583.559,689.606
+XGBoost A,held-out before change,forecast,423,9579.993,-216.018,623.443,934.865
+XGBoost A,held-out before change,forecast,422,10289.648,37.038,507.421,796.312
+XGBoost A,held-out before change,forecast,422,10600.745,-10.656,542.392,828.798
+XGBoost A,held-out before change,forecast,423,11039.087,68.118,672.952,1035.430
+XGBoost A,held-out before change,forecast,422,11593.917,-21.952,609.677,865.161
+XGBoost A,held-out before change,forecast,422,12210.887,-230.006,707.378,957.741
+XGBoost A,held-out before change,forecast,423,12867.172,-95.649,627.397,835.812
+XGBoost A,held-out before change,forecast,422,13517.482,-90.845,563.731,803.044
+XGBoost A,held-out before change,forecast,422,14199.958,60.226,652.881,883.572
+XGBoost A,held-out before change,forecast,423,15303.535,106.220,558.840,760.661
+XGBoost A,held-out before change,demand_mw,423,9237.034,755.863,911.734,925.624
+XGBoost A,held-out before change,demand_mw,422,10067.305,297.091,428.775,601.602
+XGBoost A,held-out before change,demand_mw,422,10535.783,75.637,357.762,554.270
+XGBoost A,held-out before change,demand_mw,423,11046.658,63.794,476.251,714.654
+XGBoost A,held-out before change,demand_mw,422,11678.822,39.416,541.714,754.854
+XGBoost A,held-out before change,demand_mw,422,12350.566,-55.538,592.825,840.334
+XGBoost A,held-out before change,demand_mw,423,13062.657,-221.486,696.198,1015.567
+XGBoost A,held-out before change,demand_mw,422,13692.004,-390.198,694.948,923.668
+XGBoost A,held-out before change,demand_mw,422,14406.673,-434.671,680.192,816.573
+XGBoost A,held-out before change,demand_mw,423,15518.595,-523.933,685.034,753.125
+XGBoost A,held-out before change,temperature_fcst_c,423,-1.378,-396.490,513.686,512.170
+XGBoost A,held-out before change,temperature_fcst_c,422,1.232,-475.735,667.740,846.192
+XGBoost A,held-out before change,temperature_fcst_c,422,3.131,-81.937,637.727,980.889
+XGBoost A,held-out before change,temperature_fcst_c,423,5.070,60.882,583.186,900.076
+XGBoost A,held-out before change,temperature_fcst_c,423,6.697,67.041,663.200,952.275
+XGBoost A,held-out before change,temperature_fcst_c,421,7.915,54.777,572.145,832.412
+XGBoost A,held-out before change,temperature_fcst_c,423,9.046,68.840,615.672,879.294
+XGBoost A,held-out before change,temperature_fcst_c,422,10.226,72.598,532.123,790.339
+XGBoost A,held-out before change,temperature_fcst_c,422,12.085,106.617,637.006,906.863
+XGBoost A,held-out before change,temperature_fcst_c,423,15.069,129.853,643.711,873.981
+XGBoost A,held-out before change,relative_humidity_fcst_pct,423,66.168,502.202,981.307,1203.360
+XGBoost A,held-out before change,relative_humidity_fcst_pct,422,78.649,13.428,704.457,954.802
+XGBoost A,held-out before change,relative_humidity_fcst_pct,422,83.607,-69.025,646.608,901.182
+XGBoost A,held-out before change,relative_humidity_fcst_pct,423,86.986,-94.998,571.077,785.513
+XGBoost A,held-out before change,relative_humidity_fcst_pct,422,89.646,-99.208,559.843,792.814
+XGBoost A,held-out before change,relative_humidity_fcst_pct,422,91.768,-77.749,556.547,831.517
+XGBoost A,held-out before change,relative_humidity_fcst_pct,423,93.280,-163.874,555.247,799.670
+XGBoost A,held-out before change,relative_humidity_fcst_pct,422,94.598,-115.565,450.595,659.302
+XGBoost A,held-out before change,relative_humidity_fcst_pct,422,95.951,-148.921,446.112,699.897
+XGBoost A,held-out before change,relative_humidity_fcst_pct,423,98.078,-140.384,593.801,857.609
+XGBoost A,held-out before change,solar_radiation_fcst_j_m2,194,435.767,-32.655,463.294,654.655
+XGBoost A,held-out before change,solar_radiation_fcst_j_m2,193,8644.388,-293.924,570.673,650.921
+XGBoost A,held-out before change,solar_radiation_fcst_j_m2,193,34139.159,-535.471,819.300,992.193
+XGBoost A,held-out before change,solar_radiation_fcst_j_m2,193,84374.769,-549.703,949.666,1102.315
+XGBoost A,held-out before change,solar_radiation_fcst_j_m2,193,157973.470,-574.654,978.055,1183.975
+XGBoost A,held-out before change,solar_radiation_fcst_j_m2,193,260320.026,-587.776,1001.939,1131.450
+XGBoost A,held-out before change,solar_radiation_fcst_j_m2,193,389885.420,-145.964,896.064,1102.441
+XGBoost A,held-out before change,solar_radiation_fcst_j_m2,193,561056.115,-110.055,949.191,1202.952
+XGBoost A,held-out before change,solar_radiation_fcst_j_m2,193,826988.336,394.356,1186.198,1400.597
+XGBoost A,held-out before change,solar_radiation_fcst_j_m2,193,1426554.584,1238.948,1360.917,1071.148
+XGBoost A,held-out before change,t_fcst_error_c,423,-2.658,84.353,771.075,1018.496
+XGBoost A,held-out before change,t_fcst_error_c,422,-1.681,63.533,670.174,983.561
+XGBoost A,held-out before change,t_fcst_error_c,422,-1.261,-7.824,644.344,898.096
+XGBoost A,held-out before change,t_fcst_error_c,423,-0.947,19.249,584.794,841.542
+XGBoost A,held-out before change,t_fcst_error_c,422,-0.687,27.238,630.551,910.359
+XGBoost A,held-out before change,t_fcst_error_c,422,-0.412,-15.347,609.008,910.446
+XGBoost A,held-out before change,t_fcst_error_c,423,-0.085,-28.565,560.123,836.477
+XGBoost A,held-out before change,t_fcst_error_c,422,0.348,-83.728,600.865,867.593
+XGBoost A,held-out before change,t_fcst_error_c,422,1.030,-226.772,560.056,796.278
+XGBoost A,held-out before change,t_fcst_error_c,423,2.725,-225.632,435.431,623.508
+XGBoost A,held-out before change,q_fcst_error_mj,194,-0.527,167.222,1070.672,1285.004
+XGBoost A,held-out before change,q_fcst_error_mj,193,-0.211,-358.972,1162.569,1424.315
+XGBoost A,held-out before change,q_fcst_error_mj,193,-0.105,-574.912,979.537,1117.376
+XGBoost A,held-out before change,q_fcst_error_mj,193,-0.049,-93.078,929.206,1221.006
+XGBoost A,held-out before change,q_fcst_error_mj,193,-0.017,-195.231,703.335,932.291
+XGBoost A,held-out before change,q_fcst_error_mj,193,-0.005,21.897,608.527,849.086
+XGBoost A,held-out before change,q_fcst_error_mj,193,0.004,73.513,610.414,827.905
+XGBoost A,held-out before change,q_fcst_error_mj,193,0.034,230.518,993.830,1276.857
+XGBoost A,held-out before change,q_fcst_error_mj,193,0.113,-186.597,1037.173,1314.363
+XGBoost A,held-out before change,q_fcst_error_mj,193,0.357,-282.294,1076.887,1351.557
+XGBoost A,validation,forecast,857,9332.654,442.581,955.166,1223.437
+XGBoost A,validation,forecast,857,10304.255,144.263,594.487,909.123
+XGBoost A,validation,forecast,857,10601.080,200.809,588.266,880.926
+XGBoost A,validation,forecast,856,10887.598,246.760,585.755,861.446
+XGBoost A,validation,forecast,857,11242.726,240.741,659.262,967.980
+XGBoost A,validation,forecast,857,11672.249,249.757,647.032,969.496
+XGBoost A,validation,forecast,856,12252.906,62.137,552.572,819.662
+XGBoost A,validation,forecast,857,12925.695,24.678,553.524,774.298
+XGBoost A,validation,forecast,857,13921.117,-45.115,531.730,747.006
+XGBoost A,validation,forecast,857,15365.477,91.095,503.187,697.584
+XGBoost A,validation,demand_mw,857,8281.683,1623.952,1664.934,969.076
+XGBoost A,validation,demand_mw,857,9797.353,508.512,646.007,691.986
+XGBoost A,validation,demand_mw,857,10320.375,250.466,403.629,563.796
+XGBoost A,validation,demand_mw,856,10720.220,148.416,355.039,541.449
+XGBoost A,validation,demand_mw,857,11151.991,54.917,376.497,545.429
+XGBoost A,validation,demand_mw,857,11659.952,27.382,419.127,590.028
+XGBoost A,validation,demand_mw,856,12293.200,-28.117,463.434,651.510
+XGBoost A,validation,demand_mw,857,13052.140,-265.489,635.234,895.786
+XGBoost A,validation,demand_mw,857,14075.271,-304.083,654.612,916.000
+XGBoost A,validation,demand_mw,857,15496.075,-358.469,552.097,682.714
+XGBoost A,validation,temperature_fcst_c,857,1.399,-187.771,453.887,644.830
+XGBoost A,validation,temperature_fcst_c,857,4.462,-64.413,420.646,633.516
+XGBoost A,validation,temperature_fcst_c,857,6.430,12.861,496.278,802.018
+XGBoost A,validation,temperature_fcst_c,856,8.180,114.854,533.207,811.318
+XGBoost A,validation,temperature_fcst_c,857,9.906,67.821,523.915,815.920
+XGBoost A,validation,temperature_fcst_c,857,11.933,211.576,595.841,840.833
+XGBoost A,validation,temperature_fcst_c,856,13.941,333.543,664.196,942.643
+XGBoost A,validation,temperature_fcst_c,857,16.156,382.610,736.920,1003.633
+XGBoost A,validation,temperature_fcst_c,857,18.737,322.790,815.253,1087.043
+XGBoost A,validation,temperature_fcst_c,857,23.500,464.000,930.907,1113.213
+XGBoost A,validation,relative_humidity_fcst_pct,857,46.701,1021.347,1245.696,1195.808
+XGBoost A,validation,relative_humidity_fcst_pct,857,59.127,576.641,871.843,1032.219
+XGBoost A,validation,relative_humidity_fcst_pct,857,67.134,287.441,652.699,884.528
+XGBoost A,validation,relative_humidity_fcst_pct,856,74.248,116.134,573.196,815.833
+XGBoost A,validation,relative_humidity_fcst_pct,857,80.334,66.100,494.557,745.136
+XGBoost A,validation,relative_humidity_fcst_pct,857,85.067,57.481,453.574,667.100
+XGBoost A,validation,relative_humidity_fcst_pct,856,89.066,-15.762,471.328,716.646
+XGBoost A,validation,relative_humidity_fcst_pct,857,92.156,-115.013,484.966,706.871
+XGBoost A,validation,relative_humidity_fcst_pct,857,94.616,-193.638,491.061,765.860
+XGBoost A,validation,relative_humidity_fcst_pct,857,97.546,-143.269,431.952,625.611
+XGBoost A,validation,solar_radiation_fcst_j_m2,499,564.085,-6.245,317.497,432.864
+XGBoost A,validation,solar_radiation_fcst_j_m2,498,16882.549,-187.884,459.993,653.170
+XGBoost A,validation,solar_radiation_fcst_j_m2,499,69914.750,-529.448,783.831,965.643
+XGBoost A,validation,solar_radiation_fcst_j_m2,498,169207.295,-420.298,782.843,972.742
+XGBoost A,validation,solar_radiation_fcst_j_m2,499,329119.273,-174.315,689.328,910.782
+XGBoost A,validation,solar_radiation_fcst_j_m2,498,570789.641,95.004,717.515,950.676
+XGBoost A,validation,solar_radiation_fcst_j_m2,498,896831.322,346.385,867.500,1038.735
+XGBoost A,validation,solar_radiation_fcst_j_m2,499,1343982.773,598.795,959.371,1024.478
+XGBoost A,validation,solar_radiation_fcst_j_m2,498,1866243.537,1112.501,1266.901,1030.433
+XGBoost A,validation,solar_radiation_fcst_j_m2,499,2592089.126,1703.603,1783.518,1052.276
+XGBoost A,validation,t_fcst_error_c,857,-2.961,372.802,791.452,984.538
+XGBoost A,validation,t_fcst_error_c,857,-1.724,348.147,807.802,1074.961
+XGBoost A,validation,t_fcst_error_c,857,-1.188,282.098,776.059,1093.912
+XGBoost A,validation,t_fcst_error_c,856,-0.797,149.034,674.426,959.238
+XGBoost A,validation,t_fcst_error_c,857,-0.448,239.383,640.456,940.936
+XGBoost A,validation,t_fcst_error_c,857,-0.055,234.837,619.912,931.852
+XGBoost A,validation,t_fcst_error_c,856,0.372,110.130,555.384,845.541
+XGBoost A,validation,t_fcst_error_c,857,0.908,43.732,498.346,739.143
+XGBoost A,validation,t_fcst_error_c,857,1.677,-27.827,437.021,648.086
+XGBoost A,validation,t_fcst_error_c,857,3.407,-94.687,370.230,559.218
+XGBoost A,validation,q_fcst_error_mj,499,-0.819,481.510,1062.490,1223.351
+XGBoost A,validation,q_fcst_error_mj,498,-0.286,-31.246,1057.955,1375.343
+XGBoost A,validation,q_fcst_error_mj,499,-0.131,49.195,925.331,1211.854
+XGBoost A,validation,q_fcst_error_mj,498,-0.057,294.658,901.352,1167.753
+XGBoost A,validation,q_fcst_error_mj,499,-0.020,257.201,617.089,840.980
+XGBoost A,validation,q_fcst_error_mj,498,-0.005,166.756,503.382,724.242
+XGBoost A,validation,q_fcst_error_mj,498,0.003,186.280,516.926,774.013
+XGBoost A,validation,q_fcst_error_mj,499,0.036,475.472,991.936,1214.705
+XGBoost A,validation,q_fcst_error_mj,498,0.137,379.973,983.113,1233.173
+XGBoost A,validation,q_fcst_error_mj,499,0.606,278.404,1068.459,1317.777
+XGBoost C,held-out after change,forecast,435,9935.248,-205.134,367.918,562.354
+XGBoost C,held-out after change,forecast,434,10474.962,-104.692,333.912,513.031
+XGBoost C,held-out after change,forecast,434,10838.969,-168.742,401.615,627.189
+XGBoost C,held-out after change,forecast,435,11233.464,-183.550,435.987,632.145
+XGBoost C,held-out after change,forecast,434,11664.797,-264.818,538.970,758.473
+XGBoost C,held-out after change,forecast,434,12131.451,-389.056,652.986,753.405
+XGBoost C,held-out after change,forecast,435,12551.784,-285.149,559.853,649.876
+XGBoost C,held-out after change,forecast,434,12843.124,-157.396,441.137,569.488
+XGBoost C,held-out after change,forecast,434,13187.894,-134.391,376.885,471.103
+XGBoost C,held-out after change,forecast,435,13835.641,-75.255,437.198,592.867
+XGBoost C,held-out after change,demand_mw,435,9912.153,198.743,345.975,488.338
+XGBoost C,held-out after change,demand_mw,434,10499.669,65.175,268.794,415.824
+XGBoost C,held-out after change,demand_mw,434,10892.606,37.546,354.107,561.339
+XGBoost C,held-out after change,demand_mw,435,11324.183,-54.086,343.967,466.698
+XGBoost C,held-out after change,demand_mw,434,11834.392,-103.144,358.538,449.960
+XGBoost C,held-out after change,demand_mw,434,12426.824,-106.464,461.887,629.842
+XGBoost C,held-out after change,demand_mw,435,12873.344,-374.156,493.465,623.860
+XGBoost C,held-out after change,demand_mw,434,13177.642,-420.441,543.391,594.640
+XGBoost C,held-out after change,demand_mw,434,13520.116,-482.020,594.519,586.965
+XGBoost C,held-out after change,demand_mw,435,14204.567,-728.854,781.441,719.845
+XGBoost C,held-out after change,temperature_fcst_c,435,6.280,-292.454,627.028,892.816
+XGBoost C,held-out after change,temperature_fcst_c,434,10.070,-246.365,599.713,837.419
+XGBoost C,held-out after change,temperature_fcst_c,434,12.371,-120.042,537.686,741.229
+XGBoost C,held-out after change,temperature_fcst_c,435,14.056,-197.334,443.890,611.525
+XGBoost C,held-out after change,temperature_fcst_c,434,15.589,-56.948,377.743,539.611
+XGBoost C,held-out after change,temperature_fcst_c,434,16.783,-129.731,369.779,502.692
+XGBoost C,held-out after change,temperature_fcst_c,435,17.938,-127.697,351.388,472.942
+XGBoost C,held-out after change,temperature_fcst_c,434,19.278,-165.428,394.181,497.884
+XGBoost C,held-out after change,temperature_fcst_c,434,21.209,-282.921,409.992,448.036
+XGBoost C,held-out after change,temperature_fcst_c,435,25.469,-348.762,434.932,445.524
+XGBoost C,held-out after change,relative_humidity_fcst_pct,435,43.019,-203.049,501.121,667.572
+XGBoost C,held-out after change,relative_humidity_fcst_pct,434,56.291,-183.232,450.723,602.346
+XGBoost C,held-out after change,relative_humidity_fcst_pct,434,63.484,-230.518,472.264,594.863
+XGBoost C,held-out after change,relative_humidity_fcst_pct,435,70.052,-216.861,446.597,587.318
+XGBoost C,held-out after change,relative_humidity_fcst_pct,434,75.598,-204.358,482.242,657.792
+XGBoost C,held-out after change,relative_humidity_fcst_pct,434,80.630,-159.293,424.640,601.674
+XGBoost C,held-out after change,relative_humidity_fcst_pct,435,84.924,-173.849,407.562,560.450
+XGBoost C,held-out after change,relative_humidity_fcst_pct,434,88.881,-102.201,381.158,557.849
+XGBoost C,held-out after change,relative_humidity_fcst_pct,434,92.744,-196.724,477.738,721.917
+XGBoost C,held-out after change,relative_humidity_fcst_pct,435,96.141,-297.769,502.288,665.747
+XGBoost C,held-out after change,solar_radiation_fcst_j_m2,306,736.705,-130.448,329.759,428.605
+XGBoost C,held-out after change,solar_radiation_fcst_j_m2,305,24952.046,-309.646,494.067,599.402
+XGBoost C,held-out after change,solar_radiation_fcst_j_m2,305,110612.253,-437.224,611.318,718.899
+XGBoost C,held-out after change,solar_radiation_fcst_j_m2,305,297111.216,-296.785,568.516,777.678
+XGBoost C,held-out after change,solar_radiation_fcst_j_m2,305,540085.120,-241.121,463.686,644.211
+XGBoost C,held-out after change,solar_radiation_fcst_j_m2,305,870814.199,-186.394,507.513,709.826
+XGBoost C,held-out after change,solar_radiation_fcst_j_m2,305,1257647.923,-223.133,548.699,734.440
+XGBoost C,held-out after change,solar_radiation_fcst_j_m2,305,1678779.606,-273.358,518.178,659.838
+XGBoost C,held-out after change,solar_radiation_fcst_j_m2,305,2185342.246,-295.377,568.373,735.754
+XGBoost C,held-out after change,solar_radiation_fcst_j_m2,305,2774836.727,-341.738,544.094,654.647
+XGBoost C,held-out after change,t_fcst_error_c,435,-2.779,-276.756,503.537,667.992
+XGBoost C,held-out after change,t_fcst_error_c,434,-1.670,-266.259,511.026,706.255
+XGBoost C,held-out after change,t_fcst_error_c,434,-1.157,-300.199,518.138,670.057
+XGBoost C,held-out after change,t_fcst_error_c,435,-0.727,-188.548,482.600,679.021
+XGBoost C,held-out after change,t_fcst_error_c,434,-0.317,-194.387,435.817,623.595
+XGBoost C,held-out after change,t_fcst_error_c,434,0.080,-158.346,472.323,650.344
+XGBoost C,held-out after change,t_fcst_error_c,435,0.497,-145.373,424.191,624.977
+XGBoost C,held-out after change,t_fcst_error_c,434,1.036,-113.720,407.926,558.636
+XGBoost C,held-out after change,t_fcst_error_c,434,1.878,-123.086,408.301,532.331
+XGBoost C,held-out after change,t_fcst_error_c,435,3.448,-201.365,382.622,472.445
+XGBoost C,held-out after change,q_fcst_error_mj,306,-0.919,-288.854,508.141,644.718
+XGBoost C,held-out after change,q_fcst_error_mj,305,-0.365,-379.288,631.080,800.021
+XGBoost C,held-out after change,q_fcst_error_mj,305,-0.164,-325.360,568.982,738.313
+XGBoost C,held-out after change,q_fcst_error_mj,305,-0.072,-243.370,549.615,749.650
+XGBoost C,held-out after change,q_fcst_error_mj,305,-0.022,-213.492,459.558,632.602
+XGBoost C,held-out after change,q_fcst_error_mj,305,-0.002,-131.301,327.322,426.700
+XGBoost C,held-out after change,q_fcst_error_mj,305,0.005,-161.117,401.186,555.815
+XGBoost C,held-out after change,q_fcst_error_mj,305,0.047,-298.346,541.594,676.009
+XGBoost C,held-out after change,q_fcst_error_mj,305,0.196,-243.581,539.097,699.229
+XGBoost C,held-out after change,q_fcst_error_mj,305,0.738,-449.994,627.043,713.292
+XGBoost C,held-out before change,forecast,423,9772.107,20.774,416.636,651.572
+XGBoost C,held-out before change,forecast,422,10357.101,90.446,460.852,709.416
+XGBoost C,held-out before change,forecast,422,10696.692,97.925,562.101,847.283
+XGBoost C,held-out before change,forecast,423,11097.061,79.882,689.965,1068.793
+XGBoost C,held-out before change,forecast,422,11618.496,-20.262,668.951,983.251
+XGBoost C,held-out before change,forecast,422,12229.475,-170.466,675.381,934.572
+XGBoost C,held-out before change,forecast,423,12886.005,-81.608,589.152,802.750
+XGBoost C,held-out before change,forecast,422,13539.445,-86.223,603.460,852.435
+XGBoost C,held-out before change,forecast,422,14273.714,173.914,630.688,927.385
+XGBoost C,held-out before change,forecast,423,15420.559,190.417,504.219,699.602
+XGBoost C,held-out before change,demand_mw,423,9237.034,943.026,1006.209,985.929
+XGBoost C,held-out before change,demand_mw,422,10067.305,336.860,432.077,610.716
+XGBoost C,held-out before change,demand_mw,422,10535.783,141.128,317.599,500.749
+XGBoost C,held-out before change,demand_mw,423,11046.658,116.550,436.373,688.675
+XGBoost C,held-out before change,demand_mw,422,11678.822,64.725,506.846,720.291
+XGBoost C,held-out before change,demand_mw,422,12350.566,-20.913,563.783,794.193
+XGBoost C,held-out before change,demand_mw,423,13062.657,-173.838,659.013,936.437
+XGBoost C,held-out before change,demand_mw,422,13692.004,-359.343,671.238,886.131
+XGBoost C,held-out before change,demand_mw,422,14406.673,-374.039,643.000,786.659
+XGBoost C,held-out before change,demand_mw,423,15518.595,-380.059,564.163,701.651
+XGBoost C,held-out before change,temperature_fcst_c,423,-1.378,-210.087,421.325,538.554
+XGBoost C,held-out before change,temperature_fcst_c,422,1.232,-242.594,579.865,849.907
+XGBoost C,held-out before change,temperature_fcst_c,422,3.131,116.617,614.699,933.432
+XGBoost C,held-out before change,temperature_fcst_c,423,5.070,182.770,602.627,941.838
+XGBoost C,held-out before change,temperature_fcst_c,423,6.697,185.591,674.581,1006.472
+XGBoost C,held-out before change,temperature_fcst_c,421,7.915,72.232,553.914,820.094
+XGBoost C,held-out before change,temperature_fcst_c,423,9.046,-5.372,575.736,835.932
+XGBoost C,held-out before change,temperature_fcst_c,422,10.226,-45.652,523.903,784.790
+XGBoost C,held-out before change,temperature_fcst_c,422,12.085,54.304,588.348,827.821
+XGBoost C,held-out before change,temperature_fcst_c,423,15.069,186.853,665.964,892.392
+XGBoost C,held-out before change,relative_humidity_fcst_pct,423,66.168,744.017,1067.313,1253.225
+XGBoost C,held-out before change,relative_humidity_fcst_pct,422,78.649,104.515,654.489,891.614
+XGBoost C,held-out before change,relative_humidity_fcst_pct,422,83.607,17.366,596.638,846.070
+XGBoost C,held-out before change,relative_humidity_fcst_pct,423,86.986,-23.999,529.190,739.540
+XGBoost C,held-out before change,relative_humidity_fcst_pct,422,89.646,-61.468,535.837,778.227
+XGBoost C,held-out before change,relative_humidity_fcst_pct,422,91.768,-50.201,510.255,778.223
+XGBoost C,held-out before change,relative_humidity_fcst_pct,423,93.280,-126.360,518.123,740.146
+XGBoost C,held-out before change,relative_humidity_fcst_pct,422,94.598,-117.055,432.192,633.089
+XGBoost C,held-out before change,relative_humidity_fcst_pct,422,95.951,-121.259,423.457,662.509
+XGBoost C,held-out before change,relative_humidity_fcst_pct,423,98.078,-71.497,532.849,794.574
+XGBoost C,held-out before change,solar_radiation_fcst_j_m2,194,435.767,-19.534,427.255,608.322
+XGBoost C,held-out before change,solar_radiation_fcst_j_m2,193,8644.388,-277.740,522.364,613.050
+XGBoost C,held-out before change,solar_radiation_fcst_j_m2,193,34139.159,-519.395,769.560,914.191
+XGBoost C,held-out before change,solar_radiation_fcst_j_m2,193,84374.769,-464.463,848.666,997.779
+XGBoost C,held-out before change,solar_radiation_fcst_j_m2,193,157973.470,-481.242,887.174,1061.214
+XGBoost C,held-out before change,solar_radiation_fcst_j_m2,193,260320.026,-488.688,906.263,1052.244
+XGBoost C,held-out before change,solar_radiation_fcst_j_m2,193,389885.420,-53.803,855.762,1058.002
+XGBoost C,held-out before change,solar_radiation_fcst_j_m2,193,561056.115,61.317,915.398,1167.517
+XGBoost C,held-out before change,solar_radiation_fcst_j_m2,193,826988.336,588.717,1200.622,1318.797
+XGBoost C,held-out before change,solar_radiation_fcst_j_m2,193,1426554.584,1555.923,1618.389,1169.529
+XGBoost C,held-out before change,t_fcst_error_c,423,-2.658,256.426,746.350,992.264
+XGBoost C,held-out before change,t_fcst_error_c,422,-1.681,109.660,670.036,1003.738
+XGBoost C,held-out before change,t_fcst_error_c,422,-1.261,39.693,633.596,913.886
+XGBoost C,held-out before change,t_fcst_error_c,423,-0.947,54.543,574.362,834.335
+XGBoost C,held-out before change,t_fcst_error_c,422,-0.687,63.770,616.450,920.853
+XGBoost C,held-out before change,t_fcst_error_c,422,-0.412,31.793,588.054,892.154
+XGBoost C,held-out before change,t_fcst_error_c,423,-0.085,-5.687,533.560,807.784
+XGBoost C,held-out before change,t_fcst_error_c,422,0.348,-8.230,556.168,791.636
+XGBoost C,held-out before change,t_fcst_error_c,422,1.030,-134.166,505.245,749.017
+XGBoost C,held-out before change,t_fcst_error_c,423,2.725,-112.962,377.507,598.014
+XGBoost C,held-out before change,q_fcst_error_mj,194,-0.527,426.769,1051.803,1237.824
+XGBoost C,held-out before change,q_fcst_error_mj,193,-0.211,-240.964,1062.876,1306.037
+XGBoost C,held-out before change,q_fcst_error_mj,193,-0.105,-462.679,922.730,1065.890
+XGBoost C,held-out before change,q_fcst_error_mj,193,-0.049,-36.394,905.212,1204.801
+XGBoost C,held-out before change,q_fcst_error_mj,193,-0.017,-151.988,678.559,921.165
+XGBoost C,held-out before change,q_fcst_error_mj,193,-0.005,86.681,605.883,889.799
+XGBoost C,held-out before change,q_fcst_error_mj,193,0.004,131.753,598.582,861.014
+XGBoost C,held-out before change,q_fcst_error_mj,193,0.034,357.715,1030.496,1343.877
+XGBoost C,held-out before change,q_fcst_error_mj,193,0.113,-68.373,1034.864,1357.240
+XGBoost C,held-out before change,q_fcst_error_mj,193,0.357,-143.741,1057.210,1305.697
+XGBoost C,validation,forecast,857,9157.878,256.278,897.644,1168.511
+XGBoost C,validation,forecast,857,10162.942,146.780,610.751,853.746
+XGBoost C,validation,forecast,857,10520.719,201.687,566.890,829.835
+XGBoost C,validation,forecast,856,10818.103,148.722,559.089,837.258
+XGBoost C,validation,forecast,857,11176.012,119.747,591.964,898.022
+XGBoost C,validation,forecast,857,11630.062,44.102,566.301,840.767
+XGBoost C,validation,forecast,856,12218.209,42.989,562.702,805.275
+XGBoost C,validation,forecast,857,12913.534,10.336,588.936,813.566
+XGBoost C,validation,forecast,857,13910.405,-10.289,564.651,804.424
+XGBoost C,validation,forecast,857,15359.972,59.419,468.197,641.319
+XGBoost C,validation,demand_mw,857,8281.683,1368.546,1417.117,889.322
+XGBoost C,validation,demand_mw,857,9797.353,413.059,591.441,705.287
+XGBoost C,validation,demand_mw,857,10320.375,195.377,416.161,592.312
+XGBoost C,validation,demand_mw,856,10720.220,85.837,376.436,560.130
+XGBoost C,validation,demand_mw,857,11151.991,17.311,393.980,576.639
+XGBoost C,validation,demand_mw,857,11659.952,-28.518,451.594,625.914
+XGBoost C,validation,demand_mw,856,12293.200,-63.047,498.768,681.257
+XGBoost C,validation,demand_mw,857,13052.140,-299.044,655.565,887.579
+XGBoost C,validation,demand_mw,857,14075.271,-325.540,644.836,875.314
+XGBoost C,validation,demand_mw,857,15496.075,-344.408,530.938,656.622
+XGBoost C,validation,temperature_fcst_c,857,1.399,2.026,421.150,636.575
+XGBoost C,validation,temperature_fcst_c,857,4.462,-7.827,431.968,657.437
+XGBoost C,validation,temperature_fcst_c,857,6.430,2.242,505.998,791.537
+XGBoost C,validation,temperature_fcst_c,856,8.180,49.240,541.889,822.977
+XGBoost C,validation,temperature_fcst_c,857,9.906,-59.323,525.571,790.595
+XGBoost C,validation,temperature_fcst_c,857,11.933,118.525,580.700,804.767
+XGBoost C,validation,temperature_fcst_c,856,13.941,280.444,642.549,889.879
+XGBoost C,validation,temperature_fcst_c,857,16.156,257.639,701.350,935.852
+XGBoost C,validation,temperature_fcst_c,857,18.737,194.675,789.436,1069.989
+XGBoost C,validation,temperature_fcst_c,857,23.500,182.291,836.586,1036.952
+XGBoost C,validation,relative_humidity_fcst_pct,857,46.701,758.619,1102.903,1136.165
+XGBoost C,validation,relative_humidity_fcst_pct,857,59.127,414.365,848.851,1057.217
+XGBoost C,validation,relative_humidity_fcst_pct,857,67.134,181.854,661.653,893.768
+XGBoost C,validation,relative_humidity_fcst_pct,856,74.248,62.469,575.355,804.628
+XGBoost C,validation,relative_humidity_fcst_pct,857,80.334,46.871,497.762,744.227
+XGBoost C,validation,relative_humidity_fcst_pct,857,85.067,47.607,456.709,663.461
+XGBoost C,validation,relative_humidity_fcst_pct,856,89.066,-23.014,463.337,695.337
+XGBoost C,validation,relative_humidity_fcst_pct,857,92.156,-124.584,484.932,690.772
+XGBoost C,validation,relative_humidity_fcst_pct,857,94.616,-212.803,479.072,718.859
+XGBoost C,validation,relative_humidity_fcst_pct,857,97.546,-131.792,406.453,585.804
+XGBoost C,validation,solar_radiation_fcst_j_m2,499,564.085,-61.171,344.524,460.562
+XGBoost C,validation,solar_radiation_fcst_j_m2,498,16882.549,-234.165,488.591,653.981
+XGBoost C,validation,solar_radiation_fcst_j_m2,499,69914.750,-515.784,740.083,891.052
+XGBoost C,validation,solar_radiation_fcst_j_m2,498,169207.295,-417.897,757.592,950.391
+XGBoost C,validation,solar_radiation_fcst_j_m2,499,329119.273,-177.179,685.518,902.909
+XGBoost C,validation,solar_radiation_fcst_j_m2,498,570789.641,56.072,723.889,949.963
+XGBoost C,validation,solar_radiation_fcst_j_m2,498,896831.322,306.796,857.864,1021.444
+XGBoost C,validation,solar_radiation_fcst_j_m2,499,1343982.773,489.411,905.985,1022.060
+XGBoost C,validation,solar_radiation_fcst_j_m2,498,1866243.537,961.096,1167.149,1061.471
+XGBoost C,validation,solar_radiation_fcst_j_m2,499,2592089.126,1341.083,1469.925,1012.477
+XGBoost C,validation,t_fcst_error_c,857,-2.961,361.776,754.329,943.355
+XGBoost C,validation,t_fcst_error_c,857,-1.724,292.217,750.491,1002.045
+XGBoost C,validation,t_fcst_error_c,857,-1.188,202.872,725.571,1022.319
+XGBoost C,validation,t_fcst_error_c,856,-0.797,68.942,646.345,910.232
+XGBoost C,validation,t_fcst_error_c,857,-0.448,154.553,602.622,873.572
+XGBoost C,validation,t_fcst_error_c,857,-0.055,151.769,570.452,843.707
+XGBoost C,validation,t_fcst_error_c,856,0.372,43.012,535.420,782.310
+XGBoost C,validation,t_fcst_error_c,857,0.908,-35.372,526.284,741.771
+XGBoost C,validation,t_fcst_error_c,857,1.677,-79.815,457.006,643.526
+XGBoost C,validation,t_fcst_error_c,857,3.407,-140.277,408.672,616.878
+XGBoost C,validation,q_fcst_error_mj,499,-0.819,358.425,987.613,1163.921
+XGBoost C,validation,q_fcst_error_mj,498,-0.286,-56.367,974.686,1236.447
+XGBoost C,validation,q_fcst_error_mj,499,-0.131,-15.172,875.837,1143.850
+XGBoost C,validation,q_fcst_error_mj,498,-0.057,205.937,847.529,1097.174
+XGBoost C,validation,q_fcst_error_mj,499,-0.020,190.038,590.806,805.850
+XGBoost C,validation,q_fcst_error_mj,498,-0.005,161.969,515.919,765.174
+XGBoost C,validation,q_fcst_error_mj,498,0.003,109.520,538.419,766.253
+XGBoost C,validation,q_fcst_error_mj,499,0.036,368.093,920.038,1142.493
+XGBoost C,validation,q_fcst_error_mj,498,0.137,255.830,907.682,1169.474
+XGBoost C,validation,q_fcst_error_mj,499,0.606,170.002,982.171,1233.186
+XGBoost D,held-out after change,forecast,435,9580.393,-939.303,990.000,968.374
+XGBoost D,held-out after change,forecast,434,10249.609,-569.252,708.641,994.972
+XGBoost D,held-out after change,forecast,434,10558.997,-560.321,737.949,1018.589
+XGBoost D,held-out after change,forecast,435,10887.030,-768.851,942.995,1093.765
+XGBoost D,held-out after change,forecast,434,11194.466,-793.143,951.190,1030.044
+XGBoost D,held-out after change,forecast,434,11553.911,-662.426,860.276,950.128
+XGBoost D,held-out after change,forecast,435,11944.767,-536.183,719.694,807.015
+XGBoost D,held-out after change,forecast,434,12429.587,-370.676,562.945,668.664
+XGBoost D,held-out after change,forecast,434,12982.640,-187.733,436.535,548.336
+XGBoost D,held-out after change,forecast,435,13820.338,-75.324,418.515,532.554
+XGBoost D,held-out after change,demand_mw,435,9912.153,129.877,337.635,511.914
+XGBoost D,held-out after change,demand_mw,434,10499.669,-112.684,337.056,526.789
+XGBoost D,held-out after change,demand_mw,434,10892.606,-270.859,510.293,704.721
+XGBoost D,held-out after change,demand_mw,435,11324.183,-303.876,495.870,642.586
+XGBoost D,held-out after change,demand_mw,434,11834.392,-280.176,462.456,614.502
+XGBoost D,held-out after change,demand_mw,434,12426.824,-464.909,651.114,793.990
+XGBoost D,held-out after change,demand_mw,435,12873.344,-871.156,1013.637,1056.539
+XGBoost D,held-out after change,demand_mw,434,13177.642,-1212.062,1306.545,1037.572
+XGBoost D,held-out after change,demand_mw,434,13520.116,-1082.563,1163.331,1030.886
+XGBoost D,held-out after change,demand_mw,435,14204.567,-995.447,1051.202,926.024
+XGBoost D,held-out after change,temperature_fcst_c,435,6.280,-346.397,626.089,879.449
+XGBoost D,held-out after change,temperature_fcst_c,434,10.070,-419.949,720.888,974.689
+XGBoost D,held-out after change,temperature_fcst_c,434,12.371,-296.630,622.258,914.492
+XGBoost D,held-out after change,temperature_fcst_c,435,14.056,-437.318,620.711,885.686
+XGBoost D,held-out after change,temperature_fcst_c,434,15.589,-234.023,461.383,690.774
+XGBoost D,held-out after change,temperature_fcst_c,434,16.783,-358.356,552.919,773.346
+XGBoost D,held-out after change,temperature_fcst_c,435,17.938,-543.559,675.711,844.852
+XGBoost D,held-out after change,temperature_fcst_c,434,19.278,-619.231,749.031,835.565
+XGBoost D,held-out after change,temperature_fcst_c,434,21.209,-923.964,983.072,904.705
+XGBoost D,held-out after change,temperature_fcst_c,435,25.469,-1283.116,1316.293,929.256
+XGBoost D,held-out after change,relative_humidity_fcst_pct,435,43.019,-1317.616,1360.261,996.335
+XGBoost D,held-out after change,relative_humidity_fcst_pct,434,56.291,-1333.599,1408.018,1032.472
+XGBoost D,held-out after change,relative_humidity_fcst_pct,434,63.484,-1012.209,1093.858,994.734
+XGBoost D,held-out after change,relative_humidity_fcst_pct,435,70.052,-684.458,801.186,859.183
+XGBoost D,held-out after change,relative_humidity_fcst_pct,434,75.598,-419.039,652.299,809.148
+XGBoost D,held-out after change,relative_humidity_fcst_pct,434,80.630,-311.373,512.557,678.143
+XGBoost D,held-out after change,relative_humidity_fcst_pct,435,84.924,-246.533,409.782,575.592
+XGBoost D,held-out after change,relative_humidity_fcst_pct,434,88.881,-100.150,361.426,519.008
+XGBoost D,held-out after change,relative_humidity_fcst_pct,434,92.744,-41.174,388.708,593.271
+XGBoost D,held-out after change,relative_humidity_fcst_pct,435,96.141,2.771,341.011,493.388
+XGBoost D,held-out after change,solar_radiation_fcst_j_m2,306,736.705,-34.844,286.437,368.959
+XGBoost D,held-out after change,solar_radiation_fcst_j_m2,305,24952.046,-8.115,330.052,445.106
+XGBoost D,held-out after change,solar_radiation_fcst_j_m2,305,110612.253,-30.729,386.718,528.546
+XGBoost D,held-out after change,solar_radiation_fcst_j_m2,305,297111.216,-65.927,419.495,606.587
+XGBoost D,held-out after change,solar_radiation_fcst_j_m2,305,540085.120,-253.389,412.840,489.604
+XGBoost D,held-out after change,solar_radiation_fcst_j_m2,305,870814.199,-555.592,645.199,536.069
+XGBoost D,held-out after change,solar_radiation_fcst_j_m2,305,1257647.923,-1113.849,1142.749,598.246
+XGBoost D,held-out after change,solar_radiation_fcst_j_m2,305,1678779.606,-1595.284,1608.757,653.807
+XGBoost D,held-out after change,solar_radiation_fcst_j_m2,305,2185342.246,-1959.878,1960.087,643.385
+XGBoost D,held-out after change,solar_radiation_fcst_j_m2,305,2774836.727,-2140.519,2140.519,637.367
+XGBoost D,held-out after change,t_fcst_error_c,435,-2.779,-719.877,883.703,899.867
+XGBoost D,held-out after change,t_fcst_error_c,434,-1.670,-731.444,937.581,1037.545
+XGBoost D,held-out after change,t_fcst_error_c,434,-1.157,-806.346,956.630,996.503
+XGBoost D,held-out after change,t_fcst_error_c,435,-0.727,-623.241,803.953,963.792
+XGBoost D,held-out after change,t_fcst_error_c,434,-0.317,-617.172,772.056,949.071
+XGBoost D,held-out after change,t_fcst_error_c,434,0.080,-576.518,762.476,948.413
+XGBoost D,held-out after change,t_fcst_error_c,435,0.497,-561.029,732.666,942.211
+XGBoost D,held-out after change,t_fcst_error_c,434,1.036,-363.508,573.649,839.545
+XGBoost D,held-out after change,t_fcst_error_c,434,1.878,-211.851,471.855,704.934
+XGBoost D,held-out after change,t_fcst_error_c,435,3.448,-252.602,434.670,629.546
+XGBoost D,held-out after change,q_fcst_error_mj,306,-0.919,-471.489,720.508,834.766
+XGBoost D,held-out after change,q_fcst_error_mj,305,-0.365,-667.166,866.811,939.558
+XGBoost D,held-out after change,q_fcst_error_mj,305,-0.164,-857.878,1019.870,1022.397
+XGBoost D,held-out after change,q_fcst_error_mj,305,-0.072,-958.738,1106.802,1053.094
+XGBoost D,held-out after change,q_fcst_error_mj,305,-0.022,-663.629,839.884,963.605
+XGBoost D,held-out after change,q_fcst_error_mj,305,-0.002,-199.617,406.256,627.839
+XGBoost D,held-out after change,q_fcst_error_mj,305,0.005,-344.880,601.634,870.517
+XGBoost D,held-out after change,q_fcst_error_mj,305,0.047,-779.967,900.574,917.090
+XGBoost D,held-out after change,q_fcst_error_mj,305,0.196,-1062.579,1114.400,870.068
+XGBoost D,held-out after change,q_fcst_error_mj,305,0.738,-1750.751,1754.690,760.802
+XGBoost D,held-out before change,forecast,423,9891.512,297.540,412.249,548.837
+XGBoost D,held-out before change,forecast,422,10329.988,182.929,367.393,517.384
+XGBoost D,held-out before change,forecast,422,10752.355,243.649,455.337,650.602
+XGBoost D,held-out before change,forecast,423,11278.897,233.042,534.471,763.858
+XGBoost D,held-out before change,forecast,422,11854.918,140.036,573.326,803.475
+XGBoost D,held-out before change,forecast,422,12507.815,105.513,563.272,760.245
+XGBoost D,held-out before change,forecast,423,13132.522,102.115,607.586,806.927
+XGBoost D,held-out before change,forecast,422,13732.274,86.868,552.207,755.092
+XGBoost D,held-out before change,forecast,422,14428.565,231.188,576.521,760.364
+XGBoost D,held-out before change,forecast,423,15497.656,187.797,439.381,599.257
+XGBoost D,held-out before change,demand_mw,423,9237.034,958.935,969.459,777.884
+XGBoost D,held-out before change,demand_mw,422,10067.305,320.502,374.440,507.803
+XGBoost D,held-out before change,demand_mw,422,10535.783,220.036,377.027,565.635
+XGBoost D,held-out before change,demand_mw,423,11046.658,226.184,459.564,673.542
+XGBoost D,held-out before change,demand_mw,422,11678.822,226.307,487.106,676.836
+XGBoost D,held-out before change,demand_mw,422,12350.566,177.083,476.873,630.333
+XGBoost D,held-out before change,demand_mw,423,13062.657,94.481,502.539,660.192
+XGBoost D,held-out before change,demand_mw,422,13692.004,-84.847,525.072,685.520
+XGBoost D,held-out before change,demand_mw,422,14406.673,-109.805,481.526,588.298
+XGBoost D,held-out before change,demand_mw,423,15518.595,-218.769,427.272,550.093
+XGBoost D,held-out before change,temperature_fcst_c,423,-1.378,-173.815,382.918,481.849
+XGBoost D,held-out before change,temperature_fcst_c,422,1.232,-122.365,448.034,656.608
+XGBoost D,held-out before change,temperature_fcst_c,422,3.131,172.423,494.006,705.165
+XGBoost D,held-out before change,temperature_fcst_c,423,5.070,223.704,518.927,738.252
+XGBoost D,held-out before change,temperature_fcst_c,423,6.697,315.952,573.427,776.683
+XGBoost D,held-out before change,temperature_fcst_c,421,7.915,260.015,508.590,660.876
+XGBoost D,held-out before change,temperature_fcst_c,423,9.046,245.045,528.688,713.958
+XGBoost D,held-out before change,temperature_fcst_c,422,10.226,138.754,467.897,654.506
+XGBoost D,held-out before change,temperature_fcst_c,422,12.085,336.889,548.709,702.403
+XGBoost D,held-out before change,temperature_fcst_c,423,15.069,414.206,610.282,704.187
+XGBoost D,held-out before change,relative_humidity_fcst_pct,423,66.168,526.453,860.338,981.843
+XGBoost D,held-out before change,relative_humidity_fcst_pct,422,78.649,302.079,645.354,815.745
+XGBoost D,held-out before change,relative_humidity_fcst_pct,422,83.607,161.233,568.501,790.302
+XGBoost D,held-out before change,relative_humidity_fcst_pct,423,86.986,111.719,470.313,648.108
+XGBoost D,held-out before change,relative_humidity_fcst_pct,422,89.646,137.624,500.820,683.889
+XGBoost D,held-out before change,relative_humidity_fcst_pct,422,91.768,112.759,448.093,668.136
+XGBoost D,held-out before change,relative_humidity_fcst_pct,423,93.280,91.853,407.578,556.261
+XGBoost D,held-out before change,relative_humidity_fcst_pct,422,94.598,134.660,374.678,500.073
+XGBoost D,held-out before change,relative_humidity_fcst_pct,422,95.951,82.846,368.296,521.794
+XGBoost D,held-out before change,relative_humidity_fcst_pct,423,98.078,149.310,437.341,644.623
+XGBoost D,held-out before change,solar_radiation_fcst_j_m2,194,435.767,48.805,425.972,589.127
+XGBoost D,held-out before change,solar_radiation_fcst_j_m2,193,8644.388,-5.657,436.145,548.665
+XGBoost D,held-out before change,solar_radiation_fcst_j_m2,193,34139.159,96.560,546.463,715.375
+XGBoost D,held-out before change,solar_radiation_fcst_j_m2,193,84374.769,171.118,628.658,821.748
+XGBoost D,held-out before change,solar_radiation_fcst_j_m2,193,157973.470,158.953,664.583,859.193
+XGBoost D,held-out before change,solar_radiation_fcst_j_m2,193,260320.026,49.150,698.878,905.875
+XGBoost D,held-out before change,solar_radiation_fcst_j_m2,193,389885.420,343.617,829.090,975.214
+XGBoost D,held-out before change,solar_radiation_fcst_j_m2,193,561056.115,467.388,947.734,1084.463
+XGBoost D,held-out before change,solar_radiation_fcst_j_m2,193,826988.336,705.529,1043.300,1031.016
+XGBoost D,held-out before change,solar_radiation_fcst_j_m2,193,1426554.584,1264.320,1301.919,776.277
+XGBoost D,held-out before change,t_fcst_error_c,423,-2.658,627.575,786.113,846.798
+XGBoost D,held-out before change,t_fcst_error_c,422,-1.681,312.313,590.528,766.735
+XGBoost D,held-out before change,t_fcst_error_c,422,-1.261,262.495,534.356,689.482
+XGBoost D,held-out before change,t_fcst_error_c,423,-0.947,200.794,493.160,655.002
+XGBoost D,held-out before change,t_fcst_error_c,422,-0.687,231.810,539.855,737.257
+XGBoost D,held-out before change,t_fcst_error_c,422,-0.412,164.015,493.712,679.309
+XGBoost D,held-out before change,t_fcst_error_c,423,-0.085,126.180,474.597,682.216
+XGBoost D,held-out before change,t_fcst_error_c,422,0.348,68.644,439.063,616.123
+XGBoost D,held-out before change,t_fcst_error_c,422,1.030,-68.318,401.470,566.835
+XGBoost D,held-out before change,t_fcst_error_c,423,2.725,-114.877,328.680,478.621
+XGBoost D,held-out before change,q_fcst_error_mj,194,-0.527,1214.275,1308.937,1001.411
+XGBoost D,held-out before change,q_fcst_error_mj,193,-0.211,491.068,832.183,864.639
+XGBoost D,held-out before change,q_fcst_error_mj,193,-0.105,179.368,660.175,812.826
+XGBoost D,held-out before change,q_fcst_error_mj,193,-0.049,350.511,680.875,813.711
+XGBoost D,held-out before change,q_fcst_error_mj,193,-0.017,155.606,573.842,726.642
+XGBoost D,held-out before change,q_fcst_error_mj,193,-0.005,184.801,565.301,764.164
+XGBoost D,held-out before change,q_fcst_error_mj,193,0.004,205.082,534.138,727.137
+XGBoost D,held-out before change,q_fcst_error_mj,193,0.034,436.936,785.564,900.067
+XGBoost D,held-out before change,q_fcst_error_mj,193,0.113,96.442,743.883,969.677
+XGBoost D,held-out before change,q_fcst_error_mj,193,0.357,-20.345,833.267,1021.171
+XGBoost D,validation,forecast,857,9061.684,475.412,687.125,746.484
+XGBoost D,validation,forecast,857,10161.891,222.162,430.242,607.205
+XGBoost D,validation,forecast,857,10527.471,194.806,400.141,597.637
+XGBoost D,validation,forecast,856,10887.043,168.336,423.511,603.723
+XGBoost D,validation,forecast,857,11275.705,183.661,470.833,679.888
+XGBoost D,validation,forecast,857,11736.611,109.439,529.082,764.825
+XGBoost D,validation,forecast,856,12302.278,89.275,496.566,694.903
+XGBoost D,validation,forecast,857,12998.220,27.976,424.549,572.148
+XGBoost D,validation,forecast,857,13986.659,-21.857,429.899,594.800
+XGBoost D,validation,forecast,857,15420.084,60.270,409.735,540.619
+XGBoost D,validation,demand_mw,857,8281.683,1051.671,1087.904,749.571
+XGBoost D,validation,demand_mw,857,9797.353,441.610,522.569,561.509
+XGBoost D,validation,demand_mw,857,10320.375,227.654,345.968,459.014
+XGBoost D,validation,demand_mw,856,10720.220,125.043,319.390,431.530
+XGBoost D,validation,demand_mw,857,11151.991,67.760,330.910,474.209
+XGBoost D,validation,demand_mw,857,11659.952,68.553,351.793,469.848
+XGBoost D,validation,demand_mw,856,12293.200,22.308,386.728,509.827
+XGBoost D,validation,demand_mw,857,13052.140,-122.589,459.502,633.982
+XGBoost D,validation,demand_mw,857,14075.271,-161.610,484.140,662.853
+XGBoost D,validation,demand_mw,857,15496.075,-211.047,412.530,514.484
+XGBoost D,validation,temperature_fcst_c,857,1.399,15.229,376.918,550.701
+XGBoost D,validation,temperature_fcst_c,857,4.462,-28.089,341.611,501.254
+XGBoost D,validation,temperature_fcst_c,857,6.430,6.467,399.936,605.120
+XGBoost D,validation,temperature_fcst_c,856,8.180,90.731,411.338,599.871
+XGBoost D,validation,temperature_fcst_c,857,9.906,34.671,381.590,542.088
+XGBoost D,validation,temperature_fcst_c,857,11.933,205.913,457.172,604.755
+XGBoost D,validation,temperature_fcst_c,856,13.941,278.563,515.052,683.049
+XGBoost D,validation,temperature_fcst_c,857,16.156,274.721,525.846,676.887
+XGBoost D,validation,temperature_fcst_c,857,18.737,284.361,608.917,784.837
+XGBoost D,validation,temperature_fcst_c,857,23.500,347.043,683.309,814.400
+XGBoost D,validation,relative_humidity_fcst_pct,857,46.701,484.293,741.480,798.952
+XGBoost D,validation,relative_humidity_fcst_pct,857,59.127,331.404,629.733,790.981
+XGBoost D,validation,relative_humidity_fcst_pct,857,67.134,205.018,531.710,726.579
+XGBoost D,validation,relative_humidity_fcst_pct,856,74.248,174.012,488.319,676.308
+XGBoost D,validation,relative_humidity_fcst_pct,857,80.334,116.401,421.386,619.569
+XGBoost D,validation,relative_humidity_fcst_pct,857,85.067,109.740,410.209,587.033
+XGBoost D,validation,relative_humidity_fcst_pct,856,89.066,52.288,382.942,565.693
+XGBoost D,validation,relative_humidity_fcst_pct,857,92.156,8.985,401.874,567.680
+XGBoost D,validation,relative_humidity_fcst_pct,857,94.616,-5.784,362.067,517.475
+XGBoost D,validation,relative_humidity_fcst_pct,857,97.546,33.088,331.904,466.003
+XGBoost D,validation,solar_radiation_fcst_j_m2,499,564.085,-6.674,301.479,407.081
+XGBoost D,validation,solar_radiation_fcst_j_m2,498,16882.549,12.785,383.658,537.588
+XGBoost D,validation,solar_radiation_fcst_j_m2,499,69914.750,-62.673,502.747,669.985
+XGBoost D,validation,solar_radiation_fcst_j_m2,498,169207.295,-18.089,577.180,779.084
+XGBoost D,validation,solar_radiation_fcst_j_m2,499,329119.273,104.242,582.603,783.231
+XGBoost D,validation,solar_radiation_fcst_j_m2,498,570789.641,249.236,635.013,811.582
+XGBoost D,validation,solar_radiation_fcst_j_m2,498,896831.322,364.790,733.134,860.095
+XGBoost D,validation,solar_radiation_fcst_j_m2,499,1343982.773,551.649,787.796,798.767
+XGBoost D,validation,solar_radiation_fcst_j_m2,498,1866243.537,660.330,902.372,879.854
+XGBoost D,validation,solar_radiation_fcst_j_m2,499,2592089.126,716.841,915.404,828.456
+XGBoost D,validation,t_fcst_error_c,857,-2.961,530.694,704.336,776.268
+XGBoost D,validation,t_fcst_error_c,857,-1.724,365.029,585.150,705.819
+XGBoost D,validation,t_fcst_error_c,857,-1.188,263.064,553.746,733.746
+XGBoost D,validation,t_fcst_error_c,856,-0.797,116.500,492.077,673.084
+XGBoost D,validation,t_fcst_error_c,857,-0.448,165.077,463.150,638.550
+XGBoost D,validation,t_fcst_error_c,857,-0.055,125.841,440.525,627.774
+XGBoost D,validation,t_fcst_error_c,856,0.372,57.524,419.585,600.381
+XGBoost D,validation,t_fcst_error_c,857,0.908,1.523,395.368,536.587
+XGBoost D,validation,t_fcst_error_c,857,1.677,-20.501,335.277,470.355
+XGBoost D,validation,t_fcst_error_c,857,3.407,-95.368,312.458,483.578
+XGBoost D,validation,q_fcst_error_mj,499,-0.819,944.391,1096.841,916.565
+XGBoost D,validation,q_fcst_error_mj,498,-0.286,264.532,732.053,880.581
+XGBoost D,validation,q_fcst_error_mj,499,-0.131,202.441,634.543,797.730
+XGBoost D,validation,q_fcst_error_mj,498,-0.057,271.676,619.334,750.358
+XGBoost D,validation,q_fcst_error_mj,499,-0.020,245.518,455.692,569.623
+XGBoost D,validation,q_fcst_error_mj,498,-0.005,156.527,411.295,550.774
+XGBoost D,validation,q_fcst_error_mj,498,0.003,143.856,403.813,538.016
+XGBoost D,validation,q_fcst_error_mj,499,0.036,306.602,639.506,772.903
+XGBoost D,validation,q_fcst_error_mj,498,0.137,138.339,631.215,804.052
+XGBoost D,validation,q_fcst_error_mj,499,0.606,-102.035,696.225,895.778

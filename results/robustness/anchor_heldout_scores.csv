@@ -1,0 +1,31 @@
+model,period,n_days,seed_sd_mae_mw,train_mae_mw,mae_mw,rmse_mw,mape_pct,bias_mw
+Linear Regression A~,full held-out year,357,0.0000,,516.7480,759.5019,4.3526,-36.5573
+Linear Regression A~,before 1 April 2023,176,0.0000,,599.5349,874.2278,5.0991,-30.8980
+Linear Regression A~,from 1 April 2023,181,0.0000,,436.2481,628.1638,3.6267,-42.0601
+XGBoost A~,full held-out year,357,1.6325,,501.3909,769.9034,4.1887,-12.7951
+XGBoost A~,before 1 April 2023,176,2.6029,,593.6575,898.2278,4.9999,-40.5372
+XGBoost A~,from 1 April 2023,181,0.7603,,411.6731,620.1630,3.3999,14.1806
+Linear Regression C~,full held-out year,357,0.0000,,524.9194,770.5802,4.4234,-45.4915
+Linear Regression C~,before 1 April 2023,176,0.0000,,568.4526,859.4306,4.8496,-42.9557
+Linear Regression C~,from 1 April 2023,181,0.0000,,482.5889,673.0287,4.0090,-47.9574
+XGBoost C~,full held-out year,357,0.3356,,506.1136,780.5146,4.2258,-26.3880
+XGBoost C~,before 1 April 2023,176,1.0168,,567.2886,891.9213,4.7779,-51.2936
+XGBoost C~,from 1 April 2023,181,0.7545,,446.6285,654.2388,3.6890,-2.1703
+Linear Regression D~,full held-out year,357,0.0000,,545.1792,783.4811,4.5233,-39.6519
+Linear Regression D~,before 1 April 2023,176,0.0000,,507.4067,744.8682,4.2784,-22.2607
+Linear Regression D~,from 1 April 2023,181,0.0000,,581.9083,819.2842,4.7615,-56.5628
+XGBoost D~,full held-out year,357,0.8840,,504.7164,746.2542,4.1607,-22.8039
+XGBoost D~,before 1 April 2023,176,1.7182,,480.4408,717.8298,4.0168,-41.5371
+XGBoost D~,from 1 April 2023,181,2.1105,,528.3213,772.8850,4.3006,-4.5881
+SARIMAX D,full held-out year,357,0.0000,,444.9515,704.1108,3.7460,4.2213
+SARIMAX D,before 1 April 2023,176,0.0000,,508.7690,823.5565,4.3474,34.0875
+SARIMAX D,from 1 April 2023,181,0.0000,,382.8970,564.2158,3.1612,-24.8197
+Linear Regression D,full held-out year,357,0.0000,,667.3917,934.0269,5.6157,-108.4123
+Linear Regression D,before 1 April 2023,176,0.0000,,587.1218,807.2479,5.1804,317.8099
+Linear Regression D,from 1 April 2023,181,0.0000,,745.4442,1042.6242,6.0391,-522.8604
+XGBoost D,full held-out year,357,4.2045,,622.1095,919.1755,5.1565,-187.7250
+XGBoost D,before 1 April 2023,176,0.4680,,508.1651,731.0569,4.4228,181.0904
+XGBoost D,from 1 April 2023,181,8.3169,,732.9062,1070.8409,5.8699,-546.3522
+XGBoost D+,full held-out year,357,3.4909,,603.0088,896.9092,4.9729,-218.5954
+XGBoost D+,before 1 April 2023,176,2.3090,,487.9921,699.1244,4.2021,89.1773
+XGBoost D+,from 1 April 2023,181,6.4975,,714.8482,1054.2110,5.7224,-517.8660

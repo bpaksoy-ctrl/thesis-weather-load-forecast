@@ -1,0 +1,8 @@
+{
+  "max_abs_difference_mw": {
+    "Linear Regression D": 0.0004999771754228277,
+    "Polynomial LR D": 0.0004999930461053737,
+    "Random Forest D": 0.0004999997745471774,
+    "XGBoost D": 0.0005000000001018634
+  }
+}

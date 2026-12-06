@@ -1,0 +1,3 @@
+gate_closure_utc_hour,issue_days,hours_from_run_to_gate_closure,hours_from_run_to_tso_publication_deadline
+10,643,4,2
+11,445,5,3

@@ -1,0 +1,13 @@
+{
+  "best_single_break_date_in_held_out_year": "2023-04-03",
+  "sse_reduction_pct_with_one_break": 84.37037492802992,
+  "midday_minus_night_mean_mw_2022_05_to_2022_08": -945.652255681818,
+  "midday_minus_night_mean_mw_2023_05_to_2023_08": 2465.3375,
+  "slope_mw_per_MJ_summer_2022_(Apr-Sep)": -190.54136000816607,
+  "slope_mw_per_MJ_summer_2023_(Apr-Sep)": -36.69380516001734,
+  "search_window": [
+    "2022-10-01",
+    "2023-09-30"
+  ],
+  "note": "Descriptive audit of the published target series. The cause cannot be established from the data; a reporting/definition change by the source is a candidate explanation."
+}

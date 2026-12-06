@@ -1,0 +1,8 @@
+{
+  "stations":10.0,
+  "corr_daily_temperature_debilt_national":0.9960127214,
+  "corr_daily_radiation_debilt_national":0.9892929409,
+  "mean_abs_daily_radiation_gap_mj":0.8579525542,
+  "mean_daily_radiation_national_mj":11.4544376232,
+  "mean_abs_hourly_temperature_gap_c":0.7205395068
+}

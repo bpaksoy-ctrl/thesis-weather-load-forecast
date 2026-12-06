@@ -1,0 +1,95 @@
+\begin{table}[htbp]
+\caption[Test on unseen data, 2026]{Test on unseen data, 1 February to 30 June 2026 (P12): MAE and bias (MW) of the frozen models with operational forecasts, against the held-out year from 1 April 2023.}\label{tab:newtest}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Fitted on 713 days} & 1,070 days \\ \cmidrule(lr){2-4}\cmidrule(l){5-5}
+Model & Apr--Sep 2023 & 2026 & Bias 2026 & 2026 \\
+\midrule
+XGBoost D, protocol & 732.9 & 955.8 & $-$781 & 652.6 \\
+XGBoost D+, recent load (P8) & 714.8 & 842.3 & $-$589 & 591.6 \\
+XGBoost D\textasciitilde{}, anchored (P11) & 528.3 & 562.9 & $+$32 & 511.2 \\
+Random Forest D & 695.1 & 892.5 & $-$631 & 646.5 \\
+Polynomial LR D & 676.7 & 843.9 & $-$740 & 616.2 \\
+Linear Regression D\textasciitilde{}, anchored (P11) & 581.9 & 589.5 & $-$17 & 556.9 \\
+SARIMAX D & 382.9 & 484.8 & $+$2 & 484.4 \\
+Weekly naive & 488.4 & 664.5 & $+$113 & 664.5 \\
+\bottomrule
+\end{tabular*}
+\tablenote{Scores in 2026 over 146 days; the column Apr--Sep 2023 repeats the held-out year after the change. All 146 runs used were published before gate closure, at a median of 2.6~h after the run started; against the De Bilt observations their radiation MAE was 42~W\,m$^{-2}$, against 41~W\,m$^{-2}$ for the reforecast in February to June 2021--2023 (temperature 1.17 against 1.10\,$^\circ$C). Hypothesis tests in \cref{tab:app-newtest-hyp}, all models in \cref{tab:app-newtest}.}
+\end{table}
+
+\begin{table}[htbp]
+\caption[Test on unseen data: all models]{Test on unseen data (P12): every model in the plan, 1 February to 30 June 2026.}\label{tab:app-newtest}
+\scriptsize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Fitted on 713 days} & \multicolumn{2}{c}{Fitted on 1,070 days} \\ \cmidrule(lr){2-4}\cmidrule(l){5-6}
+Model & MAE & RMSE & Bias & MAE & Bias \\
+\midrule
+SARIMAX D & 484.8 & 664.6 & $+$2 & 484.4 & $+$7 \\
+SARIMAX C & 494.3 & 680.0 & $+$6 & 493.8 & $+$10 \\
+SARIMAX B & 501.7 & 690.5 & $+$13 & 500.8 & $+$17 \\
+SARIMA A & 501.8 & 690.7 & $+$13 & 500.8 & $+$16 \\
+Polynomial LR B+ & 520.4 & 683.3 & $-$19 & 519.5 & $+$15 \\
+XGBoost C\textasciitilde{} & 523.5 & 701.5 & $+$60 & 512.6 & $+$64 \\
+XGBoost A\textasciitilde{} & 527.3 & 720.4 & $+$80 & 516.7 & $+$69 \\
+Linear Regression A\textasciitilde{} & 530.2 & 704.5 & $+$10 & 534.3 & $+$30 \\
+Linear Regression B+ & 534.0 & 694.0 & $+$60 & 527.0 & $+$70 \\
+Linear Regression A+ & 534.6 & 694.2 & $+$28 & 527.6 & $+$43 \\
+Linear Regression C\textasciitilde{} & 537.3 & 699.6 & $-$8 & 536.0 & $+$19 \\
+Polynomial LR C+ & 546.3 & 714.7 & $-$212 & 500.5 & $-$71 \\
+Polynomial LR B & 557.4 & 731.0 & $-$234 & 546.7 & $-$174 \\
+Linear Regression C+ & 558.7 & 733.4 & $-$210 & 525.8 & $-$55 \\
+XGBoost D\textasciitilde{} & 562.9 & 756.6 & $+$32 & 511.2 & $+$32 \\
+Linear Regression B & 566.1 & 737.8 & $-$229 & 555.2 & $-$159 \\
+Linear Regression A & 567.7 & 740.6 & $-$232 & 556.0 & $-$164 \\
+Linear Regression D\textasciitilde{} & 589.5 & 793.4 & $-$17 & 556.9 & $+$11 \\
+Random Forest C+ & 590.4 & 814.5 & $-$184 & 572.8 & $-$182 \\
+Random Forest A+ & 590.9 & 820.8 & $-$118 & 574.3 & $-$123 \\
+Polynomial LR C & 598.4 & 768.7 & $-$359 & 538.9 & $-$225 \\
+Random Forest B+ & 599.5 & 825.8 & $-$167 & 585.4 & $-$164 \\
+XGBoost A+ & 606.6 & 829.4 & $-$162 & 588.4 & $-$185 \\
+XGBoost B+ & 612.4 & 842.6 & $-$224 & 602.1 & $-$246 \\
+Random Forest A & 626.7 & 855.6 & $-$241 & 590.6 & $-$211 \\
+Random Forest C & 628.3 & 851.8 & $-$308 & 587.2 & $-$262 \\
+Random Forest B & 628.6 & 854.7 & $-$269 & 601.9 & $-$228 \\
+Linear Regression C & 631.0 & 816.4 & $-$395 & 577.5 & $-$256 \\
+XGBoost B & 631.5 & 872.9 & $-$328 & 614.8 & $-$296 \\
+XGBoost A & 633.3 & 862.7 & $-$315 & 594.7 & $-$265 \\
+XGBoost C+ & 638.0 & 870.6 & $-$363 & 596.8 & $-$314 \\
+Weekly naive & 664.5 & 922.7 & $+$113 & 664.5 & $+$113 \\
+XGBoost C & 674.0 & 897.4 & $-$463 & 599.6 & $-$353 \\
+Polynomial LR D+ & 678.4 & 915.6 & $-$474 & 535.9 & $-$117 \\
+Linear Regression D+ & 698.9 & 965.5 & $-$418 & 572.2 & $-$63 \\
+Random Forest D+ & 799.6 & 1,088.5 & $-$486 & 601.6 & $-$285 \\
+XGBoost D+ & 842.3 & 1,164.7 & $-$589 & 591.6 & $-$324 \\
+Polynomial LR D & 843.9 & 1,079.2 & $-$740 & 616.2 & $-$370 \\
+Random Forest D & 892.5 & 1,216.6 & $-$631 & 646.5 & $-$375 \\
+Linear Regression D & 931.5 & 1,211.4 & $-$830 & 668.4 & $-$417 \\
+XGBoost D & 955.8 & 1,309.7 & $-$781 & 652.6 & $-$442 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[htbp]
+\caption[Test on unseen data: hypotheses]{Test on unseen data (P12): the hypotheses written down before the data were opened. Gain of the expected better model in MW (paired daily MAE differences, 95\% block-bootstrap interval); a negative C-to-D gain means that humidity and radiation hurt.}\label{tab:app-newtest-hyp}
+\scriptsize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrlrl@{}}
+\toprule
+ & & \multicolumn{2}{c}{Fitted on 713 days} & \multicolumn{2}{c}{Fitted on 1,070 days} \\ \cmidrule(lr){3-4}\cmidrule(l){5-6}
+ & Contrast & Gain [95\% interval] & Result & Gain [95\% interval] & Result \\
+\midrule
+H1 & SARIMAX D against XGBoost D & 471.0 [369.1, 575.8] & supported & 168.3 [82.1, 263.1] & supported \\
+H2 & Linear Regression: D against C & $-$300.5 [$-$378.1, $-$208.4] & supported & $-$91.0 [$-$134.6, $-$40.2] & supported \\
+H2 & Polynomial LR: D against C & $-$245.5 [$-$321.8, $-$166.8] & supported & $-$77.3 [$-$142.4, $-$17.6] & supported \\
+H2 & Random Forest: D against C & $-$264.2 [$-$358.2, $-$172.8] & supported & $-$59.4 [$-$89.1, $-$28.3] & supported \\
+H2 & XGBoost: D against C & $-$281.8 [$-$380.0, $-$187.2] & supported & $-$53.0 [$-$85.0, $-$23.1] & supported \\
+H2$^{*}$ & SARIMAX: D against C & 9.5 [1.8, 17.8] & supported & 9.5 [2.7, 17.1] & supported \\
+H3 & XGBoost: D\textasciitilde{} against D & 392.9 [281.0, 484.1] & supported & 141.5 [40.4, 237.4] & supported \\
+H3$^{*}$ & XGBoost: $|$bias$|$, D\textasciitilde{} against D & 749.1 & supported & 410.1 & supported \\
+H4 & SARIMAX D against XGBoost D+ & 357.5 [258.0, 457.7] & supported & 107.3 [31.8, 193.1] & supported \\
+\bottomrule
+\end{tabular*}
+\tablenote{Rows marked $^{*}$ are descriptive: H2$^{*}$ compares the absolute C-to-D difference of SARIMAX with those of the tabular families, H3$^{*}$ the absolute mean bias. Holm-adjusted Diebold--Mariano $p$-values are below .05 for every other contrast in both columns.}
+\end{table}

@@ -1,0 +1,5 @@
+fold,period,valid_mean_demand_mw,same_period_previous_year_mw,n_prev_days,valid_mean_temp,prev_mean_temp,valid_mean_solar_MJ,prev_mean_solar_MJ,demand_change_mw
+Fold 1,2021-10-01 to 2021-12-31,12995.48,13139.19,87,7.80,7.89,0.13,0.12,-143.71
+Fold 2,2022-01-01 to 2022-03-31,12479.01,13103.71,88,6.08,4.22,0.26,0.22,-624.70
+Fold 3,2022-04-01 to 2022-06-30,10611.36,11169.15,89,13.64,12.04,0.75,0.72,-557.80
+Fold 4,2022-07-01 to 2022-09-30,10710.13,11413.01,92,18.02,16.93,0.67,0.53,-702.88

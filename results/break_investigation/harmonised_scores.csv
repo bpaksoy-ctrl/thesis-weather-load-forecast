@@ -1,0 +1,241 @@
+model,version,period,n_days,mae_mw,rmse_mw,bias_mw,midday_bias_mw
+Linear Regression A,published,post-break,181,459.336,644.006,-177.069,-371.924
+Linear Regression A,published,full held-out year,357,536.842,767.200,-55.363,-174.945
+Linear Regression A,published,pre-break,176,616.549,876.006,69.801,27.631
+Linear Regression A,base,post-break,181,689.863,971.289,116.417,144.399
+Linear Regression A,base,full held-out year,357,653.720,925.542,93.435,86.832
+Linear Regression A,base,pre-break,176,616.549,876.006,69.801,27.631
+Linear Regression A,small,post-break,181,568.853,786.426,31.159,-23.378
+Linear Regression A,small,full held-out year,357,592.367,831.795,50.209,1.769
+Linear Regression A,small,pre-break,176,616.549,876.006,69.801,27.631
+Linear Regression A,large,post-break,181,822.693,1184.784,201.675,312.175
+Linear Regression A,large,full held-out year,357,721.065,1044.034,136.661,171.896
+Linear Regression A,large,pre-break,176,616.549,876.006,69.801,27.631
+Linear Regression B,published,post-break,181,458.926,643.992,-176.289,-369.522
+Linear Regression B,published,full held-out year,357,535.692,766.006,-57.096,-175.729
+Linear Regression B,published,pre-break,176,614.638,873.895,65.482,23.569
+Linear Regression B,base,post-break,181,690.516,971.442,113.867,140.860
+Linear Regression B,base,full held-out year,357,653.108,924.639,90.013,83.036
+Linear Regression B,base,pre-break,176,614.638,873.895,65.482,23.569
+Linear Regression B,small,post-break,181,569.114,786.843,29.587,-24.972
+Linear Regression B,small,full held-out year,357,591.557,830.900,47.283,-1.041
+Linear Regression B,small,pre-break,176,614.638,873.895,65.482,23.569
+Linear Regression B,large,post-break,181,823.338,1184.569,198.146,306.691
+Linear Regression B,large,full held-out year,357,720.449,1043.037,132.743,167.113
+Linear Regression B,large,pre-break,176,614.638,873.895,65.482,23.569
+Linear Regression C,published,post-break,181,522.875,711.153,-258.308,-510.307
+Linear Regression C,published,full held-out year,357,549.402,780.422,-90.388,-228.006
+Linear Regression C,published,pre-break,176,576.684,845.763,82.303,62.315
+Linear Regression C,base,post-break,181,712.371,981.677,116.755,151.716
+Linear Regression C,base,full held-out year,357,645.477,917.192,99.770,107.641
+Linear Regression C,base,pre-break,176,576.684,845.763,82.303,62.315
+Linear Regression C,small,post-break,181,594.701,806.068,7.459,-63.844
+Linear Regression C,small,full held-out year,357,585.818,825.876,44.357,-1.648
+Linear Regression C,small,pre-break,176,576.684,845.763,82.303,62.315
+Linear Regression C,large,post-break,181,849.538,1193.706,226.051,367.276
+Linear Regression C,large,full held-out year,357,715.022,1036.867,155.183,216.931
+Linear Regression C,large,pre-break,176,576.684,845.763,82.303,62.315
+Linear Regression D,published,post-break,181,745.444,1042.624,-522.860,-1369.238
+Linear Regression D,published,full held-out year,357,667.392,934.027,-108.412,-404.757
+Linear Regression D,published,pre-break,176,587.122,807.248,317.810,587.124
+Linear Regression D,base,post-break,181,663.605,867.092,340.231,164.078
+Linear Regression D,base,full held-out year,357,625.899,838.123,329.177,372.638
+Linear Regression D,base,pre-break,176,587.122,807.248,317.810,587.124
+Linear Regression D,small,post-break,181,583.138,756.521,86.985,-337.359
+Linear Regression D,small,full held-out year,357,585.102,781.941,200.781,118.408
+Linear Regression D,small,pre-break,176,587.122,807.248,317.810,587.124
+Linear Regression D,large,post-break,181,841.499,1103.318,593.477,665.515
+Linear Regression D,large,full held-out year,357,716.092,968.732,457.574,626.869
+Linear Regression D,large,pre-break,176,587.122,807.248,317.810,587.124
+Polynomial LR B,published,post-break,181,455.896,640.332,-170.265,-373.315
+Polynomial LR B,published,full held-out year,357,530.865,761.169,-43.049,-167.388
+Polynomial LR B,published,pre-break,176,607.964,868.068,87.782,44.390
+Polynomial LR B,base,post-break,181,695.719,972.331,139.856,172.734
+Polynomial LR B,base,full held-out year,357,652.456,922.404,114.183,109.461
+Polynomial LR B,base,pre-break,176,607.964,868.068,87.782,44.390
+Polynomial LR B,small,post-break,181,571.123,784.593,49.709,-4.779
+Polynomial LR B,small,full held-out year,357,589.286,826.800,68.479,19.461
+Polynomial LR B,small,pre-break,176,607.964,868.068,87.782,44.390
+Polynomial LR B,large,post-break,181,831.422,1188.801,230.002,350.248
+Polynomial LR B,large,full held-out year,357,721.258,1043.079,159.888,199.461
+Polynomial LR B,large,pre-break,176,607.964,868.068,87.782,44.390
+Polynomial LR C,published,post-break,181,494.914,679.578,-236.690,-449.633
+Polynomial LR C,published,full held-out year,357,534.002,764.775,-83.764,-210.203
+Polynomial LR C,published,pre-break,176,574.200,843.463,73.505,36.029
+Polynomial LR C,base,post-break,181,704.431,974.950,111.005,163.529
+Polynomial LR C,base,full held-out year,357,640.227,912.498,92.518,100.672
+Polynomial LR C,base,pre-break,176,574.200,843.463,73.505,36.029
+Polynomial LR C,small,post-break,181,582.528,793.813,9.789,-35.993
+Polynomial LR C,small,full held-out year,357,578.422,818.667,41.201,-0.486
+Polynomial LR C,small,pre-break,176,574.200,843.463,73.505,36.029
+Polynomial LR C,large,post-break,181,841.250,1189.277,212.221,363.050
+Polynomial LR C,large,full held-out year,357,709.595,1033.358,143.834,201.830
+Polynomial LR C,large,pre-break,176,574.200,843.463,73.505,36.029
+Polynomial LR D,published,post-break,181,676.674,953.548,-469.352,-1224.041
+Polynomial LR D,published,full held-out year,357,614.607,865.443,-80.942,-351.740
+Polynomial LR D,published,pre-break,176,550.778,764.314,318.502,545.342
+Polynomial LR D,base,post-break,181,625.302,827.981,346.606,225.155
+Polynomial LR D,base,full held-out year,357,588.562,797.229,332.751,383.006
+Polynomial LR D,base,pre-break,176,550.778,764.314,318.502,545.342
+Polynomial LR D,small,post-break,181,527.877,699.218,107.287,-248.660
+Polynomial LR D,small,full held-out year,357,539.167,732.034,211.415,142.781
+Polynomial LR D,small,pre-break,176,550.778,764.314,318.502,545.342
+Polynomial LR D,large,post-break,181,810.461,1072.460,585.925,698.969
+Polynomial LR D,large,full held-out year,357,682.438,933.347,454.086,623.231
+Polynomial LR D,large,pre-break,176,550.778,764.314,318.502,545.342
+Random Forest A,published,post-break,181,445.378,653.871,-146.440,-319.641
+Random Forest A,published,full held-out year,357,529.140,785.215,-79.314,-207.403
+Random Forest A,published,pre-break,176,615.281,900.526,-10.281,-91.975
+Random Forest A,base,post-break,181,765.910,1036.658,283.735,506.262
+Random Forest A,base,full held-out year,357,691.651,971.932,138.786,211.333
+Random Forest A,base,pre-break,176,615.281,900.526,-10.281,-91.975
+Random Forest A,small,post-break,181,593.245,811.530,94.002,33.948
+Random Forest A,small,full held-out year,357,604.109,856.561,42.591,-28.132
+Random Forest A,small,pre-break,176,615.281,900.526,-10.281,-91.975
+Random Forest A,large,post-break,181,1016.761,1392.952,580.565,1282.606
+Random Forest A,large,full held-out year,357,818.833,1176.241,289.280,604.941
+Random Forest A,large,pre-break,176,615.281,900.526,-10.281,-91.975
+Random Forest B,published,post-break,181,440.607,654.125,-155.784,-333.710
+Random Forest B,published,full held-out year,357,525.024,784.239,-73.319,-186.360
+Random Forest B,published,pre-break,176,611.840,898.607,11.489,-34.824
+Random Forest B,base,post-break,181,755.448,1031.592,251.032,478.956
+Random Forest B,base,full held-out year,357,684.650,968.316,132.938,225.664
+Random Forest B,base,pre-break,176,611.840,898.607,11.489,-34.824
+Random Forest B,small,post-break,181,584.674,803.908,72.489,7.684
+Random Forest B,small,full held-out year,357,598.067,851.911,42.416,-13.272
+Random Forest B,small,pre-break,176,611.840,898.607,11.489,-34.824
+Random Forest B,large,post-break,181,981.781,1367.891,519.921,1180.821
+Random Forest B,large,full held-out year,357,799.401,1160.500,269.265,581.511
+Random Forest B,large,pre-break,176,611.840,898.607,11.489,-34.824
+Random Forest C,published,post-break,181,442.168,643.602,-180.036,-361.008
+Random Forest C,published,full held-out year,357,518.611,776.220,-75.239,-174.266
+Random Forest C,published,pre-break,176,597.225,892.277,32.536,17.781
+Random Forest C,base,post-break,181,781.856,1046.813,308.146,461.556
+Random Forest C,base,full held-out year,357,690.834,973.698,172.271,242.776
+Random Forest C,base,pre-break,176,597.225,892.277,32.536,17.781
+Random Forest C,small,post-break,181,601.511,816.895,105.641,-1.867
+Random Forest C,small,full held-out year,357,599.398,854.890,69.600,7.819
+Random Forest C,small,pre-break,176,597.225,892.277,32.536,17.781
+Random Forest C,large,post-break,181,1035.169,1390.912,609.320,1174.612
+Random Forest C,large,full held-out year,357,819.264,1171.910,324.967,604.297
+Random Forest C,large,pre-break,176,597.225,892.277,32.536,17.781
+Random Forest D,published,post-break,181,695.141,1021.123,-498.836,-1416.618
+Random Forest D,published,full held-out year,357,619.482,908.418,-175.599,-578.700
+Random Forest D,published,pre-break,176,541.674,775.603,156.821,283.023
+Random Forest D,base,post-break,181,727.317,936.450,466.258,474.810
+Random Forest D,base,full held-out year,357,635.795,860.917,313.706,380.260
+Random Forest D,base,pre-break,176,541.674,775.603,156.821,283.023
+Random Forest D,small,post-break,181,544.881,715.740,127.049,-238.927
+Random Forest D,small,full held-out year,357,543.300,745.853,141.727,18.393
+Random Forest D,small,pre-break,176,541.674,775.603,156.821,283.023
+Random Forest D,large,post-break,181,1047.823,1342.488,864.455,1282.509
+Random Forest D,large,full held-out year,357,798.293,1100.149,515.594,789.765
+Random Forest D,large,pre-break,176,541.674,775.603,156.821,283.023
+XGBoost A,published,post-break,181,452.307,659.115,-146.587,-332.898
+XGBoost A,published,full held-out year,357,528.385,777.059,-93.718,-260.731
+XGBoost A,published,pre-break,176,606.624,882.051,-39.348,-186.513
+XGBoost A,base,post-break,181,750.231,1015.903,264.767,421.139
+XGBoost A,base,full held-out year,357,679.433,952.269,114.839,121.569
+XGBoost A,base,pre-break,176,606.624,882.051,-39.348,-186.513
+XGBoost A,small,post-break,181,587.404,798.346,87.078,-20.874
+XGBoost A,small,full held-out year,357,596.880,840.655,24.751,-102.533
+XGBoost A,small,pre-break,176,606.624,882.051,-39.348,-186.513
+XGBoost A,large,post-break,181,1014.212,1399.566,593.885,1331.322
+XGBoost A,large,full held-out year,357,813.272,1173.318,281.703,583.034
+XGBoost A,large,pre-break,176,606.624,882.051,-39.348,-186.513
+XGBoost B,published,post-break,181,443.889,652.979,-162.586,-357.962
+XGBoost B,published,full held-out year,357,524.909,771.081,-90.649,-239.451
+XGBoost B,published,pre-break,176,608.232,876.086,-16.669,-117.574
+XGBoost B,base,post-break,181,746.216,1021.813,226.226,370.304
+XGBoost B,base,full held-out year,357,678.190,952.761,106.480,129.782
+XGBoost B,base,pre-break,176,608.232,876.086,-16.669,-117.574
+XGBoost B,small,post-break,181,584.321,800.536,61.642,-39.575
+XGBoost B,small,full held-out year,357,596.109,838.635,23.035,-78.028
+XGBoost B,small,pre-break,176,608.232,876.086,-16.669,-117.574
+XGBoost B,large,post-break,181,980.809,1355.686,501.066,1085.382
+XGBoost B,large,full held-out year,357,797.129,1144.650,245.824,492.328
+XGBoost B,large,pre-break,176,608.232,876.086,-16.669,-117.574
+XGBoost C,published,post-break,181,454.642,657.123,-196.810,-409.637
+XGBoost C,published,full held-out year,357,516.498,767.131,-85.239,-203.777
+XGBoost C,published,pre-break,176,580.112,865.794,29.502,7.931
+XGBoost C,base,post-break,181,781.744,1053.149,328.185,392.667
+XGBoost C,base,full held-out year,357,682.340,965.341,180.935,202.993
+XGBoost C,base,pre-break,176,580.112,865.794,29.502,7.931
+XGBoost C,small,post-break,181,605.113,821.529,104.492,-96.294
+XGBoost C,small,full held-out year,357,592.787,843.643,67.522,-44.911
+XGBoost C,small,pre-break,176,580.112,865.794,29.502,7.931
+XGBoost C,large,post-break,181,1051.356,1415.163,670.885,1159.834
+XGBoost C,large,full held-out year,357,819.034,1176.827,354.685,591.949
+XGBoost C,large,pre-break,176,580.112,865.794,29.502,7.931
+XGBoost D,published,post-break,181,732.906,1070.841,-546.352,-1508.351
+XGBoost D,published,full held-out year,357,622.109,919.175,-187.725,-555.638
+XGBoost D,published,pre-break,176,508.165,731.057,181.090,424.140
+XGBoost D,base,post-break,181,689.983,890.572,478.230,496.557
+XGBoost D,base,full held-out year,357,600.347,815.842,331.741,460.856
+XGBoost D,base,pre-break,176,508.165,731.057,181.090,424.140
+XGBoost D,small,post-break,181,502.264,666.989,137.450,-234.004
+XGBoost D,small,full held-out year,357,505.173,699.310,158.965,90.459
+XGBoost D,small,pre-break,176,508.165,731.057,181.090,424.140
+XGBoost D,large,post-break,181,1034.346,1327.029,899.912,1397.173
+XGBoost D,large,full held-out year,357,774.940,1075.325,545.535,917.470
+XGBoost D,large,pre-break,176,508.165,731.057,181.090,424.140
+SARIMA A,published,post-break,181,369.389,556.720,-28.112,-50.532
+SARIMA A,published,full held-out year,357,453.427,720.128,5.877,5.682
+SARIMA A,published,pre-break,176,539.852,856.246,40.832,63.493
+SARIMA A,base,post-break,181,629.262,939.239,-46.402,-93.346
+SARIMA A,base,full held-out year,357,585.183,899.282,-3.396,-16.025
+SARIMA A,base,pre-break,176,539.852,856.246,40.832,63.493
+SARIMA A,small,post-break,181,514.493,753.777,-40.144,-78.040
+SARIMA A,small,full held-out year,357,526.995,805.924,-0.223,-8.265
+SARIMA A,small,pre-break,176,539.852,856.246,40.832,63.493
+SARIMA A,large,post-break,181,749.911,1144.810,-52.660,-108.651
+SARIMA A,large,full held-out year,357,646.352,1012.876,-6.569,-23.785
+SARIMA A,large,pre-break,176,539.852,856.246,40.832,63.493
+SARIMAX B,published,post-break,181,368.433,556.126,-28.132,-50.543
+SARIMAX B,published,full held-out year,357,453.154,720.155,5.914,5.722
+SARIMAX B,published,pre-break,176,540.282,856.690,40.928,63.585
+SARIMAX B,base,post-break,181,628.642,938.957,-46.421,-93.354
+SARIMAX B,base,full held-out year,357,585.081,899.341,-3.358,-15.984
+SARIMAX B,base,pre-break,176,540.282,856.690,40.928,63.585
+SARIMAX B,small,post-break,181,513.805,753.389,-40.164,-78.050
+SARIMAX B,small,full held-out year,357,526.858,805.973,-0.186,-8.224
+SARIMAX B,small,pre-break,176,540.282,856.690,40.928,63.585
+SARIMAX B,large,post-break,181,749.313,1144.606,-52.678,-108.658
+SARIMAX B,large,full held-out year,357,646.261,1012.944,-6.531,-23.743
+SARIMAX B,large,pre-break,176,540.282,856.690,40.928,63.585
+SARIMAX C,published,post-break,181,385.068,569.105,-26.344,-48.987
+SARIMAX C,published,full held-out year,357,452.121,718.269,4.521,4.589
+SARIMAX C,published,pre-break,176,521.079,844.628,36.263,59.687
+SARIMAX C,base,post-break,181,637.760,937.649,-44.771,-91.996
+SARIMAX C,base,full held-out year,357,580.237,893.002,-4.821,-17.217
+SARIMAX C,base,pre-break,176,521.079,844.628,36.263,59.687
+SARIMAX C,small,post-break,181,524.762,756.017,-38.469,-76.625
+SARIMAX C,small,full held-out year,357,522.947,800.928,-1.626,-9.424
+SARIMAX C,small,pre-break,176,521.079,844.628,36.263,59.687
+SARIMAX C,large,post-break,181,757.472,1140.711,-51.073,-107.368
+SARIMAX C,large,full held-out year,357,640.931,1005.696,-8.016,-25.010
+SARIMAX C,large,pre-break,176,521.079,844.628,36.263,59.687
+SARIMAX D,published,post-break,181,382.897,564.216,-24.820,-45.937
+SARIMAX D,published,full held-out year,357,444.952,704.111,4.221,4.876
+SARIMAX D,published,pre-break,176,508.769,823.557,34.087,57.133
+SARIMAX D,base,post-break,181,621.799,905.037,-43.411,-89.160
+SARIMAX D,base,full held-out year,357,566.076,865.826,-5.205,-17.038
+SARIMAX D,base,pre-break,176,508.769,823.557,34.087,57.133
+SARIMAX D,small,post-break,181,510.544,729.025,-37.061,-73.723
+SARIMAX D,small,full held-out year,357,509.669,777.067,-1.985,-9.211
+SARIMAX D,small,pre-break,176,508.769,823.557,34.087,57.133
+SARIMAX D,large,post-break,181,740.557,1105.083,-49.762,-104.598
+SARIMAX D,large,full held-out year,357,626.286,976.488,-8.424,-24.865
+SARIMAX D,large,pre-break,176,508.769,823.557,34.087,57.133
+Weekly naive,published,post-break,181,488.437,738.304,-54.298,-132.818
+Weekly naive,published,full held-out year,357,623.106,987.354,-23.705,-64.984
+Weekly naive,published,pre-break,176,761.602,1190.317,7.757,4.776
+Weekly naive,base,post-break,181,801.017,1181.996,-1.571,-40.366
+Weekly naive,base,full held-out year,357,781.585,1186.105,3.028,-18.111
+Weekly naive,base,pre-break,176,761.602,1190.317,7.757,4.776
+Weekly naive,small,post-break,181,660.071,946.533,-16.105,-69.611
+Weekly naive,small,full held-out year,357,710.126,1073.658,-4.341,-32.938
+Weekly naive,small,pre-break,176,761.602,1190.317,7.757,4.776
+Weekly naive,large,post-break,181,958.354,1448.885,12.963,-11.121
+Weekly naive,large,full held-out year,357,861.356,1327.720,10.396,-3.284
+Weekly naive,large,pre-break,176,761.602,1190.317,7.757,4.776

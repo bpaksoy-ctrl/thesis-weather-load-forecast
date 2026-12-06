@@ -1,0 +1,9 @@
+variant,validation_mae_mw,full_mae_mw,full_bias_mw,before_mae_mw,before_bias_mw,after_mae_mw,after_bias_mw
+"XGBoost D, protocol",469.4,622.1,-187.7,508.2,181.1,732.9,-546.4
+"XGBoost D+, recent load (P8)",458.9,603.0,-218.6,488.0,89.2,714.8,-517.9
+"XGBoost D, monthly refits (P10)",,520.2,-87.7,504.9,174.4,535.1,-342.6
+"XGBoost D~, anchored (P11)",485.1,504.7,-22.8,480.4,-41.5,528.3,-4.6
+"Random Forest D+, recent load (P8)",495.8,597.8,-191.7,524.9,70.4,668.7,-446.6
+"Polynomial LR D+, recent load (P8)",482.5,582.2,-153.4,497.1,144.2,664.9,-442.8
+"Linear Regression D~, anchored (P11)",497.7,545.2,-39.7,507.4,-22.3,581.9,-56.6
+"SARIMAX D, protocol",487.6,445.0,4.2,508.8,34.1,382.9,-24.8

@@ -1,0 +1,403 @@
+{
+ "source": "01_eda_full.ipynb. The notebook is not shipped because it contains a credential. Only the non-secret facts below were copied from it.",
+ "n_cells": 280,
+ "extraction_function_cell": 247,
+ "full_run_cell": 251,
+ "dataset": "harmonie_arome_cy43_p1_reforecast",
+ "dataset_version": "1.0",
+ "requested_point_lat_lon": [
+  52.1,
+  5.18
+ ],
+ "file_name_rule": "HA43_P1_{D-1:%Y%m%d}06.zip",
+ "member_name_rule": "HA43_N20_{D-1:%Y%m%d}0600_{lead:03d}00_GB",
+ "grib_fields": [
+  {
+   "parameter": 11,
+   "level": 2,
+   "use": "2 m temperature in K, minus 273.15"
+  },
+  {
+   "parameter": 52,
+   "level": 2,
+   "use": "2 m relative humidity as a fraction, times 100"
+  },
+  {
+   "parameter": 117,
+   "level": 0,
+   "use": "global radiation accumulated since the start of the run in J/m2; hourly value = accumulation at lead+1 minus accumulation at lead"
+  }
+ ],
+ "api_listing_first_files": [
+  {
+   "filename": "HA43_P1_2020100100.zip",
+   "size": 661848656,
+   "created": "2024-04-09T09:44:59+00:00",
+   "lastModified": "2024-04-09T09:44:59+00:00"
+  },
+  {
+   "filename": "HA43_P1_2020100106.zip",
+   "size": 662699636,
+   "created": "2024-04-09T13:31:48+00:00",
+   "lastModified": "2024-04-09T13:31:48+00:00"
+  },
+  {
+   "filename": "HA43_P1_2020100112.zip",
+   "size": 657573131,
+   "created": "2024-04-09T13:06:27+00:00",
+   "lastModified": "2024-04-09T13:06:27+00:00"
+  },
+  {
+   "filename": "HA43_P1_2020100118.zip",
+   "size": 648554121,
+   "created": "2024-04-09T14:05:01+00:00",
+   "lastModified": "2024-04-09T14:05:01+00:00"
+  },
+  {
+   "filename": "HA43_P1_2020100200.zip",
+   "size": 648778329,
+   "created": "2024-04-09T11:21:45+00:00",
+   "lastModified": "2024-04-09T11:21:45+00:00"
+  },
+  {
+   "filename": "HA43_P1_2020100206.zip",
+   "size": 654939653,
+   "created": "2024-04-09T09:37:55+00:00",
+   "lastModified": "2024-04-09T09:37:55+00:00"
+  },
+  {
+   "filename": "HA43_P1_2020100212.zip",
+   "size": 652369012,
+   "created": "2024-04-09T14:25:05+00:00",
+   "lastModified": "2024-04-09T14:25:05+00:00"
+  },
+  {
+   "filename": "HA43_P1_2020100218.zip",
+   "size": 645805092,
+   "created": "2024-04-09T11:17:55+00:00",
+   "lastModified": "2024-04-09T11:17:55+00:00"
+  },
+  {
+   "filename": "HA43_P1_2020100300.zip",
+   "size": 655662373,
+   "created": "2024-04-09T11:51:12+00:00",
+   "lastModified": "2024-04-09T11:51:12+00:00"
+  },
+  {
+   "filename": "HA43_P1_2020100306.zip",
+   "size": 661821906,
+   "created": "2024-04-09T13:37:35+00:00",
+   "lastModified": "2024-04-09T13:37:35+00:00"
+  }
+ ],
+ "members_in_12utc_test_archive": 61,
+ "grib_headers_12utc_test_member": [
+  {
+   "code": 11,
+   "level_type": "heightAboveGround",
+   "level": 0,
+   "date": "20201001",
+   "time": "1200",
+   "step": "24"
+  },
+  {
+   "code": 117,
+   "level_type": "heightAboveGround",
+   "level": 0,
+   "date": "20201001",
+   "time": "1200",
+   "step": "0-24"
+  },
+  {
+   "code": 11,
+   "level_type": "heightAboveGround",
+   "level": 2,
+   "date": "20201001",
+   "time": "1200",
+   "step": "24"
+  },
+  {
+   "code": 52,
+   "level_type": "heightAboveGround",
+   "level": 2,
+   "date": "20201001",
+   "time": "1200",
+   "step": "24"
+  },
+  {
+   "code": 11,
+   "level_type": "heightAboveGround",
+   "level": 50,
+   "date": "20201001",
+   "time": "1200",
+   "step": "24"
+  },
+  {
+   "code": 11,
+   "level_type": "heightAboveGround",
+   "level": 100,
+   "date": "20201001",
+   "time": "1200",
+   "step": "24"
+  },
+  {
+   "code": 11,
+   "level_type": "heightAboveGround",
+   "level": 200,
+   "date": "20201001",
+   "time": "1200",
+   "step": "24"
+  },
+  {
+   "code": 11,
+   "level_type": "heightAboveGround",
+   "level": 300,
+   "date": "20201001",
+   "time": "1200",
+   "step": "24"
+  }
+ ],
+ "nearest_grid_point_lat_lon": [
+  52.096,
+  5.191
+ ],
+ "nearest_grid_point_distance_km": 0.87,
+ "radiation_step_metadata_12utc_test": [
+  {
+   "lead": 9,
+   "step": "0-9",
+   "step_type": "accum",
+   "tri": 4
+  },
+  {
+   "lead": 10,
+   "step": "0-10",
+   "step_type": "accum",
+   "tri": 4
+  },
+  {
+   "lead": 11,
+   "step": "0-11",
+   "step_type": "accum",
+   "tri": 4
+  },
+  {
+   "lead": 12,
+   "step": "0-12",
+   "step_type": "accum",
+   "tri": 4
+  },
+  {
+   "lead": 13,
+   "step": "0-13",
+   "step_type": "accum",
+   "tri": 4
+  },
+  {
+   "lead": 14,
+   "step": "0-14",
+   "step_type": "accum",
+   "tri": 4
+  },
+  {
+   "lead": 15,
+   "step": "0-15",
+   "step_type": "accum",
+   "tri": 4
+  }
+ ],
+ "12utc_test_values": [
+  {
+   "lead": 9,
+   "valid_time_utc": "2020-10-01 21:00:00+00:00",
+   "temperature_k": 283.13916,
+   "relative_humidity_fraction": 0.93331
+  },
+  {
+   "lead": 10,
+   "valid_time_utc": "2020-10-01 22:00:00+00:00",
+   "temperature_k": 282.865479,
+   "relative_humidity_fraction": 0.940172
+  },
+  {
+   "lead": 11,
+   "valid_time_utc": "2020-10-01 23:00:00+00:00",
+   "temperature_k": 282.815186,
+   "relative_humidity_fraction": 0.916389
+  },
+  {
+   "lead": 12,
+   "valid_time_utc": "2020-10-02 00:00:00+00:00",
+   "temperature_k": 281.971924,
+   "relative_humidity_fraction": 0.929432
+  },
+  {
+   "lead": 13,
+   "valid_time_utc": "2020-10-02 01:00:00+00:00",
+   "temperature_k": 281.040283,
+   "relative_humidity_fraction": 0.954267
+  },
+  {
+   "lead": 29,
+   "valid_time_utc": "2020-10-02 17:00:00+00:00",
+   "temperature_k": 288.456543,
+   "relative_humidity_fraction": 0.79011
+  },
+  {
+   "lead": 30,
+   "valid_time_utc": "2020-10-02 18:00:00+00:00",
+   "temperature_k": 288.110352,
+   "relative_humidity_fraction": 0.819483
+  },
+  {
+   "lead": 31,
+   "valid_time_utc": "2020-10-02 19:00:00+00:00",
+   "temperature_k": 287.858643,
+   "relative_humidity_fraction": 0.827527
+  },
+  {
+   "lead": 32,
+   "valid_time_utc": "2020-10-02 20:00:00+00:00",
+   "temperature_k": 288.060303,
+   "relative_humidity_fraction": 0.78674
+  },
+  {
+   "lead": 33,
+   "valid_time_utc": "2020-10-02 21:00:00+00:00",
+   "temperature_k": 288.281738,
+   "relative_humidity_fraction": 0.754474
+  }
+ ],
+ "06utc_test_day_temperature": [
+  {
+   "target_time_local": "2020-10-02 00:00:00+02:00",
+   "lead": 16,
+   "temperature_c": 10.521875
+  },
+  {
+   "target_time_local": "2020-10-02 01:00:00+02:00",
+   "lead": 17,
+   "temperature_c": 10.27627
+  },
+  {
+   "target_time_local": "2020-10-02 02:00:00+02:00",
+   "lead": 18,
+   "temperature_c": 9.201074
+  },
+  {
+   "target_time_local": "2020-10-02 03:00:00+02:00",
+   "lead": 19,
+   "temperature_c": 8.425928
+  },
+  {
+   "target_time_local": "2020-10-02 04:00:00+02:00",
+   "lead": 20,
+   "temperature_c": 8.232324
+  },
+  {
+   "target_time_local": "2020-10-02 05:00:00+02:00",
+   "lead": 21,
+   "temperature_c": 7.887598
+  },
+  {
+   "target_time_local": "2020-10-02 06:00:00+02:00",
+   "lead": 22,
+   "temperature_c": 8.062891
+  },
+  {
+   "target_time_local": "2020-10-02 07:00:00+02:00",
+   "lead": 23,
+   "temperature_c": 8.330713
+  },
+  {
+   "target_time_local": "2020-10-02 08:00:00+02:00",
+   "lead": 24,
+   "temperature_c": 8.647852
+  },
+  {
+   "target_time_local": "2020-10-02 09:00:00+02:00",
+   "lead": 25,
+   "temperature_c": 9.417871
+  },
+  {
+   "target_time_local": "2020-10-02 10:00:00+02:00",
+   "lead": 26,
+   "temperature_c": 10.646143
+  },
+  {
+   "target_time_local": "2020-10-02 11:00:00+02:00",
+   "lead": 27,
+   "temperature_c": 12.344873
+  },
+  {
+   "target_time_local": "2020-10-02 12:00:00+02:00",
+   "lead": 28,
+   "temperature_c": 13.987939
+  },
+  {
+   "target_time_local": "2020-10-02 13:00:00+02:00",
+   "lead": 29,
+   "temperature_c": 15.200098
+  },
+  {
+   "target_time_local": "2020-10-02 14:00:00+02:00",
+   "lead": 30,
+   "temperature_c": 15.464014
+  },
+  {
+   "target_time_local": "2020-10-02 15:00:00+02:00",
+   "lead": 31,
+   "temperature_c": 15.885156
+  },
+  {
+   "target_time_local": "2020-10-02 16:00:00+02:00",
+   "lead": 32,
+   "temperature_c": 15.823145
+  },
+  {
+   "target_time_local": "2020-10-02 17:00:00+02:00",
+   "lead": 33,
+   "temperature_c": 15.800928
+  },
+  {
+   "target_time_local": "2020-10-02 18:00:00+02:00",
+   "lead": 34,
+   "temperature_c": 15.131738
+  },
+  {
+   "target_time_local": "2020-10-02 19:00:00+02:00",
+   "lead": 35,
+   "temperature_c": 15.132227
+  },
+  {
+   "target_time_local": "2020-10-02 20:00:00+02:00",
+   "lead": 36,
+   "temperature_c": 14.817529
+  },
+  {
+   "target_time_local": "2020-10-02 21:00:00+02:00",
+   "lead": 37,
+   "temperature_c": 14.855127
+  },
+  {
+   "target_time_local": "2020-10-02 22:00:00+02:00",
+   "lead": 38,
+   "temperature_c": 15.020654
+  },
+  {
+   "target_time_local": "2020-10-02 23:00:00+02:00",
+   "lead": 39,
+   "temperature_c": 15.062158
+  }
+ ],
+ "final_download_pass": {
+  "existing_rows": 26040,
+  "completed_days_before": 1085,
+  "remaining_days": 9,
+  "rows_saved": 26112,
+  "successful_new_days": 3,
+  "failed_days": 0
+ },
+ "retry_only_on_http_429": true,
+ "no_other_run_referenced_in_extraction_function": true
+}

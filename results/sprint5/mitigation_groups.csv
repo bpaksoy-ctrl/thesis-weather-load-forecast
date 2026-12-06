@@ -1,0 +1,547 @@
+model,mitigation,group,period,level,n_days,mae_mw,bias_mw
+XGBoost D,none,daypart,held-out after change,evening 16-20,181,738.406,-595.584
+XGBoost D,none,daypart,held-out after change,late 21-23,181,301.269,-48.888
+XGBoost D,none,daypart,held-out after change,midday 11-15,181,1577.550,-1508.351
+XGBoost D,none,daypart,held-out after change,morning 06-10,181,739.902,-527.568
+XGBoost D,none,daypart,held-out after change,night 00-05,181,234.442,31.955
+XGBoost D,none,daypart,held-out before change,evening 16-20,176,419.605,110.863
+XGBoost D,none,daypart,held-out before change,late 21-23,176,290.679,7.397
+XGBoost D,none,daypart,held-out before change,midday 11-15,176,959.500,424.140
+XGBoost D,none,daypart,held-out before change,morning 06-10,176,551.522,188.678
+XGBoost D,none,daypart,held-out before change,night 00-05,176,278.465,117.596
+XGBoost D,none,daypart,validation,evening 16-20,357,445.986,72.084
+XGBoost D,none,daypart,validation,late 21-23,357,275.640,-7.879
+XGBoost D,none,daypart,validation,midday 11-15,357,878.713,416.470
+XGBoost D,none,daypart,validation,morning 06-10,357,502.547,184.359
+XGBoost D,none,daypart,validation,night 00-05,357,220.157,46.992
+XGBoost D,none,day_type,held-out after change,Saturday,27,556.080,-342.158
+XGBoost D,none,day_type,held-out after change,Sunday,23,592.206,-450.557
+XGBoost D,none,day_type,held-out after change,day next to a holiday,8,1070.128,-747.195
+XGBoost D,none,day_type,held-out after change,public holiday,7,779.523,4.646
+XGBoost D,none,day_type,held-out after change,working day,116,775.892,-632.273
+XGBoost D,none,day_type,held-out before change,Saturday,26,492.212,183.338
+XGBoost D,none,day_type,held-out before change,Sunday,20,450.158,96.730
+XGBoost D,none,day_type,held-out before change,day next to a holiday,2,950.622,519.588
+XGBoost D,none,day_type,held-out before change,public holiday,3,1460.079,1458.190
+XGBoost D,none,day_type,held-out before change,working day,125,490.839,158.054
+XGBoost D,none,day_type,validation,Saturday,50,395.938,165.178
+XGBoost D,none,day_type,validation,Sunday,43,444.513,183.316
+XGBoost D,none,day_type,validation,day next to a holiday,12,603.570,387.641
+XGBoost D,none,day_type,validation,public holiday,11,976.132,866.087
+XGBoost D,none,day_type,validation,working day,241,460.413,97.801
+XGBoost D,none,demand_band,held-out after change,high demand,138,1132.454,-1038.294
+XGBoost D,none,demand_band,held-out after change,low demand,170,367.407,-31.163
+XGBoost D,none,demand_band,held-out after change,middle demand,181,518.618,-330.526
+XGBoost D,none,demand_band,held-out before change,high demand,166,483.322,-77.073
+XGBoost D,none,demand_band,held-out before change,low demand,168,569.684,483.928
+XGBoost D,none,demand_band,held-out before change,middle demand,176,472.705,215.747
+XGBoost D,none,demand_band,validation,high demand,273,451.130,-164.204
+XGBoost D,none,demand_band,validation,low demand,318,575.310,469.846
+XGBoost D,none,demand_band,validation,middle demand,357,354.853,54.484
+XGBoost D,rolling same-hour bias correction,daypart,held-out after change,evening 16-20,181,579.601,-309.477
+XGBoost D,rolling same-hour bias correction,daypart,held-out after change,late 21-23,181,280.698,-18.738
+XGBoost D,rolling same-hour bias correction,daypart,held-out after change,midday 11-15,181,1064.197,-780.525
+XGBoost D,rolling same-hour bias correction,daypart,held-out after change,morning 06-10,181,580.474,-263.923
+XGBoost D,rolling same-hour bias correction,daypart,held-out after change,night 00-05,181,224.833,18.249
+XGBoost D,rolling same-hour bias correction,daypart,held-out before change,evening 16-20,176,391.230,66.903
+XGBoost D,rolling same-hour bias correction,daypart,held-out before change,late 21-23,176,257.824,3.921
+XGBoost D,rolling same-hour bias correction,daypart,held-out before change,midday 11-15,176,935.696,219.781
+XGBoost D,rolling same-hour bias correction,daypart,held-out before change,morning 06-10,176,500.014,93.271
+XGBoost D,rolling same-hour bias correction,daypart,held-out before change,night 00-05,176,239.101,60.415
+XGBoost D,rolling same-hour bias correction,daypart,validation,evening 16-20,357,432.210,36.450
+XGBoost D,rolling same-hour bias correction,daypart,validation,late 21-23,357,258.210,-2.930
+XGBoost D,rolling same-hour bias correction,daypart,validation,midday 11-15,357,796.207,216.203
+XGBoost D,rolling same-hour bias correction,daypart,validation,morning 06-10,357,464.237,96.495
+XGBoost D,rolling same-hour bias correction,daypart,validation,night 00-05,357,203.558,25.244
+XGBoost D,rolling same-hour bias correction,day_type,held-out after change,Saturday,27,425.434,-88.227
+XGBoost D,rolling same-hour bias correction,day_type,held-out after change,Sunday,23,412.653,-187.839
+XGBoost D,rolling same-hour bias correction,day_type,held-out after change,day next to a holiday,8,855.518,-414.152
+XGBoost D,rolling same-hour bias correction,day_type,held-out after change,public holiday,7,719.907,388.879
+XGBoost D,rolling same-hour bias correction,day_type,held-out after change,working day,116,582.214,-373.784
+XGBoost D,rolling same-hour bias correction,day_type,held-out before change,Saturday,26,451.523,98.075
+XGBoost D,rolling same-hour bias correction,day_type,held-out before change,Sunday,20,395.985,45.284
+XGBoost D,rolling same-hour bias correction,day_type,held-out before change,day next to a holiday,2,961.137,152.207
+XGBoost D,rolling same-hour bias correction,day_type,held-out before change,public holiday,3,1240.829,1210.353
+XGBoost D,rolling same-hour bias correction,day_type,held-out before change,working day,125,463.011,74.281
+XGBoost D,rolling same-hour bias correction,day_type,validation,Saturday,50,366.651,98.044
+XGBoost D,rolling same-hour bias correction,day_type,validation,Sunday,43,407.124,103.410
+XGBoost D,rolling same-hour bias correction,day_type,validation,day next to a holiday,12,535.787,288.450
+XGBoost D,rolling same-hour bias correction,day_type,validation,public holiday,11,895.773,748.661
+XGBoost D,rolling same-hour bias correction,day_type,validation,working day,241,429.292,29.231
+XGBoost D,rolling same-hour bias correction,demand_band,held-out after change,high demand,138,829.790,-608.816
+XGBoost D,rolling same-hour bias correction,demand_band,held-out after change,low demand,170,300.227,38.593
+XGBoost D,rolling same-hour bias correction,demand_band,held-out after change,middle demand,181,409.201,-116.310
+XGBoost D,rolling same-hour bias correction,demand_band,held-out before change,high demand,166,497.097,-124.002
+XGBoost D,rolling same-hour bias correction,demand_band,held-out before change,low demand,168,469.742,345.226
+XGBoost D,rolling same-hour bias correction,demand_band,held-out before change,middle demand,176,438.363,131.464
+XGBoost D,rolling same-hour bias correction,demand_band,validation,high demand,273,460.461,-162.736
+XGBoost D,rolling same-hour bias correction,demand_band,validation,low demand,318,480.727,317.287
+XGBoost D,rolling same-hour bias correction,demand_band,validation,middle demand,357,354.257,12.026
+Random Forest D,none,daypart,held-out after change,evening 16-20,181,758.826,-622.696
+Random Forest D,none,daypart,held-out after change,late 21-23,181,303.534,-44.709
+Random Forest D,none,daypart,held-out after change,midday 11-15,181,1453.386,-1416.618
+Random Forest D,none,daypart,held-out after change,morning 06-10,181,666.624,-370.057
+Random Forest D,none,daypart,held-out after change,night 00-05,181,229.766,34.820
+Random Forest D,none,daypart,held-out before change,evening 16-20,176,452.283,73.629
+Random Forest D,none,daypart,held-out before change,late 21-23,176,318.088,56.358
+Random Forest D,none,daypart,held-out before change,midday 11-15,176,1027.524,283.023
+Random Forest D,none,daypart,held-out before change,morning 06-10,176,583.645,219.688
+Random Forest D,none,daypart,held-out before change,night 00-05,176,288.107,118.824
+Random Forest D,none,daypart,validation,evening 16-20,357,467.145,25.096
+Random Forest D,none,daypart,validation,late 21-23,357,262.170,45.743
+Random Forest D,none,daypart,validation,midday 11-15,357,975.908,350.300
+Random Forest D,none,daypart,validation,morning 06-10,357,554.907,255.303
+Random Forest D,none,daypart,validation,night 00-05,357,214.581,65.393
+Random Forest D,none,day_type,held-out after change,Saturday,27,503.815,-196.622
+Random Forest D,none,day_type,held-out after change,Sunday,23,499.707,-288.907
+Random Forest D,none,day_type,held-out after change,day next to a holiday,8,981.665,-675.280
+Random Forest D,none,day_type,held-out after change,public holiday,7,749.152,149.405
+Random Forest D,none,day_type,held-out after change,working day,116,755.404,-637.752
+Random Forest D,none,day_type,held-out before change,Saturday,26,555.384,265.953
+Random Forest D,none,day_type,held-out before change,Sunday,20,491.058,122.801
+Random Forest D,none,day_type,held-out before change,day next to a holiday,2,1027.901,634.225
+Random Forest D,none,day_type,held-out before change,public holiday,3,1714.627,1714.627
+Random Forest D,none,day_type,held-out before change,working day,125,510.990,94.540
+Random Forest D,none,day_type,validation,Saturday,50,498.516,298.438
+Random Forest D,none,day_type,validation,Sunday,43,514.139,290.149
+Random Forest D,none,day_type,validation,day next to a holiday,12,629.729,508.894
+Random Forest D,none,day_type,validation,public holiday,11,1049.129,948.115
+Random Forest D,none,day_type,validation,working day,241,470.199,45.028
+Random Forest D,none,demand_band,held-out after change,high demand,138,1118.967,-1073.490
+Random Forest D,none,demand_band,held-out after change,low demand,170,320.716,71.499
+Random Forest D,none,demand_band,held-out after change,middle demand,181,458.044,-223.531
+Random Forest D,none,demand_band,held-out before change,high demand,166,534.212,-152.357
+Random Forest D,none,demand_band,held-out before change,low demand,168,593.600,502.732
+Random Forest D,none,demand_band,held-out before change,middle demand,176,490.944,218.422
+Random Forest D,none,demand_band,validation,high demand,273,496.137,-226.509
+Random Forest D,none,demand_band,validation,low demand,318,609.721,517.901
+Random Forest D,none,demand_band,validation,middle demand,357,372.569,62.700
+Random Forest D,rolling same-hour bias correction,daypart,held-out after change,evening 16-20,181,583.243,-323.671
+Random Forest D,rolling same-hour bias correction,daypart,held-out after change,late 21-23,181,292.196,-17.812
+Random Forest D,rolling same-hour bias correction,daypart,held-out after change,midday 11-15,181,968.445,-731.758
+Random Forest D,rolling same-hour bias correction,daypart,held-out after change,morning 06-10,181,552.649,-185.303
+Random Forest D,rolling same-hour bias correction,daypart,held-out after change,night 00-05,181,223.618,19.787
+Random Forest D,rolling same-hour bias correction,daypart,held-out before change,evening 16-20,176,417.390,50.481
+Random Forest D,rolling same-hour bias correction,daypart,held-out before change,late 21-23,176,276.636,31.764
+Random Forest D,rolling same-hour bias correction,daypart,held-out before change,midday 11-15,176,1024.272,151.307
+Random Forest D,rolling same-hour bias correction,daypart,held-out before change,morning 06-10,176,531.093,113.394
+Random Forest D,rolling same-hour bias correction,daypart,held-out before change,night 00-05,176,246.144,64.236
+Random Forest D,rolling same-hour bias correction,daypart,validation,evening 16-20,357,465.028,12.088
+Random Forest D,rolling same-hour bias correction,daypart,validation,late 21-23,357,261.695,23.116
+Random Forest D,rolling same-hour bias correction,daypart,validation,midday 11-15,357,899.569,182.104
+Random Forest D,rolling same-hour bias correction,daypart,validation,morning 06-10,357,501.520,130.511
+Random Forest D,rolling same-hour bias correction,daypart,validation,night 00-05,357,205.951,33.595
+Random Forest D,rolling same-hour bias correction,day_type,held-out after change,Saturday,27,432.020,35.142
+Random Forest D,rolling same-hour bias correction,day_type,held-out after change,Sunday,23,385.084,-51.021
+Random Forest D,rolling same-hour bias correction,day_type,held-out after change,day next to a holiday,8,781.027,-374.555
+Random Forest D,rolling same-hour bias correction,day_type,held-out after change,public holiday,7,789.445,492.089
+Random Forest D,rolling same-hour bias correction,day_type,held-out after change,working day,116,549.870,-401.009
+Random Forest D,rolling same-hour bias correction,day_type,held-out before change,Saturday,26,509.324,198.137
+Random Forest D,rolling same-hour bias correction,day_type,held-out before change,Sunday,20,446.614,92.604
+Random Forest D,rolling same-hour bias correction,day_type,held-out before change,day next to a holiday,2,1030.617,179.749
+Random Forest D,rolling same-hour bias correction,day_type,held-out before change,public holiday,3,1410.221,1407.749
+Random Forest D,rolling same-hour bias correction,day_type,held-out before change,working day,125,486.272,27.964
+Random Forest D,rolling same-hour bias correction,day_type,validation,Saturday,50,449.131,229.685
+Random Forest D,rolling same-hour bias correction,day_type,validation,Sunday,43,483.422,206.101
+Random Forest D,rolling same-hour bias correction,day_type,validation,day next to a holiday,12,550.070,362.741
+Random Forest D,rolling same-hour bias correction,day_type,validation,public holiday,11,926.887,778.602
+Random Forest D,rolling same-hour bias correction,day_type,validation,working day,241,451.500,-21.097
+Random Forest D,rolling same-hour bias correction,demand_band,held-out after change,high demand,138,789.645,-664.931
+Random Forest D,rolling same-hour bias correction,demand_band,held-out after change,low demand,170,293.044,115.297
+Random Forest D,rolling same-hour bias correction,demand_band,held-out after change,middle demand,181,392.786,-33.935
+Random Forest D,rolling same-hour bias correction,demand_band,held-out before change,high demand,166,538.572,-180.190
+Random Forest D,rolling same-hour bias correction,demand_band,held-out before change,low demand,168,504.368,377.712
+Random Forest D,rolling same-hour bias correction,demand_band,held-out before change,middle demand,176,461.934,145.198
+Random Forest D,rolling same-hour bias correction,demand_band,validation,high demand,273,504.051,-215.692
+Random Forest D,rolling same-hour bias correction,demand_band,validation,low demand,318,521.868,361.270
+Random Forest D,rolling same-hour bias correction,demand_band,validation,middle demand,357,380.053,8.875
+Polynomial LR D,none,daypart,held-out after change,evening 16-20,181,581.223,-354.826
+Polynomial LR D,none,daypart,held-out after change,late 21-23,181,345.579,-171.148
+Polynomial LR D,none,daypart,held-out after change,midday 11-15,181,1355.135,-1224.041
+Polynomial LR D,none,daypart,held-out after change,morning 06-10,181,671.076,-417.434
+Polynomial LR D,none,daypart,held-out after change,night 00-05,181,361.043,-128.248
+Polynomial LR D,none,daypart,held-out before change,evening 16-20,176,414.743,189.062
+Polynomial LR D,none,daypart,held-out before change,late 21-23,176,345.019,249.301
+Polynomial LR D,none,daypart,held-out before change,midday 11-15,176,960.029,545.342
+Polynomial LR D,none,daypart,held-out before change,morning 06-10,176,556.849,309.474
+Polynomial LR D,none,daypart,held-out before change,night 00-05,176,420.917,279.460
+Polynomial LR D,none,daypart,validation,evening 16-20,357,427.202,77.870
+Polynomial LR D,none,daypart,validation,late 21-23,357,318.250,-47.867
+Polynomial LR D,none,daypart,validation,midday 11-15,357,805.288,200.781
+Polynomial LR D,none,daypart,validation,morning 06-10,357,512.163,105.278
+Polynomial LR D,none,daypart,validation,night 00-05,357,356.845,-26.180
+Polynomial LR D,none,day_type,held-out after change,Saturday,27,648.680,-427.670
+Polynomial LR D,none,day_type,held-out after change,Sunday,23,648.180,-474.324
+Polynomial LR D,none,day_type,held-out after change,day next to a holiday,8,888.467,-580.674
+Polynomial LR D,none,day_type,held-out after change,public holiday,7,761.797,173.278
+Polynomial LR D,none,day_type,held-out after change,working day,116,669.096,-509.169
+Polynomial LR D,none,day_type,held-out before change,Saturday,26,510.445,275.471
+Polynomial LR D,none,day_type,held-out before change,Sunday,20,517.180,246.189
+Polynomial LR D,none,day_type,held-out before change,day next to a holiday,2,939.967,910.727
+Polynomial LR D,none,day_type,held-out before change,public holiday,3,1442.775,1427.809
+Polynomial LR D,none,day_type,held-out before change,working day,125,536.907,302.924
+Polynomial LR D,none,day_type,validation,Saturday,50,478.785,13.412
+Polynomial LR D,none,day_type,validation,Sunday,43,579.396,4.466
+Polynomial LR D,none,day_type,validation,day next to a holiday,12,594.767,330.258
+Polynomial LR D,none,day_type,validation,public holiday,11,966.241,825.424
+Polynomial LR D,none,day_type,validation,working day,241,453.070,42.227
+Polynomial LR D,none,demand_band,held-out after change,high demand,138,946.592,-837.817
+Polynomial LR D,none,demand_band,held-out after change,low demand,170,438.711,-69.811
+Polynomial LR D,none,demand_band,held-out after change,middle demand,181,525.312,-317.764
+Polynomial LR D,none,demand_band,held-out before change,high demand,166,425.131,-6.234
+Polynomial LR D,none,demand_band,held-out before change,low demand,168,706.573,611.340
+Polynomial LR D,none,demand_band,held-out before change,middle demand,176,557.572,467.651
+Polynomial LR D,none,demand_band,validation,high demand,273,431.563,-164.926
+Polynomial LR D,none,demand_band,validation,low demand,318,590.001,269.113
+Polynomial LR D,none,demand_band,validation,middle demand,357,428.024,39.014
+Polynomial LR D,rolling same-hour bias correction,daypart,held-out after change,evening 16-20,181,509.285,-190.489
+Polynomial LR D,rolling same-hour bias correction,daypart,held-out after change,late 21-23,181,311.986,-86.315
+Polynomial LR D,rolling same-hour bias correction,daypart,held-out after change,midday 11-15,181,996.162,-627.566
+Polynomial LR D,rolling same-hour bias correction,daypart,held-out after change,morning 06-10,181,562.099,-211.612
+Polynomial LR D,rolling same-hour bias correction,daypart,held-out after change,night 00-05,181,342.567,-67.953
+Polynomial LR D,rolling same-hour bias correction,daypart,held-out before change,evening 16-20,176,353.330,105.469
+Polynomial LR D,rolling same-hour bias correction,daypart,held-out before change,late 21-23,176,272.817,124.297
+Polynomial LR D,rolling same-hour bias correction,daypart,held-out before change,midday 11-15,176,930.239,276.571
+Polynomial LR D,rolling same-hour bias correction,daypart,held-out before change,morning 06-10,176,500.114,151.397
+Polynomial LR D,rolling same-hour bias correction,daypart,held-out before change,night 00-05,176,357.515,138.655
+Polynomial LR D,rolling same-hour bias correction,daypart,validation,evening 16-20,357,399.138,40.373
+Polynomial LR D,rolling same-hour bias correction,daypart,validation,late 21-23,357,288.309,-21.230
+Polynomial LR D,rolling same-hour bias correction,daypart,validation,midday 11-15,357,792.221,106.621
+Polynomial LR D,rolling same-hour bias correction,daypart,validation,morning 06-10,357,486.685,57.818
+Polynomial LR D,rolling same-hour bias correction,daypart,validation,night 00-05,357,331.457,-9.151
+Polynomial LR D,rolling same-hour bias correction,day_type,held-out after change,Saturday,27,557.907,-211.428
+Polynomial LR D,rolling same-hour bias correction,day_type,held-out after change,Sunday,23,558.713,-254.229
+Polynomial LR D,rolling same-hour bias correction,day_type,held-out after change,day next to a holiday,8,708.585,-305.410
+Polynomial LR D,rolling same-hour bias correction,day_type,held-out after change,public holiday,7,811.368,502.532
+Polynomial LR D,rolling same-hour bias correction,day_type,held-out after change,working day,116,528.116,-287.702
+Polynomial LR D,rolling same-hour bias correction,day_type,held-out before change,Saturday,26,494.155,118.200
+Polynomial LR D,rolling same-hour bias correction,day_type,held-out before change,Sunday,20,523.430,119.716
+Polynomial LR D,rolling same-hour bias correction,day_type,held-out before change,day next to a holiday,2,811.987,541.980
+Polynomial LR D,rolling same-hour bias correction,day_type,held-out before change,public holiday,3,1214.127,1160.380
+Polynomial LR D,rolling same-hour bias correction,day_type,held-out before change,working day,125,468.411,146.897
+Polynomial LR D,rolling same-hour bias correction,day_type,validation,Saturday,50,468.162,-9.752
+Polynomial LR D,rolling same-hour bias correction,day_type,validation,Sunday,43,544.347,-27.737
+Polynomial LR D,rolling same-hour bias correction,day_type,validation,day next to a holiday,12,579.676,299.888
+Polynomial LR D,rolling same-hour bias correction,day_type,validation,public holiday,11,928.339,756.204
+Polynomial LR D,rolling same-hour bias correction,day_type,validation,working day,241,428.506,13.412
+Polynomial LR D,rolling same-hour bias correction,demand_band,held-out after change,high demand,138,720.612,-501.077
+Polynomial LR D,rolling same-hour bias correction,demand_band,held-out after change,low demand,170,413.513,26.769
+Polynomial LR D,rolling same-hour bias correction,demand_band,held-out after change,middle demand,181,459.918,-127.317
+Polynomial LR D,rolling same-hour bias correction,demand_band,held-out before change,high demand,166,436.520,-112.833
+Polynomial LR D,rolling same-hour bias correction,demand_band,held-out before change,low demand,168,590.815,411.898
+Polynomial LR D,rolling same-hour bias correction,demand_band,held-out before change,middle demand,176,470.545,283.267
+Polynomial LR D,rolling same-hour bias correction,demand_band,validation,high demand,273,423.236,-158.433
+Polynomial LR D,rolling same-hour bias correction,demand_band,validation,low demand,318,549.192,206.729
+Polynomial LR D,rolling same-hour bias correction,demand_band,validation,middle demand,357,410.142,15.277
+Linear Regression D,none,daypart,held-out after change,evening 16-20,181,701.796,-479.294
+Linear Regression D,none,daypart,held-out after change,late 21-23,181,415.806,-215.071
+Linear Regression D,none,daypart,held-out after change,midday 11-15,181,1477.365,-1369.238
+Linear Regression D,none,daypart,held-out after change,morning 06-10,181,674.358,-393.183
+Linear Regression D,none,daypart,held-out after change,night 00-05,181,395.942,-115.810
+Linear Regression D,none,daypart,held-out before change,evening 16-20,176,478.853,230.241
+Linear Regression D,none,daypart,held-out before change,late 21-23,176,394.374,243.684
+Linear Regression D,none,daypart,held-out before change,midday 11-15,176,1007.925,587.124
+Linear Regression D,none,daypart,held-out before change,morning 06-10,176,576.635,254.643
+Linear Regression D,none,daypart,held-out before change,night 00-05,176,431.789,256.058
+Linear Regression D,none,daypart,validation,evening 16-20,357,464.238,33.728
+Linear Regression D,none,daypart,validation,late 21-23,357,370.244,-47.831
+Linear Regression D,none,daypart,validation,midday 11-15,357,842.301,186.644
+Linear Regression D,none,daypart,validation,morning 06-10,357,557.961,147.522
+Linear Regression D,none,daypart,validation,night 00-05,357,382.461,6.439
+Linear Regression D,none,day_type,held-out after change,Saturday,27,738.839,-520.209
+Linear Regression D,none,day_type,held-out after change,Sunday,23,765.514,-585.793
+Linear Regression D,none,day_type,held-out after change,day next to a holiday,8,859.232,-571.152
+Linear Regression D,none,day_type,held-out after change,public holiday,7,806.919,174.911
+Linear Regression D,none,day_type,held-out after change,working day,116,731.445,-549.776
+Linear Regression D,none,day_type,held-out before change,Saturday,26,556.309,273.753
+Linear Regression D,none,day_type,held-out before change,Sunday,20,540.400,205.954
+Linear Regression D,none,day_type,held-out before change,day next to a holiday,2,1016.922,1012.956
+Linear Regression D,none,day_type,held-out before change,public holiday,3,1578.111,1578.111
+Linear Regression D,none,day_type,held-out before change,working day,125,570.346,303.501
+Linear Regression D,none,day_type,validation,Saturday,50,502.001,43.255
+Linear Regression D,none,day_type,validation,Sunday,43,598.694,34.390
+Linear Regression D,none,day_type,validation,day next to a holiday,12,600.499,352.946
+Linear Regression D,none,day_type,validation,public holiday,11,987.108,842.521
+Linear Regression D,none,day_type,validation,working day,241,499.671,35.924
+Linear Regression D,none,demand_band,held-out after change,high demand,138,1033.933,-942.911
+Linear Regression D,none,demand_band,held-out after change,low demand,170,466.282,-34.226
+Linear Regression D,none,demand_band,held-out after change,middle demand,181,601.961,-374.479
+Linear Regression D,none,demand_band,held-out before change,high demand,166,475.170,-23.649
+Linear Regression D,none,demand_band,held-out before change,low demand,168,743.686,643.936
+Linear Regression D,none,demand_band,held-out before change,middle demand,176,571.908,452.821
+Linear Regression D,none,demand_band,validation,high demand,273,450.688,-161.752
+Linear Regression D,none,demand_band,validation,low demand,318,636.019,285.220
+Linear Regression D,none,demand_band,validation,middle demand,357,473.955,31.059
+Linear Regression D,rolling same-hour bias correction,daypart,held-out after change,evening 16-20,181,585.681,-254.593
+Linear Regression D,rolling same-hour bias correction,daypart,held-out after change,late 21-23,181,383.485,-108.012
+Linear Regression D,rolling same-hour bias correction,daypart,held-out after change,midday 11-15,181,1043.573,-703.276
+Linear Regression D,rolling same-hour bias correction,daypart,held-out after change,morning 06-10,181,573.804,-199.071
+Linear Regression D,rolling same-hour bias correction,daypart,held-out after change,night 00-05,181,381.690,-60.885
+Linear Regression D,rolling same-hour bias correction,daypart,held-out before change,evening 16-20,176,397.145,122.681
+Linear Regression D,rolling same-hour bias correction,daypart,held-out before change,late 21-23,176,311.023,118.040
+Linear Regression D,rolling same-hour bias correction,daypart,held-out before change,midday 11-15,176,969.334,294.090
+Linear Regression D,rolling same-hour bias correction,daypart,held-out before change,morning 06-10,176,518.760,121.391
+Linear Regression D,rolling same-hour bias correction,daypart,held-out before change,night 00-05,176,373.210,124.062
+Linear Regression D,rolling same-hour bias correction,daypart,validation,evening 16-20,357,439.947,20.118
+Linear Regression D,rolling same-hour bias correction,daypart,validation,late 21-23,357,334.843,-19.446
+Linear Regression D,rolling same-hour bias correction,daypart,validation,midday 11-15,357,828.798,101.490
+Linear Regression D,rolling same-hour bias correction,daypart,validation,morning 06-10,357,520.944,80.368
+Linear Regression D,rolling same-hour bias correction,daypart,validation,night 00-05,357,353.287,8.612
+Linear Regression D,rolling same-hour bias correction,day_type,held-out after change,Saturday,27,625.506,-279.295
+Linear Regression D,rolling same-hour bias correction,day_type,held-out after change,Sunday,23,639.746,-337.084
+Linear Regression D,rolling same-hour bias correction,day_type,held-out after change,day next to a holiday,8,692.591,-284.725
+Linear Regression D,rolling same-hour bias correction,day_type,held-out after change,public holiday,7,878.493,513.444
+Linear Regression D,rolling same-hour bias correction,day_type,held-out after change,working day,116,566.625,-300.410
+Linear Regression D,rolling same-hour bias correction,day_type,held-out before change,Saturday,26,531.885,112.357
+Linear Regression D,rolling same-hour bias correction,day_type,held-out before change,Sunday,20,549.643,78.550
+Linear Regression D,rolling same-hour bias correction,day_type,held-out before change,day next to a holiday,2,796.260,585.158
+Linear Regression D,rolling same-hour bias correction,day_type,held-out before change,public holiday,3,1327.934,1297.751
+Linear Regression D,rolling same-hour bias correction,day_type,held-out before change,working day,125,495.929,145.859
+Linear Regression D,rolling same-hour bias correction,day_type,validation,Saturday,50,497.267,19.418
+Linear Regression D,rolling same-hour bias correction,day_type,validation,Sunday,43,573.900,3.705
+Linear Regression D,rolling same-hour bias correction,day_type,validation,day next to a holiday,12,591.581,335.587
+Linear Regression D,rolling same-hour bias correction,day_type,validation,public holiday,11,950.714,776.713
+Linear Regression D,rolling same-hour bias correction,day_type,validation,working day,241,466.736,5.069
+Linear Regression D,rolling same-hour bias correction,demand_band,held-out after change,high demand,138,765.747,-551.114
+Linear Regression D,rolling same-hour bias correction,demand_band,held-out after change,low demand,170,446.681,55.658
+Linear Regression D,rolling same-hour bias correction,demand_band,held-out after change,middle demand,181,519.218,-168.968
+Linear Regression D,rolling same-hour bias correction,demand_band,held-out before change,high demand,166,478.227,-132.134
+Linear Regression D,rolling same-hour bias correction,demand_band,held-out before change,low demand,168,621.747,438.002
+Linear Regression D,rolling same-hour bias correction,demand_band,held-out before change,middle demand,176,480.869,268.828
+Linear Regression D,rolling same-hour bias correction,demand_band,validation,high demand,273,438.679,-164.671
+Linear Regression D,rolling same-hour bias correction,demand_band,validation,low demand,318,593.264,224.836
+Linear Regression D,rolling same-hour bias correction,demand_band,validation,middle demand,357,451.300,11.602
+XGBoost C,none,daypart,held-out after change,evening 16-20,181,497.204,-242.643
+XGBoost C,none,daypart,held-out after change,late 21-23,181,366.978,-120.818
+XGBoost C,none,daypart,held-out after change,midday 11-15,181,597.099,-409.637
+XGBoost C,none,daypart,held-out after change,morning 06-10,181,541.416,-238.266
+XGBoost C,none,daypart,held-out after change,night 00-05,181,271.980,15.291
+XGBoost C,none,daypart,held-out before change,evening 16-20,176,445.244,13.654
+XGBoost C,none,daypart,held-out before change,late 21-23,176,290.849,23.762
+XGBoost C,none,daypart,held-out before change,midday 11-15,176,1212.400,7.931
+XGBoost C,none,daypart,held-out before change,morning 06-10,176,587.621,-50.743
+XGBoost C,none,daypart,held-out before change,night 00-05,176,303.968,130.423
+XGBoost C,none,daypart,validation,evening 16-20,357,548.139,9.233
+XGBoost C,none,daypart,validation,late 21-23,357,348.250,-47.190
+XGBoost C,none,daypart,validation,midday 11-15,357,1186.697,374.156
+XGBoost C,none,daypart,validation,morning 06-10,357,601.612,92.960
+XGBoost C,none,daypart,validation,night 00-05,357,269.719,34.551
+XGBoost C,none,day_type,held-out after change,Saturday,27,417.494,-139.287
+XGBoost C,none,day_type,held-out after change,Sunday,23,362.974,-180.738
+XGBoost C,none,day_type,held-out after change,day next to a holiday,8,713.566,-359.312
+XGBoost C,none,day_type,held-out after change,public holiday,7,957.473,305.421
+XGBoost C,none,day_type,held-out after change,working day,116,433.264,-232.485
+XGBoost C,none,day_type,held-out before change,Saturday,26,508.568,32.018
+XGBoost C,none,day_type,held-out before change,Sunday,20,510.554,-68.730
+XGBoost C,none,day_type,held-out before change,day next to a holiday,2,1106.835,530.847
+XGBoost C,none,day_type,held-out before change,public holiday,3,1359.242,1359.102
+XGBoost C,none,day_type,held-out before change,working day,125,578.996,4.763
+XGBoost C,none,day_type,validation,Saturday,50,537.231,152.289
+XGBoost C,none,day_type,validation,Sunday,43,582.690,114.191
+XGBoost C,none,day_type,validation,day next to a holiday,12,705.090,404.425
+XGBoost C,none,day_type,validation,public holiday,11,1032.300,816.218
+XGBoost C,none,day_type,validation,working day,241,587.771,41.702
+XGBoost C,none,demand_band,held-out after change,high demand,138,603.592,-498.564
+XGBoost C,none,demand_band,held-out after change,low demand,170,322.011,129.928
+XGBoost C,none,demand_band,held-out after change,middle demand,181,372.085,-72.323
+XGBoost C,none,demand_band,held-out before change,high demand,166,633.449,-322.653
+XGBoost C,none,demand_band,held-out before change,low demand,168,576.553,449.562
+XGBoost C,none,demand_band,held-out before change,middle demand,176,502.247,68.428
+XGBoost C,none,demand_band,validation,high demand,273,609.594,-322.137
+XGBoost C,none,demand_band,validation,low demand,318,707.627,527.922
+XGBoost C,none,demand_band,validation,middle demand,357,445.907,-23.764
+XGBoost C,rolling same-hour bias correction,daypart,held-out after change,evening 16-20,181,467.644,-120.887
+XGBoost C,rolling same-hour bias correction,daypart,held-out after change,late 21-23,181,325.520,-50.461
+XGBoost C,rolling same-hour bias correction,daypart,held-out after change,midday 11-15,181,511.932,-204.106
+XGBoost C,rolling same-hour bias correction,daypart,held-out after change,morning 06-10,181,522.039,-110.176
+XGBoost C,rolling same-hour bias correction,daypart,held-out after change,night 00-05,181,260.426,12.549
+XGBoost C,rolling same-hour bias correction,daypart,held-out before change,evening 16-20,176,441.121,6.846
+XGBoost C,rolling same-hour bias correction,daypart,held-out before change,late 21-23,176,264.302,6.564
+XGBoost C,rolling same-hour bias correction,daypart,held-out before change,midday 11-15,176,1253.536,-0.523
+XGBoost C,rolling same-hour bias correction,daypart,held-out before change,morning 06-10,176,570.770,-33.222
+XGBoost C,rolling same-hour bias correction,daypart,held-out before change,night 00-05,176,268.234,62.506
+XGBoost C,rolling same-hour bias correction,daypart,validation,evening 16-20,357,531.845,5.036
+XGBoost C,rolling same-hour bias correction,daypart,validation,late 21-23,357,309.486,-21.221
+XGBoost C,rolling same-hour bias correction,daypart,validation,midday 11-15,357,1128.329,193.207
+XGBoost C,rolling same-hour bias correction,daypart,validation,morning 06-10,357,586.604,49.564
+XGBoost C,rolling same-hour bias correction,daypart,validation,night 00-05,357,258.057,20.344
+XGBoost C,rolling same-hour bias correction,day_type,held-out after change,Saturday,27,424.112,-42.549
+XGBoost C,rolling same-hour bias correction,day_type,held-out after change,Sunday,23,328.244,-94.516
+XGBoost C,rolling same-hour bias correction,day_type,held-out after change,day next to a holiday,8,654.727,-115.483
+XGBoost C,rolling same-hour bias correction,day_type,held-out after change,public holiday,7,1039.176,566.279
+XGBoost C,rolling same-hour bias correction,day_type,held-out after change,working day,116,381.551,-143.972
+XGBoost C,rolling same-hour bias correction,day_type,held-out before change,Saturday,26,541.369,16.475
+XGBoost C,rolling same-hour bias correction,day_type,held-out before change,Sunday,20,485.095,-60.603
+XGBoost C,rolling same-hour bias correction,day_type,held-out before change,day next to a holiday,2,1130.158,213.029
+XGBoost C,rolling same-hour bias correction,day_type,held-out before change,public holiday,3,1176.257,1148.894
+XGBoost C,rolling same-hour bias correction,day_type,held-out before change,working day,125,568.928,-9.445
+XGBoost C,rolling same-hour bias correction,day_type,validation,Saturday,50,515.746,108.757
+XGBoost C,rolling same-hour bias correction,day_type,validation,Sunday,43,576.094,59.695
+XGBoost C,rolling same-hour bias correction,day_type,validation,day next to a holiday,12,595.845,332.335
+XGBoost C,rolling same-hour bias correction,day_type,validation,public holiday,11,975.399,720.310
+XGBoost C,rolling same-hour bias correction,day_type,validation,working day,241,562.272,-2.559
+XGBoost C,rolling same-hour bias correction,demand_band,held-out after change,high demand,138,514.283,-331.751
+XGBoost C,rolling same-hour bias correction,demand_band,held-out after change,low demand,170,332.440,154.141
+XGBoost C,rolling same-hour bias correction,demand_band,held-out after change,middle demand,181,366.371,11.430
+XGBoost C,rolling same-hour bias correction,demand_band,held-out before change,high demand,166,626.419,-287.194
+XGBoost C,rolling same-hour bias correction,demand_band,held-out before change,low demand,168,547.174,362.867
+XGBoost C,rolling same-hour bias correction,demand_band,held-out before change,middle demand,176,518.176,47.961
+XGBoost C,rolling same-hour bias correction,demand_band,validation,high demand,273,599.846,-282.364
+XGBoost C,rolling same-hour bias correction,demand_band,validation,low demand,318,639.679,389.833
+XGBoost C,rolling same-hour bias correction,demand_band,validation,middle demand,357,455.957,-43.006
+SARIMAX D,none,daypart,held-out after change,evening 16-20,181,446.339,-48.914
+SARIMAX D,none,daypart,held-out after change,late 21-23,181,327.571,-11.133
+SARIMAX D,none,daypart,held-out after change,midday 11-15,181,490.903,-45.937
+SARIMAX D,none,daypart,held-out after change,morning 06-10,181,424.813,-18.397
+SARIMAX D,none,daypart,held-out after change,night 00-05,181,232.757,0.661
+SARIMAX D,none,daypart,held-out before change,evening 16-20,176,410.385,49.755
+SARIMAX D,none,daypart,held-out before change,late 21-23,176,250.728,15.729
+SARIMAX D,none,daypart,held-out before change,midday 11-15,176,1195.391,57.133
+SARIMAX D,none,daypart,held-out before change,morning 06-10,176,487.453,40.627
+SARIMAX D,none,daypart,held-out before change,night 00-05,176,165.354,5.556
+SARIMAX D,none,daypart,validation,evening 16-20,357,483.085,-8.941
+SARIMAX D,none,daypart,validation,late 21-23,357,260.709,7.690
+SARIMAX D,none,daypart,validation,midday 11-15,357,995.832,6.125
+SARIMAX D,none,daypart,validation,morning 06-10,357,502.723,9.816
+SARIMAX D,none,daypart,validation,night 00-05,357,173.981,6.456
+SARIMAX D,none,day_type,held-out after change,Saturday,27,443.764,30.591
+SARIMAX D,none,day_type,held-out after change,Sunday,23,326.574,-37.179
+SARIMAX D,none,day_type,held-out after change,day next to a holiday,8,384.280,-47.229
+SARIMAX D,none,day_type,held-out after change,public holiday,7,967.113,741.165
+SARIMAX D,none,day_type,held-out after change,working day,116,344.547,-79.944
+SARIMAX D,none,day_type,held-out before change,Saturday,26,483.340,28.138
+SARIMAX D,none,day_type,held-out before change,Sunday,20,435.797,16.312
+SARIMAX D,none,day_type,held-out before change,day next to a holiday,2,535.270,410.878
+SARIMAX D,none,day_type,held-out before change,public holiday,3,1211.640,1203.553
+SARIMAX D,none,day_type,held-out before change,working day,125,508.441,4.073
+SARIMAX D,none,day_type,validation,Saturday,50,444.570,-25.247
+SARIMAX D,none,day_type,validation,Sunday,43,512.424,-19.594
+SARIMAX D,none,day_type,validation,day next to a holiday,12,497.596,349.512
+SARIMAX D,none,day_type,validation,public holiday,11,889.682,569.741
+SARIMAX D,none,day_type,validation,working day,241,475.211,-28.699
+SARIMAX D,none,demand_band,held-out after change,high demand,138,442.337,-183.220
+SARIMAX D,none,demand_band,held-out after change,low demand,170,322.734,140.686
+SARIMAX D,none,demand_band,held-out after change,middle demand,181,355.282,44.954
+SARIMAX D,none,demand_band,held-out before change,high demand,166,548.856,-200.866
+SARIMAX D,none,demand_band,held-out before change,low demand,168,481.362,282.833
+SARIMAX D,none,demand_band,held-out before change,middle demand,176,479.882,97.821
+SARIMAX D,none,demand_band,validation,high demand,273,508.672,-192.062
+SARIMAX D,none,demand_band,validation,low demand,318,530.129,190.725
+SARIMAX D,none,demand_band,validation,middle demand,357,416.959,-41.037
+SARIMAX D,rolling same-hour bias correction,daypart,held-out after change,evening 16-20,181,455.280,-26.399
+SARIMAX D,rolling same-hour bias correction,daypart,held-out after change,late 21-23,181,332.917,-8.023
+SARIMAX D,rolling same-hour bias correction,daypart,held-out after change,midday 11-15,181,496.139,-18.696
+SARIMAX D,rolling same-hour bias correction,daypart,held-out after change,morning 06-10,181,438.840,-3.205
+SARIMAX D,rolling same-hour bias correction,daypart,held-out after change,night 00-05,181,237.474,-1.905
+SARIMAX D,rolling same-hour bias correction,daypart,held-out before change,evening 16-20,176,408.198,29.814
+SARIMAX D,rolling same-hour bias correction,daypart,held-out before change,late 21-23,176,235.523,15.400
+SARIMAX D,rolling same-hour bias correction,daypart,held-out before change,midday 11-15,176,1295.337,21.053
+SARIMAX D,rolling same-hour bias correction,daypart,held-out before change,morning 06-10,176,490.225,18.099
+SARIMAX D,rolling same-hour bias correction,daypart,held-out before change,night 00-05,176,161.053,6.821
+SARIMAX D,rolling same-hour bias correction,daypart,validation,evening 16-20,357,506.451,-3.927
+SARIMAX D,rolling same-hour bias correction,daypart,validation,late 21-23,357,274.678,3.596
+SARIMAX D,rolling same-hour bias correction,daypart,validation,midday 11-15,357,1057.171,8.295
+SARIMAX D,rolling same-hour bias correction,daypart,validation,morning 06-10,357,519.990,6.536
+SARIMAX D,rolling same-hour bias correction,daypart,validation,night 00-05,357,179.089,3.241
+SARIMAX D,rolling same-hour bias correction,day_type,held-out after change,Saturday,27,491.182,40.498
+SARIMAX D,rolling same-hour bias correction,day_type,held-out after change,Sunday,23,344.571,-39.246
+SARIMAX D,rolling same-hour bias correction,day_type,held-out after change,day next to a holiday,8,344.651,18.249
+SARIMAX D,rolling same-hour bias correction,day_type,held-out after change,public holiday,7,996.964,836.958
+SARIMAX D,rolling same-hour bias correction,day_type,held-out after change,working day,116,342.925,-71.418
+SARIMAX D,rolling same-hour bias correction,day_type,held-out before change,Saturday,26,532.093,21.874
+SARIMAX D,rolling same-hour bias correction,day_type,held-out before change,Sunday,20,487.638,21.240
+SARIMAX D,rolling same-hour bias correction,day_type,held-out before change,day next to a holiday,2,454.303,110.492
+SARIMAX D,rolling same-hour bias correction,day_type,held-out before change,public holiday,3,1022.350,939.181
+SARIMAX D,rolling same-hour bias correction,day_type,held-out before change,working day,125,521.143,-6.915
+SARIMAX D,rolling same-hour bias correction,day_type,validation,Saturday,50,489.083,-20.731
+SARIMAX D,rolling same-hour bias correction,day_type,validation,Sunday,43,566.558,-25.674
+SARIMAX D,rolling same-hour bias correction,day_type,validation,day next to a holiday,12,492.069,321.527
+SARIMAX D,rolling same-hour bias correction,day_type,validation,public holiday,11,868.931,507.027
+SARIMAX D,rolling same-hour bias correction,day_type,validation,working day,241,493.488,-25.039
+SARIMAX D,rolling same-hour bias correction,demand_band,held-out after change,high demand,138,433.550,-150.413
+SARIMAX D,rolling same-hour bias correction,demand_band,held-out after change,low demand,170,334.604,134.037
+SARIMAX D,rolling same-hour bias correction,demand_band,held-out after change,middle demand,181,379.934,49.279
+SARIMAX D,rolling same-hour bias correction,demand_band,held-out before change,high demand,166,556.339,-207.594
+SARIMAX D,rolling same-hour bias correction,demand_band,held-out before change,low demand,168,507.213,265.847
+SARIMAX D,rolling same-hour bias correction,demand_band,held-out before change,middle demand,176,504.550,68.390
+SARIMAX D,rolling same-hour bias correction,demand_band,validation,high demand,273,513.332,-187.137
+SARIMAX D,rolling same-hour bias correction,demand_band,validation,low demand,318,574.145,187.519
+SARIMAX D,rolling same-hour bias correction,demand_band,validation,middle demand,357,435.341,-43.433
+XGBoost D,holiday indicator,daypart,held-out after change,evening 16-20,181,721.462,-590.643
+XGBoost D,holiday indicator,daypart,held-out after change,late 21-23,181,282.213,-51.525
+XGBoost D,holiday indicator,daypart,held-out after change,midday 11-15,181,1553.020,-1481.870
+XGBoost D,holiday indicator,daypart,held-out after change,morning 06-10,181,710.635,-523.239
+XGBoost D,holiday indicator,daypart,held-out after change,night 00-05,181,233.976,29.264
+XGBoost D,holiday indicator,daypart,held-out before change,evening 16-20,176,399.524,124.160
+XGBoost D,holiday indicator,daypart,held-out before change,late 21-23,176,272.903,19.630
+XGBoost D,holiday indicator,daypart,held-out before change,midday 11-15,176,933.602,454.298
+XGBoost D,holiday indicator,daypart,held-out before change,morning 06-10,176,530.508,205.619
+XGBoost D,holiday indicator,daypart,held-out before change,night 00-05,176,265.671,115.000
+XGBoost D,holiday indicator,daypart,validation,evening 16-20,357,435.852,65.064
+XGBoost D,holiday indicator,daypart,validation,late 21-23,357,269.142,-9.244
+XGBoost D,holiday indicator,daypart,validation,midday 11-15,357,860.022,410.635
+XGBoost D,holiday indicator,daypart,validation,morning 06-10,357,489.328,179.068
+XGBoost D,holiday indicator,daypart,validation,night 00-05,357,214.569,39.791
+XGBoost D,holiday indicator,day_type,held-out after change,Saturday,27,546.849,-328.215
+XGBoost D,holiday indicator,day_type,held-out after change,Sunday,23,574.722,-427.949
+XGBoost D,holiday indicator,day_type,held-out after change,day next to a holiday,8,1007.037,-635.735
+XGBoost D,holiday indicator,day_type,held-out after change,public holiday,7,889.818,-684.027
+XGBoost D,holiday indicator,day_type,held-out after change,working day,116,752.308,-596.072
+XGBoost D,holiday indicator,day_type,held-out before change,Saturday,26,480.773,220.387
+XGBoost D,holiday indicator,day_type,held-out before change,Sunday,20,425.978,118.773
+XGBoost D,holiday indicator,day_type,held-out before change,day next to a holiday,2,915.141,596.420
+XGBoost D,holiday indicator,day_type,held-out before change,public holiday,3,870.366,839.714
+XGBoost D,holiday indicator,day_type,held-out before change,working day,125,484.525,179.391
+XGBoost D,holiday indicator,day_type,validation,Saturday,50,393.623,185.218
+XGBoost D,holiday indicator,day_type,validation,Sunday,43,448.148,183.076
+XGBoost D,holiday indicator,day_type,validation,day next to a holiday,12,639.173,518.499
+XGBoost D,holiday indicator,day_type,validation,public holiday,11,702.312,89.193
+XGBoost D,holiday indicator,day_type,validation,working day,241,454.722,114.111
+XGBoost D,holiday indicator,demand_band,held-out after change,high demand,138,1099.135,-998.897
+XGBoost D,holiday indicator,demand_band,held-out after change,low demand,170,368.399,-65.799
+XGBoost D,holiday indicator,demand_band,held-out after change,middle demand,181,507.417,-333.692
+XGBoost D,holiday indicator,demand_band,held-out before change,high demand,166,458.861,-35.984
+XGBoost D,holiday indicator,demand_band,held-out before change,low demand,168,556.949,473.534
+XGBoost D,holiday indicator,demand_band,held-out before change,middle demand,176,453.197,215.256
+XGBoost D,holiday indicator,demand_band,validation,high demand,273,439.628,-137.216
+XGBoost D,holiday indicator,demand_band,validation,low demand,318,556.690,448.249
+XGBoost D,holiday indicator,demand_band,validation,middle demand,357,354.165,36.720
+Polynomial LR D,holiday indicator,daypart,held-out after change,evening 16-20,181,570.798,-357.981
+Polynomial LR D,holiday indicator,daypart,held-out after change,late 21-23,181,334.350,-170.163
+Polynomial LR D,holiday indicator,daypart,held-out after change,midday 11-15,181,1359.694,-1234.967
+Polynomial LR D,holiday indicator,daypart,held-out after change,morning 06-10,181,652.561,-419.759
+Polynomial LR D,holiday indicator,daypart,held-out after change,night 00-05,181,370.840,-126.372
+Polynomial LR D,holiday indicator,daypart,held-out before change,evening 16-20,176,394.693,189.179
+Polynomial LR D,holiday indicator,daypart,held-out before change,late 21-23,176,336.250,246.746
+Polynomial LR D,holiday indicator,daypart,held-out before change,midday 11-15,176,946.263,549.571
+Polynomial LR D,holiday indicator,daypart,held-out before change,morning 06-10,176,546.320,309.128
+Polynomial LR D,holiday indicator,daypart,held-out before change,night 00-05,176,422.142,276.863
+Polynomial LR D,holiday indicator,daypart,validation,evening 16-20,357,419.090,76.663
+Polynomial LR D,holiday indicator,daypart,validation,late 21-23,357,315.541,-47.177
+Polynomial LR D,holiday indicator,daypart,validation,midday 11-15,357,786.637,198.976
+Polynomial LR D,holiday indicator,daypart,validation,morning 06-10,357,499.908,104.925
+Polynomial LR D,holiday indicator,daypart,validation,night 00-05,357,367.264,-26.518
+Polynomial LR D,holiday indicator,day_type,held-out after change,Saturday,27,633.372,-395.907
+Polynomial LR D,holiday indicator,day_type,held-out after change,Sunday,23,631.298,-434.552
+Polynomial LR D,holiday indicator,day_type,held-out after change,day next to a holiday,8,867.977,-481.108
+Polynomial LR D,holiday indicator,day_type,held-out after change,public holiday,7,925.837,-690.665
+Polynomial LR D,holiday indicator,day_type,held-out after change,working day,116,661.226,-483.590
+Polynomial LR D,holiday indicator,day_type,held-out before change,Saturday,26,507.323,291.283
+Polynomial LR D,holiday indicator,day_type,held-out before change,Sunday,20,516.733,278.343
+Polynomial LR D,holiday indicator,day_type,held-out before change,day next to a holiday,2,993.983,974.446
+Polynomial LR D,holiday indicator,day_type,held-out before change,public holiday,3,855.463,529.196
+Polynomial LR D,holiday indicator,day_type,held-out before change,working day,125,536.740,314.847
+Polynomial LR D,holiday indicator,day_type,validation,Saturday,50,470.179,44.040
+Polynomial LR D,holiday indicator,day_type,validation,Sunday,43,567.984,38.842
+Polynomial LR D,holiday indicator,day_type,validation,day next to a holiday,12,627.938,428.238
+Polynomial LR D,holiday indicator,day_type,validation,public holiday,11,834.980,-84.249
+Polynomial LR D,holiday indicator,day_type,validation,working day,241,452.546,65.345
+Polynomial LR D,holiday indicator,demand_band,held-out after change,high demand,138,938.465,-824.525
+Polynomial LR D,holiday indicator,demand_band,held-out after change,low demand,170,446.132,-97.070
+Polynomial LR D,holiday indicator,demand_band,held-out after change,middle demand,181,517.793,-322.095
+Polynomial LR D,holiday indicator,demand_band,held-out before change,high demand,166,419.527,13.927
+Polynomial LR D,holiday indicator,demand_band,held-out before change,low demand,168,698.002,594.494
+Polynomial LR D,holiday indicator,demand_band,held-out before change,middle demand,176,538.986,456.287
+Polynomial LR D,holiday indicator,demand_band,validation,high demand,273,427.079,-150.025
+Polynomial LR D,holiday indicator,demand_band,validation,low demand,318,582.797,257.655
+Polynomial LR D,holiday indicator,demand_band,validation,middle demand,357,422.515,36.680

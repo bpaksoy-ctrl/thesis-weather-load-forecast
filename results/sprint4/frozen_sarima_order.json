@@ -1,0 +1,17 @@
+{
+  "candidate": "S4",
+  "order": "(1,0,1)x(0,1,1)24x(0,1,1)168",
+  "spec": {
+    "p": 1,
+    "d": 0,
+    "q": 1,
+    "P24": 0,
+    "D24": 1,
+    "Q24": 1,
+    "P168": 0,
+    "D168": 1,
+    "Q168": 1
+  },
+  "rule": "lowest mean-fold validation MAE on the no-weather model",
+  "held_out_year_used": false
+}

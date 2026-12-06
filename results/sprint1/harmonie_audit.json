@@ -1,0 +1,25 @@
+{
+  "n_origins": 1088,
+  "rows_per_origin": [
+    24
+  ],
+  "lead_ranges": {
+    "16-39": 643,
+    "17-40": 445
+  },
+  "origin_hours_utc": [
+    6
+  ],
+  "target_days_without_run": [
+    "2020-10-25",
+    "2021-03-28",
+    "2021-10-31",
+    "2022-03-27",
+    "2022-10-30",
+    "2023-03-26"
+  ],
+  "temperature_mae_harmonie_C": 1.0940515776475221,
+  "temperature_mae_24h_persistence_C": 2.3506663602941176,
+  "daylight_radiation_mae_harmonie_MJ_per_m2": 0.23454226293083189,
+  "daylight_radiation_bias_harmonie_MJ_per_m2": -0.05068059264060373
+}

@@ -1,0 +1,49 @@
+model,scope,local_date,mae_mw,bias_mw,tmax,tmin,solar_mj,day_type,period,weekday,holiday
+XGBoost D,held-out year,2022-12-26,2200.66,2200.66,9.70,4.10,1.96,public holiday,held-out before change,Mon,Boxing Day
+XGBoost D,held-out year,2023-04-03,1552.61,-1503.96,9.40,0.30,20.84,working day,held-out after change,Mon,
+XGBoost D,held-out year,2023-09-24,1520.84,-307.41,19.40,7.40,15.47,Sunday,held-out after change,Sun,
+XGBoost D,held-out year,2023-05-30,1473.69,-1033.51,16.00,7.50,20.14,day next to a holiday,held-out after change,Tue,
+XGBoost D,held-out year,2023-06-13,1439.36,-1439.36,26.90,15.00,30.04,working day,held-out after change,Tue,
+XGBoost D,held-out year,2023-06-12,1411.44,-1403.38,29.50,16.70,28.60,working day,held-out after change,Mon,
+XGBoost D,held-out year,2023-06-14,1353.03,-1353.03,25.10,14.40,30.35,working day,held-out after change,Wed,
+XGBoost D,held-out year,2023-05-31,1265.21,-1199.03,22.00,9.30,29.45,working day,held-out after change,Wed,
+XGBoost D,held-out year,2023-04-05,1265.12,-1262.23,11.60,-2.40,19.61,working day,held-out after change,Wed,
+XGBoost D,held-out year,2023-04-11,1263.83,-1073.14,12.90,7.80,19.70,day next to a holiday,held-out after change,Tue,
+XGBoost D,held-out year,2022-12-25,1260.29,1260.29,9.20,7.70,0.55,public holiday,held-out before change,Sun,Christmas Day
+XGBoost D,held-out year,2023-04-04,1250.77,-1250.77,10.50,-2.40,18.87,working day,held-out after change,Tue,
+XGBoost D,validation,2022-04-27,1674.52,1591.83,12.90,0.70,20.29,public holiday,validation,Wed,King's Day
+XGBoost D,validation,2022-06-06,1604.57,1604.57,17.60,12.50,10.99,public holiday,validation,Mon,Whit Monday
+XGBoost D,validation,2022-05-26,1463.42,1463.42,18.70,13.70,20.13,public holiday,validation,Thu,Ascension Day
+XGBoost D,validation,2022-04-18,1389.07,1389.06,18.80,5.70,21.48,public holiday,validation,Mon,Easter Monday
+XGBoost D,validation,2022-08-02,1243.66,1243.66,27.10,11.70,23.71,working day,validation,Tue,
+XGBoost D,validation,2022-08-01,1164.38,1164.38,22.10,11.90,20.02,working day,validation,Mon,
+XGBoost D,validation,2022-01-01,1129.54,1129.54,13.10,11.10,2.20,public holiday,validation,Sat,New Year's Day
+XGBoost D,validation,2022-04-04,1116.43,-1061.44,10.30,3.30,2.57,working day,validation,Mon,
+XGBoost D,validation,2021-12-25,1030.32,1025.87,4.00,-4.20,3.90,public holiday,validation,Sat,Christmas Day
+XGBoost D,validation,2022-06-04,1025.21,963.98,22.70,11.40,21.44,Saturday,validation,Sat,
+XGBoost D,validation,2022-06-12,1004.11,888.33,20.80,10.50,27.51,Sunday,validation,Sun,
+XGBoost D,validation,2022-05-27,983.74,969.61,15.60,12.10,23.19,day next to a holiday,validation,Fri,
+SARIMAX D,held-out year,2022-12-26,2296.12,2296.12,9.70,4.10,1.96,public holiday,held-out before change,Mon,Boxing Day
+SARIMAX D,held-out year,2023-04-01,2143.04,-2143.04,11.20,7.00,4.40,Saturday,held-out after change,Sat,
+SARIMAX D,held-out year,2023-04-27,1793.04,1793.04,13.00,-1.10,21.89,public holiday,held-out after change,Thu,King's Day
+SARIMAX D,held-out year,2023-05-18,1478.90,1478.90,15.40,3.80,24.30,public holiday,held-out after change,Thu,Ascension Day
+SARIMAX D,held-out year,2023-05-29,1452.89,1452.89,17.10,8.70,27.44,public holiday,held-out after change,Mon,Whit Monday
+SARIMAX D,held-out year,2023-02-26,1296.29,1182.14,6.30,-1.40,11.60,Sunday,held-out before change,Sun,
+SARIMAX D,held-out year,2023-09-23,1272.11,1272.11,17.00,9.60,10.08,Saturday,held-out after change,Sat,
+SARIMAX D,held-out year,2022-10-14,1254.23,-1254.23,15.70,8.30,2.63,working day,held-out before change,Fri,
+SARIMAX D,held-out year,2022-10-13,1242.75,-1093.85,14.80,6.30,3.38,working day,held-out before change,Thu,
+SARIMAX D,held-out year,2023-03-07,1212.30,-1212.30,4.90,-0.50,3.91,working day,held-out before change,Tue,
+SARIMAX D,held-out year,2023-03-15,1195.95,1189.70,8.40,0.60,14.45,working day,held-out before change,Wed,
+SARIMAX D,held-out year,2023-03-08,1173.07,-1173.07,2.80,-2.30,4.22,working day,held-out before change,Wed,
+SARIMAX D,validation,2022-03-31,1730.09,-1666.58,4.20,0.40,5.44,working day,validation,Thu,
+SARIMAX D,validation,2022-04-25,1685.75,-1685.75,10.40,7.10,4.82,working day,validation,Mon,
+SARIMAX D,validation,2022-04-18,1635.93,1594.39,18.80,5.70,21.48,public holiday,validation,Mon,Easter Monday
+SARIMAX D,validation,2022-04-27,1532.82,1532.14,12.90,0.70,20.29,public holiday,validation,Wed,King's Day
+SARIMAX D,validation,2022-07-21,1526.13,-1191.70,19.50,16.00,4.93,working day,validation,Thu,
+SARIMAX D,validation,2022-05-26,1521.69,1521.69,18.70,13.70,20.13,public holiday,validation,Thu,Ascension Day
+SARIMAX D,validation,2022-04-01,1453.90,-1453.90,4.40,-0.30,10.12,working day,validation,Fri,
+SARIMAX D,validation,2022-08-17,1390.78,-1156.09,21.10,17.60,7.06,working day,validation,Wed,
+SARIMAX D,validation,2022-06-05,1340.32,-1340.32,21.20,13.10,7.66,public holiday,validation,Sun,Pentecost Sunday
+SARIMAX D,validation,2022-07-31,1256.77,-1223.19,21.50,16.30,6.67,Sunday,validation,Sun,
+SARIMAX D,validation,2022-06-24,1252.49,-1252.49,22.30,17.00,14.44,working day,validation,Fri,
+SARIMAX D,validation,2022-04-04,1240.32,-1240.32,10.30,3.30,2.57,working day,validation,Mon,

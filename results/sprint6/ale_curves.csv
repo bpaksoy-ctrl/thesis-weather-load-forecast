@@ -1,0 +1,1101 @@
+model,feature,scope,point,value,ale_mw,n_rows_in_bin
+XGBoost D,temperature_fcst_c,all folds,0,-4.3910,651.1000,0
+XGBoost D,temperature_fcst_c,all folds,1,1.7294,317.4679,429
+XGBoost D,temperature_fcst_c,all folds,2,3.3049,160.4668,428
+XGBoost D,temperature_fcst_c,all folds,3,4.4856,91.9271,429
+XGBoost D,temperature_fcst_c,all folds,4,5.5254,59.7043,428
+XGBoost D,temperature_fcst_c,all folds,5,6.4032,11.6906,428
+XGBoost D,temperature_fcst_c,all folds,6,7.3938,-23.5865,429
+XGBoost D,temperature_fcst_c,all folds,7,8.1957,-50.0089,428
+XGBoost D,temperature_fcst_c,all folds,8,8.8973,-81.9565,428
+XGBoost D,temperature_fcst_c,all folds,9,9.9056,-162.6274,429
+XGBoost D,temperature_fcst_c,all folds,10,10.9326,-177.9466,428
+XGBoost D,temperature_fcst_c,all folds,11,11.9898,-195.3929,428
+XGBoost D,temperature_fcst_c,all folds,12,12.8770,-206.9778,429
+XGBoost D,temperature_fcst_c,all folds,13,13.9243,-216.9552,428
+XGBoost D,temperature_fcst_c,all folds,14,15.0703,-210.4411,428
+XGBoost D,temperature_fcst_c,all folds,15,16.1125,-181.0716,429
+XGBoost D,temperature_fcst_c,all folds,16,17.3712,-104.9446,428
+XGBoost D,temperature_fcst_c,all folds,17,18.6527,-15.9350,428
+XGBoost D,temperature_fcst_c,all folds,18,20.4369,36.6523,429
+XGBoost D,temperature_fcst_c,all folds,19,22.7089,309.1789,429
+XGBoost D,temperature_fcst_c,all folds,20,34.5607,629.1579,428
+XGBoost D,temperature_fcst_c,Fold 1,0,-4.3910,590.7288,0
+XGBoost D,temperature_fcst_c,Fold 1,1,1.7294,256.9558,188
+XGBoost D,temperature_fcst_c,Fold 1,2,3.3049,113.1042,154
+XGBoost D,temperature_fcst_c,Fold 1,3,4.4856,60.6362,162
+XGBoost D,temperature_fcst_c,Fold 1,4,5.5254,10.7030,120
+XGBoost D,temperature_fcst_c,Fold 1,5,6.4032,-12.8816,123
+XGBoost D,temperature_fcst_c,Fold 1,6,7.3938,-37.8799,132
+XGBoost D,temperature_fcst_c,Fold 1,7,8.1957,-45.0627,152
+XGBoost D,temperature_fcst_c,Fold 1,8,8.8973,-73.8342,174
+XGBoost D,temperature_fcst_c,Fold 1,9,9.9056,-111.6449,193
+XGBoost D,temperature_fcst_c,Fold 1,10,10.9326,-114.8949,187
+XGBoost D,temperature_fcst_c,Fold 1,11,11.9898,-118.0643,166
+XGBoost D,temperature_fcst_c,Fold 1,12,12.8770,-126.4109,135
+XGBoost D,temperature_fcst_c,Fold 1,13,13.9243,-136.5213,108
+XGBoost D,temperature_fcst_c,Fold 1,14,15.0703,-157.3065,65
+XGBoost D,temperature_fcst_c,Fold 1,15,16.1125,-147.8215,39
+XGBoost D,temperature_fcst_c,Fold 1,16,17.3712,-112.3576,13
+XGBoost D,temperature_fcst_c,Fold 1,17,18.6527,-70.7945,1
+XGBoost D,temperature_fcst_c,Fold 1,18,20.4369,-70.7945,0
+XGBoost D,temperature_fcst_c,Fold 1,19,22.7089,-70.7945,0
+XGBoost D,temperature_fcst_c,Fold 1,20,34.5607,-70.7945,0
+XGBoost D,temperature_fcst_c,Fold 2,0,-4.3910,662.3248,0
+XGBoost D,temperature_fcst_c,Fold 2,1,1.7294,312.9685,218
+XGBoost D,temperature_fcst_c,Fold 2,2,3.3049,135.7535,238
+XGBoost D,temperature_fcst_c,Fold 2,3,4.4856,51.7091,229
+XGBoost D,temperature_fcst_c,Fold 2,4,5.5254,18.4019,251
+XGBoost D,temperature_fcst_c,Fold 2,5,6.4032,-53.5694,242
+XGBoost D,temperature_fcst_c,Fold 2,6,7.3938,-96.9036,228
+XGBoost D,temperature_fcst_c,Fold 2,7,8.1957,-136.7174,195
+XGBoost D,temperature_fcst_c,Fold 2,8,8.8973,-180.8615,150
+XGBoost D,temperature_fcst_c,Fold 2,9,9.9056,-284.9178,102
+XGBoost D,temperature_fcst_c,Fold 2,10,10.9326,-334.7884,67
+XGBoost D,temperature_fcst_c,Fold 2,11,11.9898,-367.1660,77
+XGBoost D,temperature_fcst_c,Fold 2,12,12.8770,-404.2812,32
+XGBoost D,temperature_fcst_c,Fold 2,13,13.9243,-466.0099,27
+XGBoost D,temperature_fcst_c,Fold 2,14,15.0703,-474.2058,20
+XGBoost D,temperature_fcst_c,Fold 2,15,16.1125,-475.3269,14
+XGBoost D,temperature_fcst_c,Fold 2,16,17.3712,-472.7503,17
+XGBoost D,temperature_fcst_c,Fold 2,17,18.6527,-416.3888,5
+XGBoost D,temperature_fcst_c,Fold 2,18,20.4369,-416.3888,0
+XGBoost D,temperature_fcst_c,Fold 2,19,22.7089,-416.3888,0
+XGBoost D,temperature_fcst_c,Fold 2,20,34.5607,-416.3888,0
+XGBoost D,temperature_fcst_c,Fold 3,0,-4.3910,446.7234,0
+XGBoost D,temperature_fcst_c,Fold 3,1,1.7294,263.2800,23
+XGBoost D,temperature_fcst_c,Fold 3,2,3.3049,192.5616,29
+XGBoost D,temperature_fcst_c,Fold 3,3,4.4856,149.7099,31
+XGBoost D,temperature_fcst_c,Fold 3,4,5.5254,161.1615,51
+XGBoost D,temperature_fcst_c,Fold 3,5,6.4032,159.3392,53
+XGBoost D,temperature_fcst_c,Fold 3,6,7.3938,131.5821,60
+XGBoost D,temperature_fcst_c,Fold 3,7,8.1957,97.0471,64
+XGBoost D,temperature_fcst_c,Fold 3,8,8.8973,75.0094,91
+XGBoost D,temperature_fcst_c,Fold 3,9,9.9056,-62.2514,110
+XGBoost D,temperature_fcst_c,Fold 3,10,10.9326,-80.1253,118
+XGBoost D,temperature_fcst_c,Fold 3,11,11.9898,-108.3995,115
+XGBoost D,temperature_fcst_c,Fold 3,12,12.8770,-116.0700,145
+XGBoost D,temperature_fcst_c,Fold 3,13,13.9243,-130.5841,189
+XGBoost D,temperature_fcst_c,Fold 3,14,15.0703,-125.7883,197
+XGBoost D,temperature_fcst_c,Fold 3,15,16.1125,-95.2115,192
+XGBoost D,temperature_fcst_c,Fold 3,16,17.3712,-55.5357,183
+XGBoost D,temperature_fcst_c,Fold 3,17,18.6527,43.5410,159
+XGBoost D,temperature_fcst_c,Fold 3,18,20.4369,53.9274,138
+XGBoost D,temperature_fcst_c,Fold 3,19,22.7089,289.6986,109
+XGBoost D,temperature_fcst_c,Fold 3,20,34.5607,558.6926,79
+XGBoost D,temperature_fcst_c,Fold 4,0,-4.3910,47.5598,0
+XGBoost D,temperature_fcst_c,Fold 4,1,1.7294,47.5598,0
+XGBoost D,temperature_fcst_c,Fold 4,2,3.3049,-68.9126,7
+XGBoost D,temperature_fcst_c,Fold 4,3,4.4856,-115.9315,7
+XGBoost D,temperature_fcst_c,Fold 4,4,5.5254,-119.8158,6
+XGBoost D,temperature_fcst_c,Fold 4,5,6.4032,-133.3484,10
+XGBoost D,temperature_fcst_c,Fold 4,6,7.3938,-165.4006,9
+XGBoost D,temperature_fcst_c,Fold 4,7,8.1957,-179.6993,17
+XGBoost D,temperature_fcst_c,Fold 4,8,8.8973,-182.7982,13
+XGBoost D,temperature_fcst_c,Fold 4,9,9.9056,-249.3772,24
+XGBoost D,temperature_fcst_c,Fold 4,10,10.9326,-258.2779,56
+XGBoost D,temperature_fcst_c,Fold 4,11,11.9898,-275.3678,70
+XGBoost D,temperature_fcst_c,Fold 4,12,12.8770,-288.5577,117
+XGBoost D,temperature_fcst_c,Fold 4,13,13.9243,-276.7169,104
+XGBoost D,temperature_fcst_c,Fold 4,14,15.0703,-253.7154,146
+XGBoost D,temperature_fcst_c,Fold 4,15,16.1125,-219.0710,184
+XGBoost D,temperature_fcst_c,Fold 4,16,17.3712,-103.6439,215
+XGBoost D,temperature_fcst_c,Fold 4,17,18.6527,-19.9194,263
+XGBoost D,temperature_fcst_c,Fold 4,18,20.4369,52.6808,291
+XGBoost D,temperature_fcst_c,Fold 4,19,22.7089,337.7271,320
+XGBoost D,temperature_fcst_c,Fold 4,20,34.5607,669.2471,349
+XGBoost D,relative_humidity_fcst_pct,all folds,0,23.9192,-589.3555,0
+XGBoost D,relative_humidity_fcst_pct,all folds,1,48.2664,-481.2243,429
+XGBoost D,relative_humidity_fcst_pct,all folds,2,54.7603,-330.2868,428
+XGBoost D,relative_humidity_fcst_pct,all folds,3,59.0655,-231.3895,429
+XGBoost D,relative_humidity_fcst_pct,all folds,4,63.1880,-178.6852,428
+XGBoost D,relative_humidity_fcst_pct,all folds,5,67.0757,-108.8422,428
+XGBoost D,relative_humidity_fcst_pct,all folds,6,71.0135,-19.4043,429
+XGBoost D,relative_humidity_fcst_pct,all folds,7,74.2208,16.8917,428
+XGBoost D,relative_humidity_fcst_pct,all folds,8,77.5057,34.9676,428
+XGBoost D,relative_humidity_fcst_pct,all folds,9,80.4328,55.9972,429
+XGBoost D,relative_humidity_fcst_pct,all folds,10,82.8863,65.3301,428
+XGBoost D,relative_humidity_fcst_pct,all folds,11,85.1192,76.6950,428
+XGBoost D,relative_humidity_fcst_pct,all folds,12,87.2256,82.9988,429
+XGBoost D,relative_humidity_fcst_pct,all folds,13,89.1855,97.0324,428
+XGBoost D,relative_humidity_fcst_pct,all folds,14,90.6879,112.8990,428
+XGBoost D,relative_humidity_fcst_pct,all folds,15,92.2321,139.1789,429
+XGBoost D,relative_humidity_fcst_pct,all folds,16,93.4588,197.5337,428
+XGBoost D,relative_humidity_fcst_pct,all folds,17,94.6117,216.9151,428
+XGBoost D,relative_humidity_fcst_pct,all folds,18,95.7212,220.3568,429
+XGBoost D,relative_humidity_fcst_pct,all folds,19,97.1228,219.7650,428
+XGBoost D,relative_humidity_fcst_pct,all folds,20,99.9914,216.7948,429
+XGBoost D,relative_humidity_fcst_pct,Fold 1,0,23.9192,-489.3045,0
+XGBoost D,relative_humidity_fcst_pct,Fold 1,1,48.2664,-489.3045,0
+XGBoost D,relative_humidity_fcst_pct,Fold 1,2,54.7603,-463.3440,2
+XGBoost D,relative_humidity_fcst_pct,Fold 1,3,59.0655,-460.0497,17
+XGBoost D,relative_humidity_fcst_pct,Fold 1,4,63.1880,-400.3644,6
+XGBoost D,relative_humidity_fcst_pct,Fold 1,5,67.0757,-328.6901,28
+XGBoost D,relative_humidity_fcst_pct,Fold 1,6,71.0135,-213.1585,37
+XGBoost D,relative_humidity_fcst_pct,Fold 1,7,74.2208,-168.7082,47
+XGBoost D,relative_humidity_fcst_pct,Fold 1,8,77.5057,-120.9178,66
+XGBoost D,relative_humidity_fcst_pct,Fold 1,9,80.4328,-101.2775,80
+XGBoost D,relative_humidity_fcst_pct,Fold 1,10,82.8863,-80.1079,88
+XGBoost D,relative_humidity_fcst_pct,Fold 1,11,85.1192,-57.6581,99
+XGBoost D,relative_humidity_fcst_pct,Fold 1,12,87.2256,-48.2954,132
+XGBoost D,relative_humidity_fcst_pct,Fold 1,13,89.1855,-32.0394,130
+XGBoost D,relative_humidity_fcst_pct,Fold 1,14,90.6879,-16.4074,150
+XGBoost D,relative_humidity_fcst_pct,Fold 1,15,92.2321,16.7356,150
+XGBoost D,relative_humidity_fcst_pct,Fold 1,16,93.4588,66.4564,162
+XGBoost D,relative_humidity_fcst_pct,Fold 1,17,94.6117,91.1449,205
+XGBoost D,relative_humidity_fcst_pct,Fold 1,18,95.7212,97.6653,221
+XGBoost D,relative_humidity_fcst_pct,Fold 1,19,97.1228,93.6502,239
+XGBoost D,relative_humidity_fcst_pct,Fold 1,20,99.9914,88.4728,253
+XGBoost D,relative_humidity_fcst_pct,Fold 2,0,23.9192,-582.1175,0
+XGBoost D,relative_humidity_fcst_pct,Fold 2,1,48.2664,-448.9347,41
+XGBoost D,relative_humidity_fcst_pct,Fold 2,2,54.7603,-321.3405,63
+XGBoost D,relative_humidity_fcst_pct,Fold 2,3,59.0655,-277.4224,72
+XGBoost D,relative_humidity_fcst_pct,Fold 2,4,63.1880,-217.7523,64
+XGBoost D,relative_humidity_fcst_pct,Fold 2,5,67.0757,-137.6403,94
+XGBoost D,relative_humidity_fcst_pct,Fold 2,6,71.0135,-44.7245,84
+XGBoost D,relative_humidity_fcst_pct,Fold 2,7,74.2208,-1.8820,114
+XGBoost D,relative_humidity_fcst_pct,Fold 2,8,77.5057,18.4723,112
+XGBoost D,relative_humidity_fcst_pct,Fold 2,9,80.4328,28.1268,131
+XGBoost D,relative_humidity_fcst_pct,Fold 2,10,82.8863,29.5280,135
+XGBoost D,relative_humidity_fcst_pct,Fold 2,11,85.1192,34.9520,121
+XGBoost D,relative_humidity_fcst_pct,Fold 2,12,87.2256,36.5473,111
+XGBoost D,relative_humidity_fcst_pct,Fold 2,13,89.1855,45.7398,137
+XGBoost D,relative_humidity_fcst_pct,Fold 2,14,90.6879,53.1783,121
+XGBoost D,relative_humidity_fcst_pct,Fold 2,15,92.2321,69.0190,143
+XGBoost D,relative_humidity_fcst_pct,Fold 2,16,93.4588,122.4374,128
+XGBoost D,relative_humidity_fcst_pct,Fold 2,17,94.6117,137.4488,107
+XGBoost D,relative_humidity_fcst_pct,Fold 2,18,95.7212,138.9171,107
+XGBoost D,relative_humidity_fcst_pct,Fold 2,19,97.1228,145.8939,98
+XGBoost D,relative_humidity_fcst_pct,Fold 2,20,99.9914,145.9144,129
+XGBoost D,relative_humidity_fcst_pct,Fold 3,0,23.9192,-496.9995,0
+XGBoost D,relative_humidity_fcst_pct,Fold 3,1,48.2664,-386.9765,189
+XGBoost D,relative_humidity_fcst_pct,Fold 3,2,54.7603,-217.2531,179
+XGBoost D,relative_humidity_fcst_pct,Fold 3,3,59.0655,-110.2798,167
+XGBoost D,relative_humidity_fcst_pct,Fold 3,4,63.1880,-76.7739,176
+XGBoost D,relative_humidity_fcst_pct,Fold 3,5,67.0757,1.6842,153
+XGBoost D,relative_humidity_fcst_pct,Fold 3,6,71.0135,80.5634,149
+XGBoost D,relative_humidity_fcst_pct,Fold 3,7,74.2208,104.6131,132
+XGBoost D,relative_humidity_fcst_pct,Fold 3,8,77.5057,107.5993,120
+XGBoost D,relative_humidity_fcst_pct,Fold 3,9,80.4328,124.0784,113
+XGBoost D,relative_humidity_fcst_pct,Fold 3,10,82.8863,126.1912,100
+XGBoost D,relative_humidity_fcst_pct,Fold 3,11,85.1192,136.1730,104
+XGBoost D,relative_humidity_fcst_pct,Fold 3,12,87.2256,141.3572,92
+XGBoost D,relative_humidity_fcst_pct,Fold 3,13,89.1855,154.8176,81
+XGBoost D,relative_humidity_fcst_pct,Fold 3,14,90.6879,171.0410,75
+XGBoost D,relative_humidity_fcst_pct,Fold 3,15,92.2321,207.2604,77
+XGBoost D,relative_humidity_fcst_pct,Fold 3,16,93.4588,295.8121,68
+XGBoost D,relative_humidity_fcst_pct,Fold 3,17,94.6117,301.6412,71
+XGBoost D,relative_humidity_fcst_pct,Fold 3,18,95.7212,298.2881,40
+XGBoost D,relative_humidity_fcst_pct,Fold 3,19,97.1228,300.2106,31
+XGBoost D,relative_humidity_fcst_pct,Fold 3,20,99.9914,300.3353,19
+XGBoost D,relative_humidity_fcst_pct,Fold 4,0,23.9192,-522.7859,0
+XGBoost D,relative_humidity_fcst_pct,Fold 4,1,48.2664,-421.6127,199
+XGBoost D,relative_humidity_fcst_pct,Fold 4,2,54.7603,-279.5997,184
+XGBoost D,relative_humidity_fcst_pct,Fold 4,3,59.0655,-156.2221,173
+XGBoost D,relative_humidity_fcst_pct,Fold 4,4,63.1880,-87.6321,182
+XGBoost D,relative_humidity_fcst_pct,Fold 4,5,67.0757,-33.0484,153
+XGBoost D,relative_humidity_fcst_pct,Fold 4,6,71.0135,58.3748,159
+XGBoost D,relative_humidity_fcst_pct,Fold 4,7,74.2208,98.2778,135
+XGBoost D,relative_humidity_fcst_pct,Fold 4,8,77.5057,113.2337,130
+XGBoost D,relative_humidity_fcst_pct,Fold 4,9,80.4328,154.4109,105
+XGBoost D,relative_humidity_fcst_pct,Fold 4,10,82.8863,170.8977,105
+XGBoost D,relative_humidity_fcst_pct,Fold 4,11,85.1192,180.0057,104
+XGBoost D,relative_humidity_fcst_pct,Fold 4,12,87.2256,188.6702,94
+XGBoost D,relative_humidity_fcst_pct,Fold 4,13,89.1855,207.9627,80
+XGBoost D,relative_humidity_fcst_pct,Fold 4,14,90.6879,236.3689,82
+XGBoost D,relative_humidity_fcst_pct,Fold 4,15,92.2321,257.5299,59
+XGBoost D,relative_humidity_fcst_pct,Fold 4,16,93.4588,315.5588,70
+XGBoost D,relative_humidity_fcst_pct,Fold 4,17,94.6117,342.5370,45
+XGBoost D,relative_humidity_fcst_pct,Fold 4,18,95.7212,342.7421,61
+XGBoost D,relative_humidity_fcst_pct,Fold 4,19,97.1228,342.1253,60
+XGBoost D,relative_humidity_fcst_pct,Fold 4,20,99.9914,343.2191,28
+XGBoost D,solar_radiation_fcst_j_m2,all folds,0,0.0000,177.9464,0
+XGBoost D,solar_radiation_fcst_j_m2,all folds,1,373.1969,267.7213,3856
+XGBoost D,solar_radiation_fcst_j_m2,all folds,2,12691.0000,394.5190,428
+XGBoost D,solar_radiation_fcst_j_m2,all folds,3,54263.0094,465.1001,428
+XGBoost D,solar_radiation_fcst_j_m2,all folds,4,123219.0500,403.5177,429
+XGBoost D,solar_radiation_fcst_j_m2,all folds,5,232948.8500,280.0551,428
+XGBoost D,solar_radiation_fcst_j_m2,all folds,6,402522.0000,166.1453,428
+XGBoost D,solar_radiation_fcst_j_m2,all folds,7,619561.9375,4.7788,429
+XGBoost D,solar_radiation_fcst_j_m2,all folds,8,916648.4000,-209.1348,428
+XGBoost D,solar_radiation_fcst_j_m2,all folds,9,1304723.6000,-471.5589,428
+XGBoost D,solar_radiation_fcst_j_m2,all folds,10,1757078.2000,-985.1240,429
+XGBoost D,solar_radiation_fcst_j_m2,all folds,11,2263667.5500,-1302.1313,428
+XGBoost D,solar_radiation_fcst_j_m2,all folds,12,3251113.0000,-1767.0842,429
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,0,0.0000,-13.9751,0
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,1,373.1969,111.7359,1260
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,2,12691.0000,238.4006,105
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,3,54263.0094,236.1082,133
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,4,123219.0500,145.6972,127
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,5,232948.8500,-6.5177,140
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,6,402522.0000,-132.6213,106
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,7,619561.9375,-330.9284,79
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,8,916648.4000,-661.3331,78
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,9,1304723.6000,-914.6643,50
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,10,1757078.2000,-1366.3617,26
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,11,2263667.5500,-1653.0085,8
+XGBoost D,solar_radiation_fcst_j_m2,Fold 1,12,3251113.0000,-1653.0085,0
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,0,0.0000,163.7446,0
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,1,373.1969,230.6855,1165
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,2,12691.0000,311.1811,97
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,3,54263.0094,339.7513,112
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,4,123219.0500,250.7739,128
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,5,232948.8500,114.9430,102
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,6,402522.0000,-44.5945,90
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,7,619561.9375,-344.0624,98
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,8,916648.4000,-599.2487,80
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,9,1304723.6000,-969.4843,75
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,10,1757078.2000,-1418.4566,75
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,11,2263667.5500,-1756.8035,81
+XGBoost D,solar_radiation_fcst_j_m2,Fold 2,12,3251113.0000,-2320.7943,9
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,0,0.0000,131.1786,0
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,1,373.1969,222.6861,656
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,2,12691.0000,409.2577,111
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,3,54263.0094,591.8192,109
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,4,123219.0500,606.7494,79
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,5,232948.8500,530.7045,91
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,6,402522.0000,445.4400,125
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,7,619561.9375,344.3469,125
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,8,916648.4000,171.2058,131
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,9,1304723.6000,-85.6292,150
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,10,1757078.2000,-676.4087,158
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,11,2263667.5500,-904.5341,155
+XGBoost D,solar_radiation_fcst_j_m2,Fold 3,12,3251113.0000,-1311.9734,246
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,0,0.0000,264.2976,0
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,1,373.1969,328.5052,775
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,2,12691.0000,436.7843,115
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,3,54263.0094,536.9808,74
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,4,123219.0500,487.2226,95
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,5,232948.8500,373.9903,95
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,6,402522.0000,277.0746,107
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,7,619561.9375,185.9292,127
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,8,916648.4000,22.7128,139
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,9,1304723.6000,-195.3135,153
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,10,1757078.2000,-675.0737,170
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,11,2263667.5500,-1058.8800,184
+XGBoost D,solar_radiation_fcst_j_m2,Fold 4,12,3251113.0000,-1600.0229,174
+SARIMAX D,temperature_fcst_c,all folds,0,-4.3910,387.4014,0
+SARIMAX D,temperature_fcst_c,all folds,1,1.7294,238.6741,429
+SARIMAX D,temperature_fcst_c,all folds,2,3.3049,200.5062,428
+SARIMAX D,temperature_fcst_c,all folds,3,4.4856,171.8792,429
+SARIMAX D,temperature_fcst_c,all folds,4,5.5254,146.8016,428
+SARIMAX D,temperature_fcst_c,all folds,5,6.4032,125.6132,428
+SARIMAX D,temperature_fcst_c,all folds,6,7.3938,101.6860,429
+SARIMAX D,temperature_fcst_c,all folds,7,8.1957,82.2530,428
+SARIMAX D,temperature_fcst_c,all folds,8,8.8973,65.2281,428
+SARIMAX D,temperature_fcst_c,all folds,9,9.9056,40.6842,429
+SARIMAX D,temperature_fcst_c,all folds,10,10.9326,15.6019,428
+SARIMAX D,temperature_fcst_c,all folds,11,11.9898,-10.2021,428
+SARIMAX D,temperature_fcst_c,all folds,12,12.8770,-31.8983,429
+SARIMAX D,temperature_fcst_c,all folds,13,13.9243,-57.3652,428
+SARIMAX D,temperature_fcst_c,all folds,14,15.0703,-85.2406,428
+SARIMAX D,temperature_fcst_c,all folds,15,16.1125,-110.6420,429
+SARIMAX D,temperature_fcst_c,all folds,16,17.3712,-141.3593,428
+SARIMAX D,temperature_fcst_c,all folds,17,18.6527,-172.7998,428
+SARIMAX D,temperature_fcst_c,all folds,18,20.4369,-216.7415,429
+SARIMAX D,temperature_fcst_c,all folds,19,22.7089,-272.9391,429
+SARIMAX D,temperature_fcst_c,all folds,20,34.5607,-567.3818,428
+SARIMAX D,temperature_fcst_c,Fold 1,0,-4.3910,301.9818,0
+SARIMAX D,temperature_fcst_c,Fold 1,1,1.7294,149.1205,188
+SARIMAX D,temperature_fcst_c,Fold 1,2,3.3049,109.7719,154
+SARIMAX D,temperature_fcst_c,Fold 1,3,4.4856,80.2836,162
+SARIMAX D,temperature_fcst_c,Fold 1,4,5.5254,54.3137,120
+SARIMAX D,temperature_fcst_c,Fold 1,5,6.4032,32.3892,123
+SARIMAX D,temperature_fcst_c,Fold 1,6,7.3938,7.6483,132
+SARIMAX D,temperature_fcst_c,Fold 1,7,8.1957,-12.3802,152
+SARIMAX D,temperature_fcst_c,Fold 1,8,8.8973,-29.9025,174
+SARIMAX D,temperature_fcst_c,Fold 1,9,9.9056,-55.0855,193
+SARIMAX D,temperature_fcst_c,Fold 1,10,10.9326,-80.7362,187
+SARIMAX D,temperature_fcst_c,Fold 1,11,11.9898,-107.1385,166
+SARIMAX D,temperature_fcst_c,Fold 1,12,12.8770,-129.2980,135
+SARIMAX D,temperature_fcst_c,Fold 1,13,13.9243,-155.4558,108
+SARIMAX D,temperature_fcst_c,Fold 1,14,15.0703,-184.0775,65
+SARIMAX D,temperature_fcst_c,Fold 1,15,16.1125,-210.1072,39
+SARIMAX D,temperature_fcst_c,Fold 1,16,17.3712,-241.5436,13
+SARIMAX D,temperature_fcst_c,Fold 1,17,18.6527,-273.5498,1
+SARIMAX D,temperature_fcst_c,Fold 1,18,20.4369,-273.5498,0
+SARIMAX D,temperature_fcst_c,Fold 1,19,22.7089,-273.5498,0
+SARIMAX D,temperature_fcst_c,Fold 1,20,34.5607,-273.5498,0
+SARIMAX D,temperature_fcst_c,Fold 2,0,-4.3910,244.8433,0
+SARIMAX D,temperature_fcst_c,Fold 2,1,1.7294,99.2055,218
+SARIMAX D,temperature_fcst_c,Fold 2,2,3.3049,61.7163,238
+SARIMAX D,temperature_fcst_c,Fold 2,3,4.4856,33.6216,229
+SARIMAX D,temperature_fcst_c,Fold 2,4,5.5254,8.8789,251
+SARIMAX D,temperature_fcst_c,Fold 2,5,6.4032,-12.0096,242
+SARIMAX D,temperature_fcst_c,Fold 2,6,7.3938,-35.5814,228
+SARIMAX D,temperature_fcst_c,Fold 2,7,8.1957,-54.6634,195
+SARIMAX D,temperature_fcst_c,Fold 2,8,8.8973,-71.3577,150
+SARIMAX D,temperature_fcst_c,Fold 2,9,9.9056,-95.3506,102
+SARIMAX D,temperature_fcst_c,Fold 2,10,10.9326,-119.7892,67
+SARIMAX D,temperature_fcst_c,Fold 2,11,11.9898,-144.9438,77
+SARIMAX D,temperature_fcst_c,Fold 2,12,12.8770,-166.0562,32
+SARIMAX D,temperature_fcst_c,Fold 2,13,13.9243,-190.9778,27
+SARIMAX D,temperature_fcst_c,Fold 2,14,15.0703,-218.2471,20
+SARIMAX D,temperature_fcst_c,Fold 2,15,16.1125,-243.0467,14
+SARIMAX D,temperature_fcst_c,Fold 2,16,17.3712,-272.9975,17
+SARIMAX D,temperature_fcst_c,Fold 2,17,18.6527,-303.4913,5
+SARIMAX D,temperature_fcst_c,Fold 2,18,20.4369,-303.4913,0
+SARIMAX D,temperature_fcst_c,Fold 2,19,22.7089,-303.4913,0
+SARIMAX D,temperature_fcst_c,Fold 2,20,34.5607,-303.4913,0
+SARIMAX D,temperature_fcst_c,Fold 3,0,-4.3910,428.1331,0
+SARIMAX D,temperature_fcst_c,Fold 3,1,1.7294,283.9137,23
+SARIMAX D,temperature_fcst_c,Fold 3,2,3.3049,246.7896,29
+SARIMAX D,temperature_fcst_c,Fold 3,3,4.4856,218.9685,31
+SARIMAX D,temperature_fcst_c,Fold 3,4,5.5254,194.4667,51
+SARIMAX D,temperature_fcst_c,Fold 3,5,6.4032,173.7817,53
+SARIMAX D,temperature_fcst_c,Fold 3,6,7.3938,150.4395,60
+SARIMAX D,temperature_fcst_c,Fold 3,7,8.1957,131.5433,64
+SARIMAX D,temperature_fcst_c,Fold 3,8,8.8973,115.0116,91
+SARIMAX D,temperature_fcst_c,Fold 3,9,9.9056,91.2523,110
+SARIMAX D,temperature_fcst_c,Fold 3,10,10.9326,67.0517,118
+SARIMAX D,temperature_fcst_c,Fold 3,11,11.9898,42.1421,115
+SARIMAX D,temperature_fcst_c,Fold 3,12,12.8770,21.2354,145
+SARIMAX D,temperature_fcst_c,Fold 3,13,13.9243,-3.4435,189
+SARIMAX D,temperature_fcst_c,Fold 3,14,15.0703,-30.4472,197
+SARIMAX D,temperature_fcst_c,Fold 3,15,16.1125,-55.0053,192
+SARIMAX D,temperature_fcst_c,Fold 3,16,17.3712,-84.6645,183
+SARIMAX D,temperature_fcst_c,Fold 3,17,18.6527,-114.8613,159
+SARIMAX D,temperature_fcst_c,Fold 3,18,20.4369,-156.9032,138
+SARIMAX D,temperature_fcst_c,Fold 3,19,22.7089,-210.4405,109
+SARIMAX D,temperature_fcst_c,Fold 3,20,34.5607,-489.7132,79
+SARIMAX D,temperature_fcst_c,Fold 4,0,-4.3910,421.0295,0
+SARIMAX D,temperature_fcst_c,Fold 4,1,1.7294,421.0295,0
+SARIMAX D,temperature_fcst_c,Fold 4,2,3.3049,381.4324,7
+SARIMAX D,temperature_fcst_c,Fold 4,3,4.4856,351.7579,7
+SARIMAX D,temperature_fcst_c,Fold 4,4,5.5254,325.6240,6
+SARIMAX D,temperature_fcst_c,Fold 4,5,6.4032,303.5611,10
+SARIMAX D,temperature_fcst_c,Fold 4,6,7.3938,278.6639,9
+SARIMAX D,temperature_fcst_c,Fold 4,7,8.1957,258.5090,17
+SARIMAX D,temperature_fcst_c,Fold 4,8,8.8973,240.8760,13
+SARIMAX D,temperature_fcst_c,Fold 4,9,9.9056,215.5339,24
+SARIMAX D,temperature_fcst_c,Fold 4,10,10.9326,189.7212,56
+SARIMAX D,temperature_fcst_c,Fold 4,11,11.9898,163.1522,70
+SARIMAX D,temperature_fcst_c,Fold 4,12,12.8770,140.8528,117
+SARIMAX D,temperature_fcst_c,Fold 4,13,13.9243,114.5298,104
+SARIMAX D,temperature_fcst_c,Fold 4,14,15.0703,85.7273,146
+SARIMAX D,temperature_fcst_c,Fold 4,15,16.1125,59.5333,184
+SARIMAX D,temperature_fcst_c,Fold 4,16,17.3712,27.8983,215
+SARIMAX D,temperature_fcst_c,Fold 4,17,18.6527,-4.3100,263
+SARIMAX D,temperature_fcst_c,Fold 4,18,20.4369,-49.1526,291
+SARIMAX D,temperature_fcst_c,Fold 4,19,22.7089,-106.2563,320
+SARIMAX D,temperature_fcst_c,Fold 4,20,34.5607,-404.1329,349
+SARIMAX D,relative_humidity_fcst_pct,all folds,0,23.9192,-96.4257,0
+SARIMAX D,relative_humidity_fcst_pct,all folds,1,48.2664,-53.7447,429
+SARIMAX D,relative_humidity_fcst_pct,all folds,2,54.7603,-42.2198,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,3,59.0655,-34.5649,429
+SARIMAX D,relative_humidity_fcst_pct,all folds,4,63.1880,-27.2518,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,5,67.0757,-20.2599,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,6,71.0135,-13.2468,429
+SARIMAX D,relative_humidity_fcst_pct,all folds,7,74.2208,-7.4448,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,8,77.5057,-1.5380,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,9,80.4328,3.7989,429
+SARIMAX D,relative_humidity_fcst_pct,all folds,10,82.8863,8.2546,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,11,85.1192,12.2854,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,12,87.2256,16.0511,429
+SARIMAX D,relative_humidity_fcst_pct,all folds,13,89.1855,19.6031,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,14,90.6879,22.2906,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,15,92.2321,25.1078,429
+SARIMAX D,relative_humidity_fcst_pct,all folds,16,93.4588,27.3103,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,17,94.6117,29.3707,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,18,95.7212,31.3135,429
+SARIMAX D,relative_humidity_fcst_pct,all folds,19,97.1228,33.7437,428
+SARIMAX D,relative_humidity_fcst_pct,all folds,20,99.9914,38.8230,429
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,0,23.9192,-67.4462,0
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,1,48.2664,-67.4462,0
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,2,54.7603,-56.8739,2
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,3,59.0655,-49.8652,17
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,4,63.1880,-43.1538,6
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,5,67.0757,-36.8246,28
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,6,71.0135,-30.4137,37
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,7,74.2208,-25.1923,47
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,8,77.5057,-19.8446,66
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,9,80.4328,-15.0792,80
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,10,82.8863,-11.0849,88
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,11,85.1192,-7.4498,99
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,12,87.2256,-4.0205,132
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,13,89.1855,-0.8298,130
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,14,90.6879,1.6162,150
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,15,92.2321,4.1301,150
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,16,93.4588,6.1272,162
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,17,94.6117,8.0041,205
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,18,95.7212,9.8104,221
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,19,97.1228,12.0921,239
+SARIMAX D,relative_humidity_fcst_pct,Fold 1,20,99.9914,16.7623,253
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,0,23.9192,-120.9327,0
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,1,48.2664,-70.1075,41
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,2,54.7603,-56.5511,63
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,3,59.0655,-47.5641,72
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,4,63.1880,-38.9582,64
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,5,67.0757,-30.8425,94
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,6,71.0135,-22.6221,84
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,7,74.2208,-15.9268,114
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,8,77.5057,-9.0697,112
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,9,80.4328,-2.9592,131
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,10,82.8863,2.1625,135
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,11,85.1192,6.8237,121
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,12,87.2256,11.2210,111
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,13,89.1855,15.3122,137
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,14,90.6879,18.4487,121
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,15,92.2321,21.6722,143
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,16,93.4588,24.2330,128
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,17,94.6117,26.6397,107
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,18,95.7212,28.9558,107
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,19,97.1228,31.8816,98
+SARIMAX D,relative_humidity_fcst_pct,Fold 2,20,99.9914,37.8699,129
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,0,23.9192,-95.0552,0
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,1,48.2664,-45.8672,189
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,2,54.7603,-32.7475,179
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,3,59.0655,-24.0500,167
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,4,63.1880,-15.7213,176
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,5,67.0757,-7.8671,153
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,6,71.0135,0.0885,149
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,7,74.2208,6.5681,132
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,8,77.5057,13.2044,120
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,9,80.4328,19.1181,113
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,10,82.8863,24.0748,100
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,11,85.1192,28.5858,104
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,12,87.2256,32.8415,92
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,13,89.1855,36.8009,81
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,14,90.6879,39.8363,75
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,15,92.2321,42.9560,77
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,16,93.4588,45.4343,68
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,17,94.6117,47.7635,71
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,18,95.7212,50.0049,40
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,19,97.1228,52.8365,31
+SARIMAX D,relative_humidity_fcst_pct,Fold 3,20,99.9914,58.6320,19
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,0,23.9192,-67.3924,0
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,1,48.2664,-32.5694,199
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,2,54.7603,-23.2812,184
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,3,59.0655,-17.1237,173
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,4,63.1880,-11.2274,182
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,5,67.0757,-5.6669,153
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,6,71.0135,-0.0347,159
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,7,74.2208,4.5526,135
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,8,77.5057,9.2508,130
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,9,80.4328,13.4374,105
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,10,82.8863,16.9465,105
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,11,85.1192,20.1402,104
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,12,87.2256,23.1530,94
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,13,89.1855,25.9561,80
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,14,90.6879,28.1050,82
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,15,92.2321,30.3137,59
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,16,93.4588,32.0682,70
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,17,94.6117,33.7172,45
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,18,95.7212,35.3040,61
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,19,97.1228,37.3087,60
+SARIMAX D,relative_humidity_fcst_pct,Fold 4,20,99.9914,41.4116,28
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,0,0.0000,41.1234,0
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,1,373.1969,41.0922,3856
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,2,12691.0000,40.0300,428
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,3,54263.0094,36.5121,428
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,4,123219.0500,30.6952,429
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,5,232948.8500,21.4533,428
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,6,402522.0000,6.7947,428
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,7,619561.9375,-12.2290,429
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,8,916648.4000,-38.3798,428
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,9,1304723.6000,-73.1814,428
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,10,1757078.2000,-114.3183,429
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,11,2263667.5500,-160.7690,428
+SARIMAX D,solar_radiation_fcst_j_m2,all folds,12,3251113.0000,-253.7547,429
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,0,0.0000,9.6005,0
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,1,373.1969,9.5741,1260
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,2,12691.0000,8.7038,105
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,3,54263.0094,5.7664,133
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,4,123219.0500,0.8940,127
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,5,232948.8500,-6.8594,140
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,6,402522.0000,-18.8412,106
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,7,619561.9375,-34.1770,79
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,8,916648.4000,-55.1688,78
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,9,1304723.6000,-82.5897,50
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,10,1757078.2000,-114.5525,26
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,11,2263667.5500,-150.3475,8
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 1,12,3251113.0000,-150.3475,0
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,0,0.0000,22.5960,0
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,1,373.1969,22.5642,1165
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,2,12691.0000,21.5145,97
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,3,54263.0094,17.9720,112
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,4,123219.0500,12.0959,128
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,5,232948.8500,2.7452,102
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,6,402522.0000,-11.7050,90
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,7,619561.9375,-30.2001,98
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,8,916648.4000,-55.5163,80
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,9,1304723.6000,-88.5862,75
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,10,1757078.2000,-127.1337,75
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,11,2263667.5500,-170.3027,81
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 2,12,3251113.0000,-254.4480,9
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,0,0.0000,73.5537,0
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,1,373.1969,73.5177,656
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,2,12691.0000,72.3307,111
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,3,54263.0094,68.3246,109
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,4,123219.0500,61.6795,79
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,5,232948.8500,51.1052,91
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,6,402522.0000,34.7640,125
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,7,619561.9375,13.8486,125
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,8,916648.4000,-14.7807,131
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,9,1304723.6000,-52.1782,150
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,10,1757078.2000,-95.7701,158
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,11,2263667.5500,-144.5884,155
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 3,12,3251113.0000,-239.7453,246
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,0,0.0000,62.7671,0
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,1,373.1969,62.7329,775
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,2,12691.0000,61.6056,115
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,3,54263.0094,57.8008,74
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,4,123219.0500,51.4898,95
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,5,232948.8500,41.4470,95
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,6,402522.0000,25.9273,107
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,7,619561.9375,6.0633,127
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,8,916648.4000,-21.1268,139
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,9,1304723.6000,-56.6444,153
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,10,1757078.2000,-98.0450,170
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,11,2263667.5500,-144.4092,184
+SARIMAX D,solar_radiation_fcst_j_m2,Fold 4,12,3251113.0000,-234.7826,174
+Polynomial LR D,temperature_fcst_c,all folds,0,-4.3910,1130.4672,0
+Polynomial LR D,temperature_fcst_c,all folds,1,1.7294,365.3598,429
+Polynomial LR D,temperature_fcst_c,all folds,2,3.3049,217.7698,428
+Polynomial LR D,temperature_fcst_c,all folds,3,4.4856,120.2377,429
+Polynomial LR D,temperature_fcst_c,all folds,4,5.5254,43.9896,428
+Polynomial LR D,temperature_fcst_c,all folds,5,6.4032,-13.5997,428
+Polynomial LR D,temperature_fcst_c,all folds,6,7.3938,-71.1579,429
+Polynomial LR D,temperature_fcst_c,all folds,7,8.1957,-111.9688,428
+Polynomial LR D,temperature_fcst_c,all folds,8,8.8973,-143.4342,428
+Polynomial LR D,temperature_fcst_c,all folds,9,9.9056,-181.5510,429
+Polynomial LR D,temperature_fcst_c,all folds,10,10.9326,-211.3826,428
+Polynomial LR D,temperature_fcst_c,all folds,11,11.9898,-232.7835,428
+Polynomial LR D,temperature_fcst_c,all folds,12,12.8770,-242.7869,429
+Polynomial LR D,temperature_fcst_c,all folds,13,13.9243,-246.2329,428
+Polynomial LR D,temperature_fcst_c,all folds,14,15.0703,-238.5194,428
+Polynomial LR D,temperature_fcst_c,all folds,15,16.1125,-221.1135,429
+Polynomial LR D,temperature_fcst_c,all folds,16,17.3712,-187.0005,428
+Polynomial LR D,temperature_fcst_c,all folds,17,18.6527,-136.9593,428
+Polynomial LR D,temperature_fcst_c,all folds,18,20.4369,-42.6522,429
+Polynomial LR D,temperature_fcst_c,all folds,19,22.7089,118.9144,429
+Polynomial LR D,temperature_fcst_c,all folds,20,34.5607,1698.3741,428
+Polynomial LR D,temperature_fcst_c,Fold 1,0,-4.3910,1161.1492,0
+Polynomial LR D,temperature_fcst_c,Fold 1,1,1.7294,380.9329,188
+Polynomial LR D,temperature_fcst_c,Fold 1,2,3.3049,229.9071,154
+Polynomial LR D,temperature_fcst_c,Fold 1,3,4.4856,130.0962,162
+Polynomial LR D,temperature_fcst_c,Fold 1,4,5.5254,51.6797,120
+Polynomial LR D,temperature_fcst_c,Fold 1,5,6.4032,-7.6056,123
+Polynomial LR D,temperature_fcst_c,Fold 1,6,7.3938,-66.9028,132
+Polynomial LR D,temperature_fcst_c,Fold 1,7,8.1957,-108.9998,152
+Polynomial LR D,temperature_fcst_c,Fold 1,8,8.8973,-141.4957,174
+Polynomial LR D,temperature_fcst_c,Fold 1,9,9.9056,-181.1156,193
+Polynomial LR D,temperature_fcst_c,Fold 1,10,10.9326,-212.8834,187
+Polynomial LR D,temperature_fcst_c,Fold 1,11,11.9898,-236.5304,166
+Polynomial LR D,temperature_fcst_c,Fold 1,12,12.8770,-249.2900,135
+Polynomial LR D,temperature_fcst_c,Fold 1,13,13.9243,-256.0277,108
+Polynomial LR D,temperature_fcst_c,Fold 1,14,15.0703,-253.0736,65
+Polynomial LR D,temperature_fcst_c,Fold 1,15,16.1125,-241.0178,39
+Polynomial LR D,temperature_fcst_c,Fold 1,16,17.3712,-214.5597,13
+Polynomial LR D,temperature_fcst_c,Fold 1,17,18.6527,-174.2483,1
+Polynomial LR D,temperature_fcst_c,Fold 1,18,20.4369,-174.2483,0
+Polynomial LR D,temperature_fcst_c,Fold 1,19,22.7089,-174.2483,0
+Polynomial LR D,temperature_fcst_c,Fold 1,20,34.5607,-174.2483,0
+Polynomial LR D,temperature_fcst_c,Fold 2,0,-4.3910,1033.9206,0
+Polynomial LR D,temperature_fcst_c,Fold 2,1,1.7294,280.1570,218
+Polynomial LR D,temperature_fcst_c,Fold 2,2,3.3049,134.3752,238
+Polynomial LR D,temperature_fcst_c,Fold 2,3,4.4856,38.0740,229
+Polynomial LR D,temperature_fcst_c,Fold 2,4,5.5254,-37.5496,251
+Polynomial LR D,temperature_fcst_c,Fold 2,5,6.4032,-94.6944,242
+Polynomial LR D,temperature_fcst_c,Fold 2,6,7.3938,-151.8150,228
+Polynomial LR D,temperature_fcst_c,Fold 2,7,8.1957,-192.3356,195
+Polynomial LR D,temperature_fcst_c,Fold 2,8,8.8973,-223.5886,150
+Polynomial LR D,temperature_fcst_c,Fold 2,9,9.9056,-261.6446,102
+Polynomial LR D,temperature_fcst_c,Fold 2,10,10.9326,-292.0894,67
+Polynomial LR D,temperature_fcst_c,Fold 2,11,11.9898,-314.6591,77
+Polynomial LR D,temperature_fcst_c,Fold 2,12,12.8770,-326.7372,32
+Polynomial LR D,temperature_fcst_c,Fold 2,13,13.9243,-332.9320,27
+Polynomial LR D,temperature_fcst_c,Fold 2,14,15.0703,-329.7084,20
+Polynomial LR D,temperature_fcst_c,Fold 2,15,16.1125,-317.7019,14
+Polynomial LR D,temperature_fcst_c,Fold 2,16,17.3712,-291.6772,17
+Polynomial LR D,temperature_fcst_c,Fold 2,17,18.6527,-252.2273,5
+Polynomial LR D,temperature_fcst_c,Fold 2,18,20.4369,-252.2273,0
+Polynomial LR D,temperature_fcst_c,Fold 2,19,22.7089,-252.2273,0
+Polynomial LR D,temperature_fcst_c,Fold 2,20,34.5607,-252.2273,0
+Polynomial LR D,temperature_fcst_c,Fold 3,0,-4.3910,1216.9392,0
+Polynomial LR D,temperature_fcst_c,Fold 3,1,1.7294,467.8133,23
+Polynomial LR D,temperature_fcst_c,Fold 3,2,3.3049,323.6050,29
+Polynomial LR D,temperature_fcst_c,Fold 3,3,4.4856,228.5849,31
+Polynomial LR D,temperature_fcst_c,Fold 3,4,5.5254,154.1618,51
+Polynomial LR D,temperature_fcst_c,Fold 3,5,6.4032,98.0833,53
+Polynomial LR D,temperature_fcst_c,Fold 3,6,7.3938,42.2238,60
+Polynomial LR D,temperature_fcst_c,Fold 3,7,8.1957,2.7691,64
+Polynomial LR D,temperature_fcst_c,Fold 3,8,8.8973,-27.5182,91
+Polynomial LR D,temperature_fcst_c,Fold 3,9,9.9056,-64.1325,110
+Polynomial LR D,temperature_fcst_c,Fold 3,10,10.9326,-93.0434,118
+Polynomial LR D,temperature_fcst_c,Fold 3,11,11.9898,-113.9652,115
+Polynomial LR D,temperature_fcst_c,Fold 3,12,12.8770,-124.6062,145
+Polynomial LR D,temperature_fcst_c,Fold 3,13,13.9243,-129.0412,189
+Polynomial LR D,temperature_fcst_c,Fold 3,14,15.0703,-123.8133,197
+Polynomial LR D,temperature_fcst_c,Fold 3,15,16.1125,-109.9126,192
+Polynomial LR D,temperature_fcst_c,Fold 3,16,17.3712,-81.5095,183
+Polynomial LR D,temperature_fcst_c,Fold 3,17,18.6527,-39.5363,159
+Polynomial LR D,temperature_fcst_c,Fold 3,18,20.4369,40.8384,138
+Polynomial LR D,temperature_fcst_c,Fold 3,19,22.7089,180.1504,109
+Polynomial LR D,temperature_fcst_c,Fold 3,20,34.5607,1578.2048,79
+Polynomial LR D,temperature_fcst_c,Fold 4,0,-4.3910,280.1421,0
+Polynomial LR D,temperature_fcst_c,Fold 4,1,1.7294,280.1421,0
+Polynomial LR D,temperature_fcst_c,Fold 4,2,3.3049,132.6481,7
+Polynomial LR D,temperature_fcst_c,Fold 4,3,4.4856,36.4650,7
+Polynomial LR D,temperature_fcst_c,Fold 4,4,5.5254,-38.0604,6
+Polynomial LR D,temperature_fcst_c,Fold 4,5,6.4032,-93.5532,10
+Polynomial LR D,temperature_fcst_c,Fold 4,6,7.3938,-148.0127,9
+Polynomial LR D,temperature_fcst_c,Fold 4,7,8.1957,-185.7601,17
+Polynomial LR D,temperature_fcst_c,Fold 4,8,8.8973,-214.1327,13
+Polynomial LR D,temperature_fcst_c,Fold 4,9,9.9056,-247.3067,24
+Polynomial LR D,temperature_fcst_c,Fold 4,10,10.9326,-271.8787,56
+Polynomial LR D,temperature_fcst_c,Fold 4,11,11.9898,-287.4548,70
+Polynomial LR D,temperature_fcst_c,Fold 4,12,12.8770,-292.9204,117
+Polynomial LR D,temperature_fcst_c,Fold 4,13,13.9243,-290.4372,104
+Polynomial LR D,temperature_fcst_c,Fold 4,14,15.0703,-276.6359,146
+Polynomial LR D,temperature_fcst_c,Fold 4,15,16.1125,-254.0276,184
+Polynomial LR D,temperature_fcst_c,Fold 4,16,17.3712,-213.9519,215
+Polynomial LR D,temperature_fcst_c,Fold 4,17,18.6527,-158.7948,263
+Polynomial LR D,temperature_fcst_c,Fold 4,18,20.4369,-57.8807,291
+Polynomial LR D,temperature_fcst_c,Fold 4,19,22.7089,111.2665,320
+Polynomial LR D,temperature_fcst_c,Fold 4,20,34.5607,1731.7893,349
+Polynomial LR D,relative_humidity_fcst_pct,all folds,0,23.9192,-844.5996,0
+Polynomial LR D,relative_humidity_fcst_pct,all folds,1,48.2664,-464.9790,429
+Polynomial LR D,relative_humidity_fcst_pct,all folds,2,54.7603,-363.8417,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,3,59.0655,-296.9191,429
+Polynomial LR D,relative_humidity_fcst_pct,all folds,4,63.1880,-232.7453,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,5,67.0757,-172.4232,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,6,71.0135,-111.3740,429
+Polynomial LR D,relative_humidity_fcst_pct,all folds,7,74.2208,-61.7607,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,8,77.5057,-11.0483,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,9,80.4328,34.0947,429
+Polynomial LR D,relative_humidity_fcst_pct,all folds,10,82.8863,71.8616,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,11,85.1192,106.2425,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,12,87.2256,138.6025,429
+Polynomial LR D,relative_humidity_fcst_pct,all folds,13,89.1855,168.6723,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,14,90.6879,191.6944,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,15,92.2321,215.3675,429
+Polynomial LR D,relative_humidity_fcst_pct,all folds,16,93.4588,234.1436,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,17,94.6117,251.7840,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,18,95.7212,268.6798,429
+Polynomial LR D,relative_humidity_fcst_pct,all folds,19,97.1228,289.9896,428
+Polynomial LR D,relative_humidity_fcst_pct,all folds,20,99.9914,333.5338,429
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,0,23.9192,-624.7852,0
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,1,48.2664,-624.7852,0
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,2,54.7603,-526.8497,2
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,3,59.0655,-461.9247,17
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,4,63.1880,-399.7535,6
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,5,67.0757,-341.1232,28
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,6,71.0135,-281.7364,37
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,7,74.2208,-233.3678,47
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,8,77.5057,-183.8294,66
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,9,80.4328,-139.6855,80
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,10,82.8863,-102.6849,88
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,11,85.1192,-69.0109,99
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,12,87.2256,-37.2435,132
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,13,89.1855,-7.6872,130
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,14,90.6879,14.9712,150
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,15,92.2321,38.2591,150
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,16,93.4588,56.7588,162
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,17,94.6117,74.1461,205
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,18,95.7212,90.8779,221
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,19,97.1228,112.0150,239
+Polynomial LR D,relative_humidity_fcst_pct,Fold 1,20,99.9914,155.2766,253
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,0,23.9192,-882.6960,0
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,1,48.2664,-511.7192,41
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,2,54.7603,-412.7702,63
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,3,59.0655,-347.1733,72
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,4,63.1880,-284.3587,64
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,5,67.0757,-225.1217,94
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,6,71.0135,-165.1203,84
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,7,74.2208,-116.2511,114
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,8,77.5057,-66.2000,112
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,9,80.4328,-21.5993,131
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,10,82.8863,15.7842,135
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,11,85.1192,49.8067,121
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,12,87.2256,81.9029,111
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,13,89.1855,111.7651,137
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,14,90.6879,134.6580,121
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,15,92.2321,158.1868,143
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,16,93.4588,176.8781,128
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,17,94.6117,194.4453,107
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,18,95.7212,211.3502,107
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,19,97.1228,232.7060,98
+Polynomial LR D,relative_humidity_fcst_pct,Fold 2,20,99.9914,276.4153,129
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,0,23.9192,-758.0248,0
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,1,48.2664,-365.7713,189
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,2,54.7603,-261.1473,179
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,3,59.0655,-191.7882,167
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,4,63.1880,-125.3709,176
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,5,67.0757,-62.7365,153
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,6,71.0135,0.7061,149
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,7,74.2208,52.3782,132
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,8,77.5057,105.2998,120
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,9,80.4328,152.4586,113
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,10,82.8863,191.9861,100
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,11,85.1192,227.9599,104
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,12,87.2256,261.8969,92
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,13,89.1855,293.4718,81
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,14,90.6879,317.6777,75
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,15,92.2321,342.5560,77
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,16,93.4588,362.3192,68
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,17,94.6117,380.8940,71
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,18,95.7212,398.7684,40
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,19,97.1228,421.3491,31
+Polynomial LR D,relative_humidity_fcst_pct,Fold 3,20,99.9914,467.5653,19
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,0,23.9192,-714.9004,0
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,1,48.2664,-345.4969,199
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,2,54.7603,-246.9676,184
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,3,59.0655,-181.6489,173
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,4,63.1880,-119.1006,182
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,5,67.0757,-60.1148,153
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,6,71.0135,-0.3680,159
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,7,74.2208,48.2940,135
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,8,77.5057,98.1328,130
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,9,80.4328,142.5444,105
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,10,82.8863,179.7694,105
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,11,85.1192,213.6476,104
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,12,87.2256,245.6076,94
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,13,89.1855,275.3432,80
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,14,90.6879,298.1390,82
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,15,92.2321,321.5680,59
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,16,93.4588,340.1800,70
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,17,94.6117,357.6727,45
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,18,95.7212,374.5059,61
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,19,97.1228,395.7712,60
+Polynomial LR D,relative_humidity_fcst_pct,Fold 4,20,99.9914,439.2952,28
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,0,0.0000,478.5309,0
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,1,373.1969,478.1562,3856
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,2,12691.0000,465.6212,428
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,3,54263.0094,423.7577,428
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,4,123219.0500,354.2927,429
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,5,232948.8500,243.6108,428
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,6,402522.0000,71.0013,428
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,7,619561.9375,-151.1213,429
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,8,916648.4000,-456.2660,428
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,9,1304723.6000,-857.6492,428
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,10,1757078.2000,-1328.1729,429
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,11,2263667.5500,-1856.9241,428
+Polynomial LR D,solar_radiation_fcst_j_m2,all folds,12,3251113.0000,-2898.9931,429
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,0,0.0000,130.6344,0
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,1,373.1969,130.2755,1260
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,2,12691.0000,118.4325,105
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,3,54263.0094,78.4629,133
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,4,123219.0500,12.1647,127
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,5,232948.8500,-93.3356,140
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,6,402522.0000,-256.3727,106
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,7,619561.9375,-465.0470,79
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,8,916648.4000,-750.6824,78
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,9,1304723.6000,-1123.7995,50
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,10,1757078.2000,-1558.7184,26
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,11,2263667.5500,-2045.7815,8
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 1,12,3251113.0000,-2045.7815,0
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,0,0.0000,259.8740,0
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,1,373.1969,259.5082,1165
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,2,12691.0000,247.4362,97
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,3,54263.0094,206.6935,112
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,4,123219.0500,139.1131,128
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,5,232948.8500,31.5724,102
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,6,402522.0000,-134.6178,90
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,7,619561.9375,-347.3278,98
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,8,916648.4000,-638.4874,80
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,9,1304723.6000,-1018.8205,75
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,10,1757078.2000,-1462.1507,75
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,11,2263667.5500,-1958.6337,81
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 2,12,3251113.0000,-2926.3797,9
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,0,0.0000,796.9331,0
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,1,373.1969,796.5435,656
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,2,12691.0000,783.6824,111
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,3,54263.0094,740.2768,109
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,4,123219.0500,668.2795,79
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,5,232948.8500,553.7100,91
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,6,402522.0000,376.6578,125
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,7,619561.9375,150.0453,125
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,8,916648.4000,-160.1442,131
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,9,1304723.6000,-565.3355,150
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,10,1757078.2000,-1037.6413,158
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,11,2263667.5500,-1566.5738,155
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 3,12,3251113.0000,-2597.5707,246
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,0,0.0000,737.2907,0
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,1,373.1969,736.8895,775
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,2,12691.0000,723.6471,115
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,3,54263.0094,678.9545,74
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,4,123219.0500,604.8224,95
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,5,232948.8500,486.8558,95
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,6,402522.0000,304.5538,107
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,7,619561.9375,71.2220,127
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,8,916648.4000,-248.1649,139
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,9,1304723.6000,-665.3706,153
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,10,1757078.2000,-1151.6807,170
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,11,2263667.5500,-1696.2967,184
+Polynomial LR D,solar_radiation_fcst_j_m2,Fold 4,12,3251113.0000,-2757.8637,174
+Random Forest D,temperature_fcst_c,all folds,0,-4.3910,267.3717,0
+Random Forest D,temperature_fcst_c,all folds,1,1.7294,155.9680,429
+Random Forest D,temperature_fcst_c,all folds,2,3.3049,70.0408,428
+Random Forest D,temperature_fcst_c,all folds,3,4.4856,37.8128,429
+Random Forest D,temperature_fcst_c,all folds,4,5.5254,4.4497,428
+Random Forest D,temperature_fcst_c,all folds,5,6.4032,-15.2624,428
+Random Forest D,temperature_fcst_c,all folds,6,7.3938,-26.1253,429
+Random Forest D,temperature_fcst_c,all folds,7,8.1957,-34.4216,428
+Random Forest D,temperature_fcst_c,all folds,8,8.8973,-44.7714,428
+Random Forest D,temperature_fcst_c,all folds,9,9.9056,-63.8458,429
+Random Forest D,temperature_fcst_c,all folds,10,10.9326,-71.9418,428
+Random Forest D,temperature_fcst_c,all folds,11,11.9898,-78.2557,428
+Random Forest D,temperature_fcst_c,all folds,12,12.8770,-80.4303,429
+Random Forest D,temperature_fcst_c,all folds,13,13.9243,-85.0491,428
+Random Forest D,temperature_fcst_c,all folds,14,15.0703,-79.7239,428
+Random Forest D,temperature_fcst_c,all folds,15,16.1125,-58.7281,429
+Random Forest D,temperature_fcst_c,all folds,16,17.3712,-20.2644,428
+Random Forest D,temperature_fcst_c,all folds,17,18.6527,19.8166,428
+Random Forest D,temperature_fcst_c,all folds,18,20.4369,46.8390,429
+Random Forest D,temperature_fcst_c,all folds,19,22.7089,102.9195,429
+Random Forest D,temperature_fcst_c,all folds,20,34.5607,173.8734,428
+Random Forest D,temperature_fcst_c,Fold 1,0,-4.3910,294.8257,0
+Random Forest D,temperature_fcst_c,Fold 1,1,1.7294,162.0633,188
+Random Forest D,temperature_fcst_c,Fold 1,2,3.3049,45.6600,154
+Random Forest D,temperature_fcst_c,Fold 1,3,4.4856,15.4528,162
+Random Forest D,temperature_fcst_c,Fold 1,4,5.5254,-16.8260,120
+Random Forest D,temperature_fcst_c,Fold 1,5,6.4032,-27.7306,123
+Random Forest D,temperature_fcst_c,Fold 1,6,7.3938,-33.0758,132
+Random Forest D,temperature_fcst_c,Fold 1,7,8.1957,-32.4887,152
+Random Forest D,temperature_fcst_c,Fold 1,8,8.8973,-38.3946,174
+Random Forest D,temperature_fcst_c,Fold 1,9,9.9056,-50.6717,193
+Random Forest D,temperature_fcst_c,Fold 1,10,10.9326,-49.5479,187
+Random Forest D,temperature_fcst_c,Fold 1,11,11.9898,-47.4686,166
+Random Forest D,temperature_fcst_c,Fold 1,12,12.8770,-52.5024,135
+Random Forest D,temperature_fcst_c,Fold 1,13,13.9243,-55.2277,108
+Random Forest D,temperature_fcst_c,Fold 1,14,15.0703,-65.2112,65
+Random Forest D,temperature_fcst_c,Fold 1,15,16.1125,-64.3258,39
+Random Forest D,temperature_fcst_c,Fold 1,16,17.3712,-63.1200,13
+Random Forest D,temperature_fcst_c,Fold 1,17,18.6527,-46.6615,1
+Random Forest D,temperature_fcst_c,Fold 1,18,20.4369,-46.6615,0
+Random Forest D,temperature_fcst_c,Fold 1,19,22.7089,-46.6615,0
+Random Forest D,temperature_fcst_c,Fold 1,20,34.5607,-46.6615,0
+Random Forest D,temperature_fcst_c,Fold 2,0,-4.3910,246.4988,0
+Random Forest D,temperature_fcst_c,Fold 2,1,1.7294,147.0550,218
+Random Forest D,temperature_fcst_c,Fold 2,2,3.3049,71.9001,238
+Random Forest D,temperature_fcst_c,Fold 2,3,4.4856,34.9545,229
+Random Forest D,temperature_fcst_c,Fold 2,4,5.5254,-4.7213,251
+Random Forest D,temperature_fcst_c,Fold 2,5,6.4032,-32.4605,242
+Random Forest D,temperature_fcst_c,Fold 2,6,7.3938,-45.9185,228
+Random Forest D,temperature_fcst_c,Fold 2,7,8.1957,-60.7341,195
+Random Forest D,temperature_fcst_c,Fold 2,8,8.8973,-75.1018,150
+Random Forest D,temperature_fcst_c,Fold 2,9,9.9056,-105.6181,102
+Random Forest D,temperature_fcst_c,Fold 2,10,10.9326,-143.0623,67
+Random Forest D,temperature_fcst_c,Fold 2,11,11.9898,-164.1840,77
+Random Forest D,temperature_fcst_c,Fold 2,12,12.8770,-185.6152,32
+Random Forest D,temperature_fcst_c,Fold 2,13,13.9243,-199.0032,27
+Random Forest D,temperature_fcst_c,Fold 2,14,15.0703,-198.9323,20
+Random Forest D,temperature_fcst_c,Fold 2,15,16.1125,-187.0575,14
+Random Forest D,temperature_fcst_c,Fold 2,16,17.3712,-188.5302,17
+Random Forest D,temperature_fcst_c,Fold 2,17,18.6527,-180.3566,5
+Random Forest D,temperature_fcst_c,Fold 2,18,20.4369,-180.3566,0
+Random Forest D,temperature_fcst_c,Fold 2,19,22.7089,-180.3566,0
+Random Forest D,temperature_fcst_c,Fold 2,20,34.5607,-180.3566,0
+Random Forest D,temperature_fcst_c,Fold 3,0,-4.3910,139.0800,0
+Random Forest D,temperature_fcst_c,Fold 3,1,1.7294,88.9003,23
+Random Forest D,temperature_fcst_c,Fold 3,2,3.3049,61.7494,29
+Random Forest D,temperature_fcst_c,Fold 3,3,4.4856,49.7352,31
+Random Forest D,temperature_fcst_c,Fold 3,4,5.5254,42.2767,51
+Random Forest D,temperature_fcst_c,Fold 3,5,6.4032,36.9460,53
+Random Forest D,temperature_fcst_c,Fold 3,6,7.3938,23.9148,60
+Random Forest D,temperature_fcst_c,Fold 3,7,8.1957,14.3150,64
+Random Forest D,temperature_fcst_c,Fold 3,8,8.8973,1.2929,91
+Random Forest D,temperature_fcst_c,Fold 3,9,9.9056,-19.5724,110
+Random Forest D,temperature_fcst_c,Fold 3,10,10.9326,-25.0176,118
+Random Forest D,temperature_fcst_c,Fold 3,11,11.9898,-39.0164,115
+Random Forest D,temperature_fcst_c,Fold 3,12,12.8770,-37.0832,145
+Random Forest D,temperature_fcst_c,Fold 3,13,13.9243,-45.9044,189
+Random Forest D,temperature_fcst_c,Fold 3,14,15.0703,-42.9511,197
+Random Forest D,temperature_fcst_c,Fold 3,15,16.1125,-25.6765,192
+Random Forest D,temperature_fcst_c,Fold 3,16,17.3712,4.2083,183
+Random Forest D,temperature_fcst_c,Fold 3,17,18.6527,28.8015,159
+Random Forest D,temperature_fcst_c,Fold 3,18,20.4369,32.4954,138
+Random Forest D,temperature_fcst_c,Fold 3,19,22.7089,81.0438,109
+Random Forest D,temperature_fcst_c,Fold 3,20,34.5607,177.2260,79
+Random Forest D,temperature_fcst_c,Fold 4,0,-4.3910,-18.4241,0
+Random Forest D,temperature_fcst_c,Fold 4,1,1.7294,-18.4241,0
+Random Forest D,temperature_fcst_c,Fold 4,2,3.3049,-43.6333,7
+Random Forest D,temperature_fcst_c,Fold 4,3,4.4856,-57.8131,7
+Random Forest D,temperature_fcst_c,Fold 4,4,5.5254,-68.9737,6
+Random Forest D,temperature_fcst_c,Fold 4,5,6.4032,-78.9841,10
+Random Forest D,temperature_fcst_c,Fold 4,6,7.3938,-90.5779,9
+Random Forest D,temperature_fcst_c,Fold 4,7,8.1957,-98.6134,17
+Random Forest D,temperature_fcst_c,Fold 4,8,8.8973,-103.3772,13
+Random Forest D,temperature_fcst_c,Fold 4,9,9.9056,-120.2767,24
+Random Forest D,temperature_fcst_c,Fold 4,10,10.9326,-129.6323,56
+Random Forest D,temperature_fcst_c,Fold 4,11,11.9898,-126.9365,70
+Random Forest D,temperature_fcst_c,Fold 4,12,12.8770,-125.6362,117
+Random Forest D,temperature_fcst_c,Fold 4,13,13.9243,-122.3079,104
+Random Forest D,temperature_fcst_c,Fold 4,14,15.0703,-106.2467,146
+Random Forest D,temperature_fcst_c,Fold 4,15,16.1125,-76.4114,184
+Random Forest D,temperature_fcst_c,Fold 4,16,17.3712,-25.2352,215
+Random Forest D,temperature_fcst_c,Fold 4,17,18.6527,24.9056,263
+Random Forest D,temperature_fcst_c,Fold 4,18,20.4369,62.9909,291
+Random Forest D,temperature_fcst_c,Fold 4,19,22.7089,121.6371,320
+Random Forest D,temperature_fcst_c,Fold 4,20,34.5607,186.8803,349
+Random Forest D,relative_humidity_fcst_pct,all folds,0,23.9192,-312.2540,0
+Random Forest D,relative_humidity_fcst_pct,all folds,1,48.2664,-273.0747,429
+Random Forest D,relative_humidity_fcst_pct,all folds,2,54.7603,-223.1230,428
+Random Forest D,relative_humidity_fcst_pct,all folds,3,59.0655,-177.3463,429
+Random Forest D,relative_humidity_fcst_pct,all folds,4,63.1880,-139.0622,428
+Random Forest D,relative_humidity_fcst_pct,all folds,5,67.0757,-78.5281,428
+Random Forest D,relative_humidity_fcst_pct,all folds,6,71.0135,-16.1414,429
+Random Forest D,relative_humidity_fcst_pct,all folds,7,74.2208,16.2231,428
+Random Forest D,relative_humidity_fcst_pct,all folds,8,77.5057,33.6478,428
+Random Forest D,relative_humidity_fcst_pct,all folds,9,80.4328,44.5867,429
+Random Forest D,relative_humidity_fcst_pct,all folds,10,82.8863,52.3263,428
+Random Forest D,relative_humidity_fcst_pct,all folds,11,85.1192,57.6007,428
+Random Forest D,relative_humidity_fcst_pct,all folds,12,87.2256,62.0644,429
+Random Forest D,relative_humidity_fcst_pct,all folds,13,89.1855,69.5368,428
+Random Forest D,relative_humidity_fcst_pct,all folds,14,90.6879,75.9824,428
+Random Forest D,relative_humidity_fcst_pct,all folds,15,92.2321,91.4547,429
+Random Forest D,relative_humidity_fcst_pct,all folds,16,93.4588,108.3715,428
+Random Forest D,relative_humidity_fcst_pct,all folds,17,94.6117,123.2062,428
+Random Forest D,relative_humidity_fcst_pct,all folds,18,95.7212,129.1687,429
+Random Forest D,relative_humidity_fcst_pct,all folds,19,97.1228,130.2842,428
+Random Forest D,relative_humidity_fcst_pct,all folds,20,99.9914,138.3521,429
+Random Forest D,relative_humidity_fcst_pct,Fold 1,0,23.9192,-285.0552,0
+Random Forest D,relative_humidity_fcst_pct,Fold 1,1,48.2664,-285.0552,0
+Random Forest D,relative_humidity_fcst_pct,Fold 1,2,54.7603,-279.7599,2
+Random Forest D,relative_humidity_fcst_pct,Fold 1,3,59.0655,-265.3848,17
+Random Forest D,relative_humidity_fcst_pct,Fold 1,4,63.1880,-234.9681,6
+Random Forest D,relative_humidity_fcst_pct,Fold 1,5,67.0757,-185.1374,28
+Random Forest D,relative_humidity_fcst_pct,Fold 1,6,71.0135,-121.6958,37
+Random Forest D,relative_humidity_fcst_pct,Fold 1,7,74.2208,-87.3155,47
+Random Forest D,relative_humidity_fcst_pct,Fold 1,8,77.5057,-63.1509,66
+Random Forest D,relative_humidity_fcst_pct,Fold 1,9,80.4328,-54.8285,80
+Random Forest D,relative_humidity_fcst_pct,Fold 1,10,82.8863,-41.3330,88
+Random Forest D,relative_humidity_fcst_pct,Fold 1,11,85.1192,-32.9896,99
+Random Forest D,relative_humidity_fcst_pct,Fold 1,12,87.2256,-25.9842,132
+Random Forest D,relative_humidity_fcst_pct,Fold 1,13,89.1855,-15.9269,130
+Random Forest D,relative_humidity_fcst_pct,Fold 1,14,90.6879,-8.7626,150
+Random Forest D,relative_humidity_fcst_pct,Fold 1,15,92.2321,8.2560,150
+Random Forest D,relative_humidity_fcst_pct,Fold 1,16,93.4588,28.6645,162
+Random Forest D,relative_humidity_fcst_pct,Fold 1,17,94.6117,45.5331,205
+Random Forest D,relative_humidity_fcst_pct,Fold 1,18,95.7212,52.3338,221
+Random Forest D,relative_humidity_fcst_pct,Fold 1,19,97.1228,54.6290,239
+Random Forest D,relative_humidity_fcst_pct,Fold 1,20,99.9914,64.5643,253
+Random Forest D,relative_humidity_fcst_pct,Fold 2,0,23.9192,-236.0646,0
+Random Forest D,relative_humidity_fcst_pct,Fold 2,1,48.2664,-210.6366,41
+Random Forest D,relative_humidity_fcst_pct,Fold 2,2,54.7603,-185.3878,63
+Random Forest D,relative_humidity_fcst_pct,Fold 2,3,59.0655,-163.5191,72
+Random Forest D,relative_humidity_fcst_pct,Fold 2,4,63.1880,-137.9715,64
+Random Forest D,relative_humidity_fcst_pct,Fold 2,5,67.0757,-81.4993,94
+Random Forest D,relative_humidity_fcst_pct,Fold 2,6,71.0135,-42.7263,84
+Random Forest D,relative_humidity_fcst_pct,Fold 2,7,74.2208,-6.3020,114
+Random Forest D,relative_humidity_fcst_pct,Fold 2,8,77.5057,11.3665,112
+Random Forest D,relative_humidity_fcst_pct,Fold 2,9,80.4328,15.1446,131
+Random Forest D,relative_humidity_fcst_pct,Fold 2,10,82.8863,20.7186,135
+Random Forest D,relative_humidity_fcst_pct,Fold 2,11,85.1192,24.3196,121
+Random Forest D,relative_humidity_fcst_pct,Fold 2,12,87.2256,24.8209,111
+Random Forest D,relative_humidity_fcst_pct,Fold 2,13,89.1855,28.9658,137
+Random Forest D,relative_humidity_fcst_pct,Fold 2,14,90.6879,31.8402,121
+Random Forest D,relative_humidity_fcst_pct,Fold 2,15,92.2321,45.7667,143
+Random Forest D,relative_humidity_fcst_pct,Fold 2,16,93.4588,59.7065,128
+Random Forest D,relative_humidity_fcst_pct,Fold 2,17,94.6117,71.6246,107
+Random Forest D,relative_humidity_fcst_pct,Fold 2,18,95.7212,77.6988,107
+Random Forest D,relative_humidity_fcst_pct,Fold 2,19,97.1228,75.8697,98
+Random Forest D,relative_humidity_fcst_pct,Fold 2,20,99.9914,80.2939,129
+Random Forest D,relative_humidity_fcst_pct,Fold 3,0,23.9192,-232.5122,0
+Random Forest D,relative_humidity_fcst_pct,Fold 3,1,48.2664,-194.6366,189
+Random Forest D,relative_humidity_fcst_pct,Fold 3,2,54.7603,-150.8945,179
+Random Forest D,relative_humidity_fcst_pct,Fold 3,3,59.0655,-124.3828,167
+Random Forest D,relative_humidity_fcst_pct,Fold 3,4,63.1880,-96.7517,176
+Random Forest D,relative_humidity_fcst_pct,Fold 3,5,67.0757,-38.0180,153
+Random Forest D,relative_humidity_fcst_pct,Fold 3,6,71.0135,45.1880,149
+Random Forest D,relative_humidity_fcst_pct,Fold 3,7,74.2208,70.7359,132
+Random Forest D,relative_humidity_fcst_pct,Fold 3,8,77.5057,82.3559,120
+Random Forest D,relative_humidity_fcst_pct,Fold 3,9,80.4328,95.4150,113
+Random Forest D,relative_humidity_fcst_pct,Fold 3,10,82.8863,100.8942,100
+Random Forest D,relative_humidity_fcst_pct,Fold 3,11,85.1192,106.2873,104
+Random Forest D,relative_humidity_fcst_pct,Fold 3,12,87.2256,110.2843,92
+Random Forest D,relative_humidity_fcst_pct,Fold 3,13,89.1855,118.7201,81
+Random Forest D,relative_humidity_fcst_pct,Fold 3,14,90.6879,123.5457,75
+Random Forest D,relative_humidity_fcst_pct,Fold 3,15,92.2321,139.9134,77
+Random Forest D,relative_humidity_fcst_pct,Fold 3,16,93.4588,157.9632,68
+Random Forest D,relative_humidity_fcst_pct,Fold 3,17,94.6117,169.6979,71
+Random Forest D,relative_humidity_fcst_pct,Fold 3,18,95.7212,174.5275,40
+Random Forest D,relative_humidity_fcst_pct,Fold 3,19,97.1228,177.0106,31
+Random Forest D,relative_humidity_fcst_pct,Fold 3,20,99.9914,189.7398,19
+Random Forest D,relative_humidity_fcst_pct,Fold 4,0,23.9192,-316.0240,0
+Random Forest D,relative_humidity_fcst_pct,Fold 4,1,48.2664,-272.7732,199
+Random Forest D,relative_humidity_fcst_pct,Fold 4,2,54.7603,-207.8373,184
+Random Forest D,relative_humidity_fcst_pct,Fold 4,3,59.0655,-130.4278,173
+Random Forest D,relative_humidity_fcst_pct,Fold 4,4,63.1880,-77.1038,182
+Random Forest D,relative_humidity_fcst_pct,Fold 4,5,67.0757,-10.3149,153
+Random Forest D,relative_humidity_fcst_pct,Fold 4,6,71.0135,44.7914,159
+Random Forest D,relative_humidity_fcst_pct,Fold 4,7,74.2208,79.6910,135
+Random Forest D,relative_humidity_fcst_pct,Fold 4,8,77.5057,98.8422,130
+Random Forest D,relative_humidity_fcst_pct,Fold 4,9,80.4328,118.4269,105
+Random Forest D,relative_humidity_fcst_pct,Fold 4,10,82.8863,126.2795,105
+Random Forest D,relative_humidity_fcst_pct,Fold 4,11,85.1192,130.4605,104
+Random Forest D,relative_humidity_fcst_pct,Fold 4,12,87.2256,136.4909,94
+Random Forest D,relative_humidity_fcst_pct,Fold 4,13,89.1855,144.4858,80
+Random Forest D,relative_humidity_fcst_pct,Fold 4,14,90.6879,156.3680,82
+Random Forest D,relative_humidity_fcst_pct,Fold 4,15,92.2321,170.4871,59
+Random Forest D,relative_humidity_fcst_pct,Fold 4,16,93.4588,183.6663,70
+Random Forest D,relative_humidity_fcst_pct,Fold 4,17,94.6117,201.0618,45
+Random Forest D,relative_humidity_fcst_pct,Fold 4,18,95.7212,204.5343,61
+Random Forest D,relative_humidity_fcst_pct,Fold 4,19,97.1228,205.0533,60
+Random Forest D,relative_humidity_fcst_pct,Fold 4,20,99.9914,209.8721,28
+Random Forest D,solar_radiation_fcst_j_m2,all folds,0,0.0000,175.3927,0
+Random Forest D,solar_radiation_fcst_j_m2,all folds,1,373.1969,204.1809,3856
+Random Forest D,solar_radiation_fcst_j_m2,all folds,2,12691.0000,247.6608,428
+Random Forest D,solar_radiation_fcst_j_m2,all folds,3,54263.0094,314.7763,428
+Random Forest D,solar_radiation_fcst_j_m2,all folds,4,123219.0500,311.5009,429
+Random Forest D,solar_radiation_fcst_j_m2,all folds,5,232948.8500,257.3361,428
+Random Forest D,solar_radiation_fcst_j_m2,all folds,6,402522.0000,174.9445,428
+Random Forest D,solar_radiation_fcst_j_m2,all folds,7,619561.9375,43.1471,429
+Random Forest D,solar_radiation_fcst_j_m2,all folds,8,916648.4000,-106.9667,428
+Random Forest D,solar_radiation_fcst_j_m2,all folds,9,1304723.6000,-366.8352,428
+Random Forest D,solar_radiation_fcst_j_m2,all folds,10,1757078.2000,-857.0368,429
+Random Forest D,solar_radiation_fcst_j_m2,all folds,11,2263667.5500,-1143.6330,428
+Random Forest D,solar_radiation_fcst_j_m2,all folds,12,3251113.0000,-1366.9260,429
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,0,0.0000,39.0826,0
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,1,373.1969,69.7286,1260
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,2,12691.0000,117.1110,105
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,3,54263.0094,135.9345,133
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,4,123219.0500,96.4899,127
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,5,232948.8500,27.3362,140
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,6,402522.0000,-91.2825,106
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,7,619561.9375,-288.8954,79
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,8,916648.4000,-500.5154,78
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,9,1304723.6000,-794.3447,50
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,10,1757078.2000,-1198.7081,26
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,11,2263667.5500,-1586.2993,8
+Random Forest D,solar_radiation_fcst_j_m2,Fold 1,12,3251113.0000,-1586.2993,0
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,0,0.0000,141.4634,0
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,1,373.1969,174.5424,1165
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,2,12691.0000,213.7093,97
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,3,54263.0094,232.0607,112
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,4,123219.0500,197.3474,128
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,5,232948.8500,127.1198,102
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,6,402522.0000,-1.2549,90
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,7,619561.9375,-220.2687,98
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,8,916648.4000,-390.8070,80
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,9,1304723.6000,-763.3444,75
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,10,1757078.2000,-1180.6174,75
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,11,2263667.5500,-1556.4869,81
+Random Forest D,solar_radiation_fcst_j_m2,Fold 2,12,3251113.0000,-1828.1584,9
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,0,0.0000,147.0439,0
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,1,373.1969,171.5983,656
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,2,12691.0000,215.8723,111
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,3,54263.0094,381.6441,109
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,4,123219.0500,473.9074,79
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,5,232948.8500,450.4061,91
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,6,402522.0000,403.9214,125
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,7,619561.9375,326.3071,125
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,8,916648.4000,193.2625,131
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,9,1304723.6000,-47.0871,150
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,10,1757078.2000,-572.9293,158
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,11,2263667.5500,-816.6695,155
+Random Forest D,solar_radiation_fcst_j_m2,Fold 3,12,3251113.0000,-986.4924,246
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,0,0.0000,222.7744,0
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,1,373.1969,245.6760,775
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,2,12691.0000,288.4640,115
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,3,54263.0094,370.8620,74
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,4,123219.0500,378.8493,95
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,5,232948.8500,334.6477,95
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,6,402522.0000,284.8746,107
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,7,619561.9375,207.9886,127
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,8,916648.4000,88.0574,139
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,9,1304723.6000,-124.6193,153
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,10,1757078.2000,-626.9986,170
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,11,2263667.5500,-906.0056,184
+Random Forest D,solar_radiation_fcst_j_m2,Fold 4,12,3251113.0000,-1202.3919,174

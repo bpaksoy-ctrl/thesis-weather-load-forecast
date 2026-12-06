@@ -1,0 +1,3 @@
+model,n_train,n_params,train_mae_mw,valid_mae_mw,residual_acf_lag1,residual_acf_lag24,residual_acf_lag168,breusch_pagan_lm,breusch_pagan_p,cook_share_above_4_over_n,max_cook
+Linear Regression D,14904,47,466.7699,632.0832,0.9000,0.3329,0.1076,44.7171,0.0000,0.0623,0.0042
+Polynomial LR D,14904,48,449.0550,545.4773,0.8847,0.2992,0.0969,42.8184,0.0000,0.0614,0.0042

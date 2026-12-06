@@ -1,0 +1,145 @@
+condition,model,period,n_days,mae_mw,rmse_mw,bias_mw
+Tmax at least 25 C,Linear Regression C,held-out after change,35,698.322,840.571,-651.088
+Tmax at least 25 C,Linear Regression C,validation,31,681.512,859.349,-275.104
+Tmax at least 25 C,Linear Regression D,held-out after change,35,1177.565,1484.800,-1137.819
+Tmax at least 25 C,Linear Regression D,validation,31,716.624,902.984,-418.715
+Tmax at least 25 C,Polynomial LR D,held-out after change,35,884.826,1137.887,-828.073
+Tmax at least 25 C,Polynomial LR D,validation,31,528.234,694.898,-12.533
+Tmax at least 25 C,Random Forest D,held-out after change,35,918.483,1265.734,-867.665
+Tmax at least 25 C,Random Forest D,validation,31,537.594,703.651,80.601
+Tmax at least 25 C,SARIMAX D,held-out after change,35,378.427,472.306,-243.713
+Tmax at least 25 C,SARIMAX D,validation,31,554.883,709.070,-277.218
+Tmax at least 25 C,XGBoost A,held-out after change,35,399.955,532.586,-293.587
+Tmax at least 25 C,XGBoost A,validation,31,664.550,897.068,207.134
+Tmax at least 25 C,XGBoost C,held-out after change,35,382.437,511.619,-289.142
+Tmax at least 25 C,XGBoost C,validation,31,607.775,774.497,39.000
+Tmax at least 25 C,XGBoost D,held-out after change,35,846.272,1186.244,-790.745
+Tmax at least 25 C,XGBoost D,validation,31,530.300,714.858,224.077
+Tmin below 0 C,Linear Regression C,held-out after change,4,807.102,1124.770,-33.503
+Tmin below 0 C,Linear Regression C,held-out before change,38,628.943,999.103,129.414
+Tmin below 0 C,Linear Regression C,validation,34,597.785,912.821,227.237
+Tmin below 0 C,Linear Regression D,held-out after change,4,1064.866,1366.052,-578.878
+Tmin below 0 C,Linear Regression D,held-out before change,38,623.774,912.576,83.273
+Tmin below 0 C,Linear Regression D,validation,34,499.223,736.078,140.020
+Tmin below 0 C,Polynomial LR D,held-out after change,4,1071.532,1434.704,-583.069
+Tmin below 0 C,Polynomial LR D,held-out before change,38,586.499,858.559,255.597
+Tmin below 0 C,Polynomial LR D,validation,34,489.681,702.084,137.404
+Tmin below 0 C,Random Forest D,held-out after change,4,1161.949,1469.211,-730.180
+Tmin below 0 C,Random Forest D,held-out before change,38,551.478,817.206,-2.332
+Tmin below 0 C,Random Forest D,validation,34,497.020,751.961,163.772
+Tmin below 0 C,SARIMAX D,held-out after change,4,713.144,1144.841,305.423
+Tmin below 0 C,SARIMAX D,held-out before change,38,566.517,974.228,128.789
+Tmin below 0 C,SARIMAX D,validation,34,427.876,731.816,96.328
+Tmin below 0 C,XGBoost A,held-out after change,4,823.999,1141.457,-36.455
+Tmin below 0 C,XGBoost A,held-out before change,38,703.687,1016.120,-188.589
+Tmin below 0 C,XGBoost A,validation,34,597.199,904.570,107.598
+Tmin below 0 C,XGBoost C,held-out after change,4,770.790,1074.612,8.539
+Tmin below 0 C,XGBoost C,held-out before change,38,649.847,1015.158,47.125
+Tmin below 0 C,XGBoost C,validation,34,599.123,923.448,243.358
+Tmin below 0 C,XGBoost D,held-out after change,4,1116.977,1416.000,-731.408
+Tmin below 0 C,XGBoost D,held-out before change,38,510.452,758.832,41.109
+Tmin below 0 C,XGBoost D,validation,34,454.168,669.028,135.549
+Tmax below 0 C,Linear Regression C,held-out before change,2,372.535,479.238,-229.994
+Tmax below 0 C,Linear Regression D,held-out before change,2,569.004,704.267,-553.022
+Tmax below 0 C,Polynomial LR D,held-out before change,2,429.595,512.153,-50.230
+Tmax below 0 C,Random Forest D,held-out before change,2,513.245,622.058,-471.379
+Tmax below 0 C,SARIMAX D,held-out before change,2,338.400,390.692,-198.421
+Tmax below 0 C,XGBoost A,held-out before change,2,639.952,731.771,-636.386
+Tmax below 0 C,XGBoost C,held-out before change,2,503.875,572.905,-480.034
+Tmax below 0 C,XGBoost D,held-out before change,2,436.991,530.564,-426.420
+Tmax at least 25.82 C (pre-test 95th percentile),Linear Regression C,held-out after change,26,766.889,909.401,-738.396
+Tmax at least 25.82 C (pre-test 95th percentile),Linear Regression C,validation,26,646.097,806.091,-339.086
+Tmax at least 25.82 C (pre-test 95th percentile),Linear Regression D,held-out after change,26,1247.041,1550.952,-1228.949
+Tmax at least 25.82 C (pre-test 95th percentile),Linear Regression D,validation,26,716.239,893.769,-475.562
+Tmax at least 25.82 C (pre-test 95th percentile),Polynomial LR D,held-out after change,26,904.365,1154.272,-868.898
+Tmax at least 25.82 C (pre-test 95th percentile),Polynomial LR D,validation,26,502.706,659.111,-37.259
+Tmax at least 25.82 C (pre-test 95th percentile),Random Forest D,held-out after change,26,958.324,1304.851,-918.965
+Tmax at least 25.82 C (pre-test 95th percentile),Random Forest D,validation,26,508.022,661.973,41.348
+Tmax at least 25.82 C (pre-test 95th percentile),SARIMAX D,held-out after change,26,414.319,505.516,-309.541
+Tmax at least 25.82 C (pre-test 95th percentile),SARIMAX D,validation,26,547.169,678.663,-342.859
+Tmax at least 25.82 C (pre-test 95th percentile),XGBoost A,held-out after change,26,439.054,582.214,-358.137
+Tmax at least 25.82 C (pre-test 95th percentile),XGBoost A,validation,26,637.592,868.112,173.568
+Tmax at least 25.82 C (pre-test 95th percentile),XGBoost C,held-out after change,26,411.327,550.189,-328.393
+Tmax at least 25.82 C (pre-test 95th percentile),XGBoost C,validation,26,576.290,742.693,3.182
+Tmax at least 25.82 C (pre-test 95th percentile),XGBoost D,held-out after change,26,852.464,1194.112,-810.023
+Tmax at least 25.82 C (pre-test 95th percentile),XGBoost D,validation,26,509.394,687.749,205.493
+Tmin at most -1.84 C (pre-test 5th percentile),Linear Regression C,held-out after change,2,720.563,900.520,-702.744
+Tmin at most -1.84 C (pre-test 5th percentile),Linear Regression C,held-out before change,20,588.295,964.267,187.384
+Tmin at most -1.84 C (pre-test 5th percentile),Linear Regression C,validation,13,685.235,1017.338,490.687
+Tmin at most -1.84 C (pre-test 5th percentile),Linear Regression D,held-out after change,2,1280.833,1617.485,-1280.833
+Tmin at most -1.84 C (pre-test 5th percentile),Linear Regression D,held-out before change,20,635.772,935.766,44.630
+Tmin at most -1.84 C (pre-test 5th percentile),Linear Regression D,validation,13,561.586,831.141,326.269
+Tmin at most -1.84 C (pre-test 5th percentile),Polynomial LR D,held-out after change,2,1278.508,1716.608,-1264.502
+Tmin at most -1.84 C (pre-test 5th percentile),Polynomial LR D,held-out before change,20,594.069,892.668,308.695
+Tmin at most -1.84 C (pre-test 5th percentile),Polynomial LR D,validation,13,544.837,770.960,330.886
+Tmin at most -1.84 C (pre-test 5th percentile),Random Forest D,held-out after change,2,1407.409,1692.235,-1407.409
+Tmin at most -1.84 C (pre-test 5th percentile),Random Forest D,held-out before change,20,575.105,826.786,-39.225
+Tmin at most -1.84 C (pre-test 5th percentile),Random Forest D,validation,13,555.518,832.804,367.531
+Tmin at most -1.84 C (pre-test 5th percentile),SARIMAX D,held-out after change,2,403.195,581.027,-314.298
+Tmin at most -1.84 C (pre-test 5th percentile),SARIMAX D,held-out before change,20,555.434,958.089,154.611
+Tmin at most -1.84 C (pre-test 5th percentile),SARIMAX D,validation,13,466.363,788.784,340.826
+Tmin at most -1.84 C (pre-test 5th percentile),XGBoost A,held-out after change,2,771.263,950.789,-763.833
+Tmin at most -1.84 C (pre-test 5th percentile),XGBoost A,held-out before change,20,692.088,990.977,-205.246
+Tmin at most -1.84 C (pre-test 5th percentile),XGBoost A,validation,13,641.443,999.091,315.583
+Tmin at most -1.84 C (pre-test 5th percentile),XGBoost C,held-out after change,2,702.703,872.340,-658.286
+Tmin at most -1.84 C (pre-test 5th percentile),XGBoost C,held-out before change,20,643.746,1004.792,64.479
+Tmin at most -1.84 C (pre-test 5th percentile),XGBoost C,validation,13,631.288,981.641,443.528
+Tmin at most -1.84 C (pre-test 5th percentile),XGBoost D,held-out after change,2,1257.944,1554.691,-1256.500
+Tmin at most -1.84 C (pre-test 5th percentile),XGBoost D,held-out before change,20,529.704,782.943,15.714
+Tmin at most -1.84 C (pre-test 5th percentile),XGBoost D,validation,13,462.941,688.098,263.512
+Tmax at least 30 C (primary),Linear Regression C,held-out after change,3,867.524,1009.893,-836.531
+Tmax at least 30 C (primary),Linear Regression C,validation,7,724.955,904.975,-625.997
+Tmax at least 30 C (primary),Linear Regression D,held-out after change,3,1404.435,1587.239,-1401.849
+Tmax at least 30 C (primary),Linear Regression D,validation,7,1016.116,1184.679,-1001.374
+Tmax at least 30 C (primary),Polynomial LR D,held-out after change,3,830.296,987.627,-822.088
+Tmax at least 30 C (primary),Polynomial LR D,validation,7,490.249,612.941,-256.824
+Tmax at least 30 C (primary),Random Forest D,held-out after change,3,723.004,911.660,-688.623
+Tmax at least 30 C (primary),Random Forest D,validation,7,473.426,570.069,-110.646
+Tmax at least 30 C (primary),SARIMAX D,held-out after change,3,395.086,514.935,-314.789
+Tmax at least 30 C (primary),SARIMAX D,validation,7,598.673,728.103,-529.229
+Tmax at least 30 C (primary),XGBoost A,held-out after change,3,433.187,545.387,-329.024
+Tmax at least 30 C (primary),XGBoost A,validation,7,692.498,967.601,157.832
+Tmax at least 30 C (primary),XGBoost C,held-out after change,3,388.180,491.708,-206.452
+Tmax at least 30 C (primary),XGBoost C,validation,7,615.513,778.511,-19.848
+Tmax at least 30 C (primary),XGBoost D,held-out after change,3,644.571,837.603,-620.264
+Tmax at least 30 C (primary),XGBoost D,validation,7,404.389,499.148,17.755
+Tmin at most -5.1 C (primary),Linear Regression C,held-out before change,8,587.216,947.169,156.320
+Tmin at most -5.1 C (primary),Linear Regression C,validation,2,386.947,532.902,312.681
+Tmin at most -5.1 C (primary),Linear Regression D,held-out before change,8,653.081,906.163,-112.616
+Tmin at most -5.1 C (primary),Linear Regression D,validation,2,286.581,416.557,41.506
+Tmin at most -5.1 C (primary),Polynomial LR D,held-out before change,8,605.408,853.470,292.815
+Tmin at most -5.1 C (primary),Polynomial LR D,validation,2,383.714,484.665,323.535
+Tmin at most -5.1 C (primary),Random Forest D,held-out before change,8,634.279,823.629,-165.267
+Tmin at most -5.1 C (primary),Random Forest D,validation,2,307.905,459.818,25.788
+Tmin at most -5.1 C (primary),SARIMAX D,held-out before change,8,541.765,864.441,160.661
+Tmin at most -5.1 C (primary),SARIMAX D,validation,2,382.862,704.412,257.742
+Tmin at most -5.1 C (primary),XGBoost A,held-out before change,8,779.370,1055.495,-248.909
+Tmin at most -5.1 C (primary),XGBoost A,validation,2,480.005,664.242,-73.559
+Tmin at most -5.1 C (primary),XGBoost C,held-out before change,8,708.568,1094.113,41.208
+Tmin at most -5.1 C (primary),XGBoost C,validation,2,382.742,669.429,232.398
+Tmin at most -5.1 C (primary),XGBoost D,held-out before change,8,577.022,776.561,-62.713
+Tmin at most -5.1 C (primary),XGBoost D,validation,2,323.596,523.026,138.755
+Any primary extreme,Linear Regression C,held-out after change,3,867.524,1009.893,-836.531
+Any primary extreme,Linear Regression C,held-out before change,8,587.216,947.169,156.320
+Any primary extreme,Linear Regression C,validation,9,649.842,836.715,-417.402
+Any primary extreme,Linear Regression D,held-out after change,3,1404.435,1587.239,-1401.849
+Any primary extreme,Linear Regression D,held-out before change,8,653.081,906.163,-112.616
+Any primary extreme,Linear Regression D,validation,9,853.997,1063.082,-769.623
+Any primary extreme,Polynomial LR D,held-out after change,3,830.296,987.627,-822.088
+Any primary extreme,Polynomial LR D,held-out before change,8,605.408,853.470,292.815
+Any primary extreme,Polynomial LR D,validation,9,466.574,586.863,-127.855
+Any primary extreme,Random Forest D,held-out after change,3,723.004,911.660,-688.623
+Any primary extreme,Random Forest D,held-out before change,8,634.279,823.629,-165.267
+Any primary extreme,Random Forest D,validation,9,436.643,547.491,-80.327
+Any primary extreme,SARIMAX D,held-out after change,3,395.086,514.935,-314.789
+Any primary extreme,SARIMAX D,held-out before change,8,541.765,864.441,160.661
+Any primary extreme,SARIMAX D,validation,9,550.715,722.906,-354.346
+Any primary extreme,XGBoost A,held-out after change,3,433.187,545.387,-329.024
+Any primary extreme,XGBoost A,held-out before change,8,779.370,1055.495,-248.909
+Any primary extreme,XGBoost A,validation,9,645.277,908.980,106.411
+Any primary extreme,XGBoost C,held-out after change,3,388.180,491.708,-206.452
+Any primary extreme,XGBoost C,held-out before change,8,708.568,1094.113,41.208
+Any primary extreme,XGBoost C,validation,9,563.786,755.633,36.207
+Any primary extreme,XGBoost D,held-out after change,3,644.571,837.603,-620.264
+Any primary extreme,XGBoost D,held-out before change,8,577.022,776.561,-62.713
+Any primary extreme,XGBoost D,validation,9,386.435,504.552,44.644

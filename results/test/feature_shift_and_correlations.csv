@@ -1,0 +1,45 @@
+period,variable,mean,sd
+pre-test (713 days),demand_mw,11937.9889,1982.7445
+pre-test (713 days),demand_lag_7d,11950.1407,1983.8863
+pre-test (713 days),temperature_fcst_c,10.9119,6.5651
+pre-test (713 days),relative_humidity_fcst_pct,80.9636,14.6625
+pre-test (713 days),solar_radiation_fcst_j_m2,429357.9903,722044.4318
+pre-test (713 days),"corr(temperature_fcst_c, demand)",-0.3698,
+pre-test (713 days),"corr(temperature_fcst_c, demand - lag 7d)",-0.0378,
+pre-test (713 days),"corr(relative_humidity_fcst_pct, demand)",0.3225,
+pre-test (713 days),"corr(relative_humidity_fcst_pct, demand - lag 7d)",0.2193,
+pre-test (713 days),"corr(solar_radiation_fcst_j_m2, demand)",-0.4265,
+pre-test (713 days),"corr(solar_radiation_fcst_j_m2, demand - lag 7d)",-0.2336,
+held-out year,demand_mw,12112.4601,1665.8895
+held-out year,demand_lag_7d,12088.7548,1666.3014
+held-out year,temperature_fcst_c,11.4698,6.8241
+held-out year,relative_humidity_fcst_pct,81.4343,14.8664
+held-out year,solar_radiation_fcst_j_m2,431232.8406,732639.1008
+held-out year,"corr(temperature_fcst_c, demand)",-0.0251,
+held-out year,"corr(temperature_fcst_c, demand - lag 7d)",-0.0069,
+held-out year,"corr(relative_humidity_fcst_pct, demand)",-0.0760,
+held-out year,"corr(relative_humidity_fcst_pct, demand - lag 7d)",0.0854,
+held-out year,"corr(solar_radiation_fcst_j_m2, demand)",0.0555,
+held-out year,"corr(solar_radiation_fcst_j_m2, demand - lag 7d)",-0.1005,
+"held-out, pre-break",demand_mw,12159.6634,1938.3502
+"held-out, pre-break",demand_lag_7d,12167.4204,1938.9396
+"held-out, pre-break",temperature_fcst_c,6.9091,4.8592
+"held-out, pre-break",relative_humidity_fcst_pct,87.8716,9.4889
+"held-out, pre-break",solar_radiation_fcst_j_m2,171359.4314,354136.0482
+"held-out, pre-break","corr(temperature_fcst_c, demand)",-0.2305,
+"held-out, pre-break","corr(temperature_fcst_c, demand - lag 7d)",-0.1115,
+"held-out, pre-break","corr(relative_humidity_fcst_pct, demand)",0.0730,
+"held-out, pre-break","corr(relative_humidity_fcst_pct, demand - lag 7d)",0.2338,
+"held-out, pre-break","corr(solar_radiation_fcst_j_m2, demand)",-0.2642,
+"held-out, pre-break","corr(solar_radiation_fcst_j_m2, demand - lag 7d)",-0.3226,
+"held-out, post-break",demand_mw,12066.5608,1347.8401
+"held-out, post-break",demand_lag_7d,12012.2623,1345.1992
+"held-out, post-break",temperature_fcst_c,15.9045,5.3851
+"held-out, post-break",relative_humidity_fcst_pct,75.1749,16.3988
+"held-out, post-break",solar_radiation_fcst_j_m2,683927.4263,898505.7384
+"held-out, post-break","corr(temperature_fcst_c, demand)",0.2701,
+"held-out, post-break","corr(temperature_fcst_c, demand - lag 7d)",0.0655,
+"held-out, post-break","corr(relative_humidity_fcst_pct, demand)",-0.2534,
+"held-out, post-break","corr(relative_humidity_fcst_pct, demand - lag 7d)",0.0242,
+"held-out, post-break","corr(solar_radiation_fcst_j_m2, demand)",0.2754,
+"held-out, post-break","corr(solar_radiation_fcst_j_m2, demand - lag 7d)",-0.0404,

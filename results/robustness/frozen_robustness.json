@@ -1,0 +1,173 @@
+{
+  "XGBoost": {
+    "A": {
+      "config": "depth8_slow",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 8,
+        "learning_rate": 0.02,
+        "min_child_weight": 30,
+        "subsample": 0.8,
+        "colsample_bytree": 0.7,
+        "reg_lambda": 30.0
+      }
+    },
+    "B": {
+      "config": "depth6_slow",
+      "params": {
+        "n_estimators": 400,
+        "max_depth": 6,
+        "learning_rate": 0.03,
+        "min_child_weight": 20,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 20.0
+      }
+    },
+    "C": {
+      "config": "depth4_check",
+      "params": {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "learning_rate": 0.04,
+        "min_child_weight": 20,
+        "subsample": 0.85,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 20.0
+      }
+    },
+    "D": {
+      "config": "depth4_more",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "min_child_weight": 10,
+        "subsample": 0.8,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 10.0
+      }
+    },
+    "A+": {
+      "config": "depth8_slow",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 8,
+        "learning_rate": 0.02,
+        "min_child_weight": 30,
+        "subsample": 0.8,
+        "colsample_bytree": 0.7,
+        "reg_lambda": 30.0
+      }
+    },
+    "B+": {
+      "config": "depth8_slow",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 8,
+        "learning_rate": 0.02,
+        "min_child_weight": 30,
+        "subsample": 0.8,
+        "colsample_bytree": 0.7,
+        "reg_lambda": 30.0
+      }
+    },
+    "C+": {
+      "config": "depth8_slow",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 8,
+        "learning_rate": 0.02,
+        "min_child_weight": 30,
+        "subsample": 0.8,
+        "colsample_bytree": 0.7,
+        "reg_lambda": 30.0
+      }
+    },
+    "D+": {
+      "config": "depth4_more",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "min_child_weight": 10,
+        "subsample": 0.8,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 10.0
+      }
+    }
+  },
+  "Random Forest": {
+    "A": {
+      "config": "leaf5_feat33",
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.33,
+        "max_depth": null
+      }
+    },
+    "B": {
+      "config": "leaf5_feat33",
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.33,
+        "max_depth": null
+      }
+    },
+    "C": {
+      "config": "leaf5_feat33",
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.33,
+        "max_depth": null
+      }
+    },
+    "D": {
+      "config": "leaf5_feat33",
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.33,
+        "max_depth": null
+      }
+    },
+    "A+": {
+      "config": "leaf5_feat33",
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.33,
+        "max_depth": null
+      }
+    },
+    "B+": {
+      "config": "leaf5_feat33",
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.33,
+        "max_depth": null
+      }
+    },
+    "C+": {
+      "config": "leaf5_feat33",
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.33,
+        "max_depth": null
+      }
+    },
+    "D+": {
+      "config": "leaf5_feat33",
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.33,
+        "max_depth": null
+      }
+    }
+  },
+  "check": {
+    "xgboost_D_equals_protocol": true,
+    "random_forest_D_equals_protocol": true
+  },
+  "rule": "Per information set: lowest unweighted mean of the four validation-fold MAEs (seed 42); within 1 MW lower RMSE, then lower fold SD.",
+  "held_out_year_used": false,
+  "xgboost_engine": "xgboost 3.4.1"
+}

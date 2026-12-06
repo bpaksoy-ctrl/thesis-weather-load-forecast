@@ -1,0 +1,145 @@
+family,info_set,config,mean_fold_mae_mw,sd_fold_mae_mw,mean_fold_rmse_mw,selected
+XGBoost,A,depth8_slow,603.6161,146.2189,884.0074,True
+XGBoost,A,depth4_check,604.0822,133.8751,885.8811,False
+XGBoost,A,sprint3_original,604.7373,136.8450,885.0379,False
+XGBoost,A,depth6_slow,604.9216,147.8180,886.0050,False
+XGBoost,A,depth3_sparse,604.9220,132.9794,884.5572,False
+XGBoost,A,depth3_reg30,605.8981,128.5851,890.8787,False
+XGBoost,A,depth2_slow,608.6670,125.4119,897.1957,False
+XGBoost,A,depth2_reg20,609.6236,124.9138,898.7026,False
+XGBoost,A,depth5_slow,612.7830,156.2688,898.4829,False
+XGBoost,A,depth2_short,613.3235,127.0490,906.7190,False
+XGBoost,A,depth4_more,615.6935,157.6003,899.9478,False
+XGBoost,A,depth2_strongreg,618.6100,128.5666,914.9913,False
+XGBoost,B,depth3_reg30,626.7827,116.2094,915.1688,False
+XGBoost,B,depth6_slow,626.8202,122.7011,902.5947,True
+XGBoost,B,depth2_short,627.4255,118.3906,922.7769,False
+XGBoost,B,depth8_slow,628.0467,118.8197,907.4770,False
+XGBoost,B,depth4_check,628.4399,116.0282,912.5370,False
+XGBoost,B,depth2_strongreg,630.8680,124.4256,928.8726,False
+XGBoost,B,depth2_reg20,630.9601,116.3425,922.4727,False
+XGBoost,B,depth2_slow,631.5645,117.3273,923.1672,False
+XGBoost,B,sprint3_original,632.8695,117.5990,912.4400,False
+XGBoost,B,depth3_sparse,633.7950,115.2774,916.3351,False
+XGBoost,B,depth5_slow,636.5627,128.2573,913.1417,False
+XGBoost,B,depth4_more,650.5698,129.2285,927.7059,False
+XGBoost,C,depth4_check,590.8738,128.7202,863.3404,True
+XGBoost,C,depth3_sparse,592.8094,129.9886,862.1626,False
+XGBoost,C,depth8_slow,593.1835,141.5210,856.9171,False
+XGBoost,C,sprint3_original,593.9506,132.3364,861.2162,False
+XGBoost,C,depth5_slow,593.9769,142.9640,855.5361,False
+XGBoost,C,depth6_slow,594.9008,141.4513,858.6778,False
+XGBoost,C,depth3_reg30,595.5588,125.0809,873.9830,False
+XGBoost,C,depth4_more,596.7942,148.0956,853.2167,False
+XGBoost,C,depth2_reg20,600.9589,129.0021,881.1074,False
+XGBoost,C,depth2_slow,601.5139,128.5392,881.3913,False
+XGBoost,C,depth2_short,605.1047,127.4789,894.5753,False
+XGBoost,C,depth2_strongreg,610.6006,127.6533,903.2793,False
+XGBoost,D,depth8_slow,469.5662,101.1240,668.6956,False
+XGBoost,D,depth4_more,470.1335,105.1068,665.0662,True
+XGBoost,D,depth5_slow,470.9845,101.4223,669.8498,False
+XGBoost,D,depth6_slow,472.5554,98.7147,672.2383,False
+XGBoost,D,sprint3_original,486.1988,107.7291,691.0969,False
+XGBoost,D,depth3_sparse,490.8248,106.8646,696.7608,False
+XGBoost,D,depth4_check,497.3193,107.1629,707.4946,False
+XGBoost,D,depth3_reg30,504.1645,110.2243,715.7995,False
+XGBoost,D,depth2_reg20,521.2158,112.2432,741.2377,False
+XGBoost,D,depth2_slow,522.0569,113.1230,741.3432,False
+XGBoost,D,depth2_short,537.7411,117.6032,764.7289,False
+XGBoost,D,depth2_strongreg,543.9744,118.7149,773.9211,False
+XGBoost,A+,depth8_slow,591.5468,142.9197,876.4973,True
+XGBoost,A+,depth6_slow,593.5784,142.0944,878.6389,False
+XGBoost,A+,depth5_slow,597.0982,145.2747,884.7027,False
+XGBoost,A+,depth4_check,598.6784,132.8222,886.1239,False
+XGBoost,A+,depth3_sparse,599.2206,132.1202,884.4970,False
+XGBoost,A+,depth3_reg30,599.7486,130.9876,889.2335,False
+XGBoost,A+,depth2_slow,600.4410,124.4383,891.3153,False
+XGBoost,A+,depth4_more,600.6168,143.9610,883.2116,False
+XGBoost,A+,sprint3_original,601.0093,134.8006,886.5222,False
+XGBoost,A+,depth2_reg20,603.1932,124.9506,895.5003,False
+XGBoost,A+,depth2_short,603.9563,123.4381,899.4253,False
+XGBoost,A+,depth2_strongreg,606.2003,124.3730,902.9756,False
+XGBoost,B+,depth8_slow,606.1629,133.3557,890.3136,True
+XGBoost,B+,depth3_sparse,610.7348,123.3935,896.0901,False
+XGBoost,B+,depth2_reg20,612.3163,121.1279,903.2747,False
+XGBoost,B+,depth2_slow,612.6290,119.8887,902.3821,False
+XGBoost,B+,depth6_slow,612.7282,133.7994,896.8619,False
+XGBoost,B+,sprint3_original,613.2284,132.2516,897.2747,False
+XGBoost,B+,depth2_short,613.7469,118.2266,909.2820,False
+XGBoost,B+,depth4_check,616.1803,126.5274,902.5116,False
+XGBoost,B+,depth3_reg30,616.4745,128.7833,905.8790,False
+XGBoost,B+,depth2_strongreg,616.5849,123.0194,913.4907,False
+XGBoost,B+,depth5_slow,618.2391,135.0665,901.6911,False
+XGBoost,B+,depth4_more,622.0858,135.7445,901.5985,False
+XGBoost,C+,depth8_slow,577.0410,140.0912,853.6477,True
+XGBoost,C+,depth6_slow,579.8280,141.4112,857.8870,False
+XGBoost,C+,depth5_slow,580.0653,142.8100,856.3542,False
+XGBoost,C+,depth4_more,583.3950,144.9865,852.3992,False
+XGBoost,C+,depth3_sparse,585.5994,132.5273,864.7242,False
+XGBoost,C+,depth4_check,586.8243,128.6477,870.3997,False
+XGBoost,C+,sprint3_original,588.2593,132.9253,869.1196,False
+XGBoost,C+,depth3_reg30,589.3979,127.7699,874.0593,False
+XGBoost,C+,depth2_slow,592.7478,124.8543,879.1785,False
+XGBoost,C+,depth2_reg20,593.3038,126.7865,880.4443,False
+XGBoost,C+,depth2_short,599.9704,127.4622,893.6200,False
+XGBoost,C+,depth2_strongreg,601.1549,125.6802,896.7150,False
+XGBoost,D+,depth8_slow,458.1204,113.7108,660.8134,False
+XGBoost,D+,depth5_slow,458.3001,111.2199,657.6583,False
+XGBoost,D+,depth4_more,459.0306,113.4508,654.2483,True
+XGBoost,D+,depth6_slow,465.8890,113.9398,669.1583,False
+XGBoost,D+,sprint3_original,486.4542,113.5942,690.0028,False
+XGBoost,D+,depth3_sparse,487.6314,112.8348,692.4190,False
+XGBoost,D+,depth4_check,494.2299,113.2701,703.5617,False
+XGBoost,D+,depth3_reg30,498.2715,113.1212,709.1157,False
+XGBoost,D+,depth2_reg20,515.3727,111.4094,733.6564,False
+XGBoost,D+,depth2_slow,517.6208,110.0861,734.1749,False
+XGBoost,D+,depth2_short,531.6831,117.7353,754.9748,False
+XGBoost,D+,depth2_strongreg,537.0656,117.5817,762.7544,False
+Random Forest,A,leaf5_feat33,603.8769,138.6292,895.9978,True
+Random Forest,A,depth12_leaf10_feat50,610.5592,126.9005,906.4257,False
+Random Forest,A,leaf5_feat60,610.6287,131.7369,910.2189,False
+Random Forest,A,leaf20_feat33,612.7014,133.1814,908.0751,False
+Random Forest,A,leaf20_feat60,613.6880,120.8818,912.9466,False
+Random Forest,A,leaf50_feat60,627.0162,117.7783,930.9755,False
+Random Forest,B,leaf5_feat33,617.9936,125.2449,912.9517,True
+Random Forest,B,leaf5_feat60,620.8391,117.6928,922.5352,False
+Random Forest,B,depth12_leaf10_feat50,622.9173,115.4874,921.2047,False
+Random Forest,B,leaf20_feat33,624.6635,118.2680,923.9736,False
+Random Forest,B,leaf20_feat60,624.9517,108.7438,927.3524,False
+Random Forest,B,leaf50_feat60,634.2339,109.0429,940.5610,False
+Random Forest,C,leaf5_feat33,589.8784,131.9619,883.5234,True
+Random Forest,C,leaf5_feat60,594.6871,121.8153,896.5664,False
+Random Forest,C,depth12_leaf10_feat50,597.9172,122.0511,896.1495,False
+Random Forest,C,leaf20_feat33,601.4246,129.4329,897.8904,False
+Random Forest,C,leaf20_feat60,603.7065,117.3933,906.7815,False
+Random Forest,C,leaf50_feat60,620.3161,116.4792,926.9470,False
+Random Forest,D,leaf5_feat33,502.8167,102.0761,727.4408,True
+Random Forest,D,leaf5_feat60,506.7795,94.3856,735.7482,False
+Random Forest,D,depth12_leaf10_feat50,517.0928,96.1301,745.5667,False
+Random Forest,D,leaf20_feat33,528.2427,102.9960,762.3413,False
+Random Forest,D,leaf20_feat60,528.6039,94.8147,761.8901,False
+Random Forest,D,leaf50_feat60,555.2835,102.3343,801.0071,False
+Random Forest,A+,leaf5_feat33,586.4645,136.5491,879.2624,True
+Random Forest,A+,leaf5_feat60,591.9402,129.1747,892.9656,False
+Random Forest,A+,depth12_leaf10_feat50,593.8023,129.9882,892.0217,False
+Random Forest,A+,leaf20_feat33,597.2012,134.4011,890.9784,False
+Random Forest,A+,leaf20_feat60,600.8487,128.0007,901.7012,False
+Random Forest,A+,leaf50_feat60,614.0461,126.5234,916.2844,False
+Random Forest,B+,leaf5_feat33,598.1015,132.8327,892.6279,True
+Random Forest,B+,leaf5_feat60,599.5776,124.7829,900.3344,False
+Random Forest,B+,depth12_leaf10_feat50,600.9679,126.3959,898.2034,False
+Random Forest,B+,leaf20_feat33,606.0388,127.8327,902.7897,False
+Random Forest,B+,leaf20_feat60,606.2372,122.0129,906.7368,False
+Random Forest,B+,leaf50_feat60,617.8828,121.5627,922.5147,False
+Random Forest,C+,leaf5_feat33,575.3948,133.3561,867.9775,True
+Random Forest,C+,leaf5_feat60,583.8153,128.7772,886.2142,False
+Random Forest,C+,depth12_leaf10_feat50,584.7737,128.2816,882.9885,False
+Random Forest,C+,leaf20_feat33,589.7276,130.6497,884.3094,False
+Random Forest,C+,leaf20_feat60,594.6951,128.5957,896.1193,False
+Random Forest,C+,leaf50_feat60,609.0986,127.9333,912.5783,False
+Random Forest,D+,leaf5_feat33,495.4674,108.8649,719.4401,True
+Random Forest,D+,leaf5_feat60,498.2257,104.3247,725.5886,False
+Random Forest,D+,depth12_leaf10_feat50,507.0955,105.1776,733.5066,False
+Random Forest,D+,leaf20_feat33,517.0446,109.8616,751.3747,False
+Random Forest,D+,leaf20_feat60,517.5561,105.3647,751.2268,False
+Random Forest,D+,leaf50_feat60,543.2041,108.4906,790.7596,False

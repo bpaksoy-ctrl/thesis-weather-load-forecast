@@ -1,0 +1,325 @@
+period,window,model,seed,method,feature,mean_abs_mw,mean_mw
+validation,Fold 1,XGBoost D,42,TreeSHAP,demand_lag_2d,261.1184,122.4397
+validation,Fold 1,XGBoost D,42,TreeSHAP,demand_lag_7d,937.6949,376.1176
+validation,Fold 1,XGBoost D,42,TreeSHAP,demand_lag_14d,262.5869,87.3386
+validation,Fold 1,XGBoost D,42,TreeSHAP,hour,118.4121,-4.7763
+validation,Fold 1,XGBoost D,42,TreeSHAP,day_of_week,244.7609,23.3811
+validation,Fold 1,XGBoost D,42,TreeSHAP,month,192.2154,83.4393
+validation,Fold 1,XGBoost D,42,TreeSHAP,temperature_fcst_c,116.5953,-22.6869
+validation,Fold 1,XGBoost D,42,TreeSHAP,relative_humidity_fcst_pct,108.8316,80.3158
+validation,Fold 1,XGBoost D,42,TreeSHAP,solar_radiation_fcst_j_m2,208.7741,121.8352
+validation,Fold 1,XGBoost D,1,TreeSHAP,demand_lag_2d,271.0473,125.5375
+validation,Fold 1,XGBoost D,1,TreeSHAP,demand_lag_7d,924.7393,362.5163
+validation,Fold 1,XGBoost D,1,TreeSHAP,demand_lag_14d,267.8066,91.3879
+validation,Fold 1,XGBoost D,1,TreeSHAP,hour,116.2527,-6.4122
+validation,Fold 1,XGBoost D,1,TreeSHAP,day_of_week,246.3756,21.0336
+validation,Fold 1,XGBoost D,1,TreeSHAP,month,190.8795,88.2576
+validation,Fold 1,XGBoost D,1,TreeSHAP,temperature_fcst_c,116.4980,-20.2626
+validation,Fold 1,XGBoost D,1,TreeSHAP,relative_humidity_fcst_pct,109.3393,85.2775
+validation,Fold 1,XGBoost D,1,TreeSHAP,solar_radiation_fcst_j_m2,207.5482,116.8792
+validation,Fold 1,XGBoost D,2,TreeSHAP,demand_lag_2d,265.3069,111.8954
+validation,Fold 1,XGBoost D,2,TreeSHAP,demand_lag_7d,928.6752,383.7600
+validation,Fold 1,XGBoost D,2,TreeSHAP,demand_lag_14d,264.3573,91.0777
+validation,Fold 1,XGBoost D,2,TreeSHAP,hour,121.4162,-8.6816
+validation,Fold 1,XGBoost D,2,TreeSHAP,day_of_week,243.8770,22.9381
+validation,Fold 1,XGBoost D,2,TreeSHAP,month,190.3282,86.1254
+validation,Fold 1,XGBoost D,2,TreeSHAP,temperature_fcst_c,116.5357,-21.8084
+validation,Fold 1,XGBoost D,2,TreeSHAP,relative_humidity_fcst_pct,111.7279,84.4375
+validation,Fold 1,XGBoost D,2,TreeSHAP,solar_radiation_fcst_j_m2,204.9727,114.3391
+validation,Fold 1,XGBoost D,3,TreeSHAP,demand_lag_2d,266.1197,114.5280
+validation,Fold 1,XGBoost D,3,TreeSHAP,demand_lag_7d,949.0587,388.4630
+validation,Fold 1,XGBoost D,3,TreeSHAP,demand_lag_14d,242.9091,77.0645
+validation,Fold 1,XGBoost D,3,TreeSHAP,hour,118.2915,-1.6708
+validation,Fold 1,XGBoost D,3,TreeSHAP,day_of_week,243.2581,21.6393
+validation,Fold 1,XGBoost D,3,TreeSHAP,month,186.8740,92.3363
+validation,Fold 1,XGBoost D,3,TreeSHAP,temperature_fcst_c,117.7236,-18.5477
+validation,Fold 1,XGBoost D,3,TreeSHAP,relative_humidity_fcst_pct,104.7182,77.4915
+validation,Fold 1,XGBoost D,3,TreeSHAP,solar_radiation_fcst_j_m2,209.5787,114.9839
+validation,Fold 1,XGBoost D,4,TreeSHAP,demand_lag_2d,271.3707,109.5589
+validation,Fold 1,XGBoost D,4,TreeSHAP,demand_lag_7d,934.6983,378.1319
+validation,Fold 1,XGBoost D,4,TreeSHAP,demand_lag_14d,247.7946,94.5564
+validation,Fold 1,XGBoost D,4,TreeSHAP,hour,124.6305,-2.6975
+validation,Fold 1,XGBoost D,4,TreeSHAP,day_of_week,241.5687,21.3450
+validation,Fold 1,XGBoost D,4,TreeSHAP,month,192.6145,90.5801
+validation,Fold 1,XGBoost D,4,TreeSHAP,temperature_fcst_c,116.7549,-19.2437
+validation,Fold 1,XGBoost D,4,TreeSHAP,relative_humidity_fcst_pct,106.5278,80.1391
+validation,Fold 1,XGBoost D,4,TreeSHAP,solar_radiation_fcst_j_m2,206.9667,114.6373
+validation,Fold 1,Polynomial LR D,-,exact linear attribution,demand_lag_2d,230.2296,109.0833
+validation,Fold 1,Polynomial LR D,-,exact linear attribution,demand_lag_7d,529.4639,249.1447
+validation,Fold 1,Polynomial LR D,-,exact linear attribution,demand_lag_14d,255.1177,101.0650
+validation,Fold 1,Polynomial LR D,-,exact linear attribution,hour,706.7845,0.0000
+validation,Fold 1,Polynomial LR D,-,exact linear attribution,day_of_week,329.0608,11.3807
+validation,Fold 1,Polynomial LR D,-,exact linear attribution,month,172.6298,35.3770
+validation,Fold 1,Polynomial LR D,-,exact linear attribution,temperature_fcst_c,200.7583,3.4896
+validation,Fold 1,Polynomial LR D,-,exact linear attribution,relative_humidity_fcst_pct,141.1746,96.5500
+validation,Fold 1,Polynomial LR D,-,exact linear attribution,solar_radiation_fcst_j_m2,359.3262,259.0968
+validation,Fold 2,XGBoost D,42,TreeSHAP,demand_lag_2d,252.3060,36.1295
+validation,Fold 2,XGBoost D,42,TreeSHAP,demand_lag_7d,882.0197,117.0865
+validation,Fold 2,XGBoost D,42,TreeSHAP,demand_lag_14d,265.9218,69.6534
+validation,Fold 2,XGBoost D,42,TreeSHAP,hour,116.2601,-9.5138
+validation,Fold 2,XGBoost D,42,TreeSHAP,day_of_week,255.9919,13.1878
+validation,Fold 2,XGBoost D,42,TreeSHAP,month,119.3298,-104.7862
+validation,Fold 2,XGBoost D,42,TreeSHAP,temperature_fcst_c,133.7059,41.7378
+validation,Fold 2,XGBoost D,42,TreeSHAP,relative_humidity_fcst_pct,111.9694,-21.8203
+validation,Fold 2,XGBoost D,42,TreeSHAP,solar_radiation_fcst_j_m2,231.3458,26.4514
+validation,Fold 2,XGBoost D,1,TreeSHAP,demand_lag_2d,262.7142,32.5317
+validation,Fold 2,XGBoost D,1,TreeSHAP,demand_lag_7d,860.5423,125.4261
+validation,Fold 2,XGBoost D,1,TreeSHAP,demand_lag_14d,270.1231,70.0797
+validation,Fold 2,XGBoost D,1,TreeSHAP,hour,120.0429,-11.3976
+validation,Fold 2,XGBoost D,1,TreeSHAP,day_of_week,260.2861,8.5413
+validation,Fold 2,XGBoost D,1,TreeSHAP,month,116.6662,-103.5875
+validation,Fold 2,XGBoost D,1,TreeSHAP,temperature_fcst_c,132.1509,46.0508
+validation,Fold 2,XGBoost D,1,TreeSHAP,relative_humidity_fcst_pct,107.8107,-15.1289
+validation,Fold 2,XGBoost D,1,TreeSHAP,solar_radiation_fcst_j_m2,230.1520,19.7733
+validation,Fold 2,XGBoost D,2,TreeSHAP,demand_lag_2d,264.9005,35.5729
+validation,Fold 2,XGBoost D,2,TreeSHAP,demand_lag_7d,873.9651,121.8275
+validation,Fold 2,XGBoost D,2,TreeSHAP,demand_lag_14d,261.2658,69.8059
+validation,Fold 2,XGBoost D,2,TreeSHAP,hour,119.5508,-9.5442
+validation,Fold 2,XGBoost D,2,TreeSHAP,day_of_week,259.1602,8.8402
+validation,Fold 2,XGBoost D,2,TreeSHAP,month,109.4565,-90.5141
+validation,Fold 2,XGBoost D,2,TreeSHAP,temperature_fcst_c,129.9466,44.2114
+validation,Fold 2,XGBoost D,2,TreeSHAP,relative_humidity_fcst_pct,110.6726,-17.4688
+validation,Fold 2,XGBoost D,2,TreeSHAP,solar_radiation_fcst_j_m2,230.8805,17.2853
+validation,Fold 2,XGBoost D,3,TreeSHAP,demand_lag_2d,262.9619,27.1816
+validation,Fold 2,XGBoost D,3,TreeSHAP,demand_lag_7d,867.4433,117.7551
+validation,Fold 2,XGBoost D,3,TreeSHAP,demand_lag_14d,274.7020,69.6494
+validation,Fold 2,XGBoost D,3,TreeSHAP,hour,116.8666,-9.3722
+validation,Fold 2,XGBoost D,3,TreeSHAP,day_of_week,262.9767,9.2219
+validation,Fold 2,XGBoost D,3,TreeSHAP,month,112.6287,-96.9150
+validation,Fold 2,XGBoost D,3,TreeSHAP,temperature_fcst_c,135.8917,49.0576
+validation,Fold 2,XGBoost D,3,TreeSHAP,relative_humidity_fcst_pct,109.5284,-21.6655
+validation,Fold 2,XGBoost D,3,TreeSHAP,solar_radiation_fcst_j_m2,230.3378,20.9939
+validation,Fold 2,XGBoost D,4,TreeSHAP,demand_lag_2d,272.0666,23.8588
+validation,Fold 2,XGBoost D,4,TreeSHAP,demand_lag_7d,848.1222,123.2582
+validation,Fold 2,XGBoost D,4,TreeSHAP,demand_lag_14d,268.7979,73.6701
+validation,Fold 2,XGBoost D,4,TreeSHAP,hour,124.0721,-9.9029
+validation,Fold 2,XGBoost D,4,TreeSHAP,day_of_week,261.9608,9.9118
+validation,Fold 2,XGBoost D,4,TreeSHAP,month,109.6479,-94.3052
+validation,Fold 2,XGBoost D,4,TreeSHAP,temperature_fcst_c,130.8513,42.3983
+validation,Fold 2,XGBoost D,4,TreeSHAP,relative_humidity_fcst_pct,113.5908,-21.5161
+validation,Fold 2,XGBoost D,4,TreeSHAP,solar_radiation_fcst_j_m2,230.7188,20.5538
+validation,Fold 2,Polynomial LR D,-,exact linear attribution,demand_lag_2d,220.1163,19.8744
+validation,Fold 2,Polynomial LR D,-,exact linear attribution,demand_lag_7d,524.3370,74.1470
+validation,Fold 2,Polynomial LR D,-,exact linear attribution,demand_lag_14d,281.6540,78.0408
+validation,Fold 2,Polynomial LR D,-,exact linear attribution,hour,711.4788,-0.0000
+validation,Fold 2,Polynomial LR D,-,exact linear attribution,day_of_week,337.6599,-9.7850
+validation,Fold 2,Polynomial LR D,-,exact linear attribution,month,159.9143,-127.5937
+validation,Fold 2,Polynomial LR D,-,exact linear attribution,temperature_fcst_c,171.1391,78.8116
+validation,Fold 2,Polynomial LR D,-,exact linear attribution,relative_humidity_fcst_pct,161.2188,-38.4154
+validation,Fold 2,Polynomial LR D,-,exact linear attribution,solar_radiation_fcst_j_m2,404.9005,86.9409
+validation,Fold 3,XGBoost D,42,TreeSHAP,demand_lag_2d,278.3711,-235.7003
+validation,Fold 3,XGBoost D,42,TreeSHAP,demand_lag_7d,731.3969,-640.6262
+validation,Fold 3,XGBoost D,42,TreeSHAP,demand_lag_14d,232.8773,-163.5934
+validation,Fold 3,XGBoost D,42,TreeSHAP,hour,124.9988,-22.6470
+validation,Fold 3,XGBoost D,42,TreeSHAP,day_of_week,320.1152,16.1268
+validation,Fold 3,XGBoost D,42,TreeSHAP,month,124.6283,10.4933
+validation,Fold 3,XGBoost D,42,TreeSHAP,temperature_fcst_c,157.1510,-117.1876
+validation,Fold 3,XGBoost D,42,TreeSHAP,relative_humidity_fcst_pct,203.4111,-153.5450
+validation,Fold 3,XGBoost D,42,TreeSHAP,solar_radiation_fcst_j_m2,419.1988,-201.0661
+validation,Fold 3,XGBoost D,1,TreeSHAP,demand_lag_2d,292.4103,-245.6619
+validation,Fold 3,XGBoost D,1,TreeSHAP,demand_lag_7d,714.1196,-620.8190
+validation,Fold 3,XGBoost D,1,TreeSHAP,demand_lag_14d,257.1980,-193.9068
+validation,Fold 3,XGBoost D,1,TreeSHAP,hour,131.3255,-24.6867
+validation,Fold 3,XGBoost D,1,TreeSHAP,day_of_week,317.3144,16.1985
+validation,Fold 3,XGBoost D,1,TreeSHAP,month,114.0376,22.2210
+validation,Fold 3,XGBoost D,1,TreeSHAP,temperature_fcst_c,156.3524,-119.2245
+validation,Fold 3,XGBoost D,1,TreeSHAP,relative_humidity_fcst_pct,202.2145,-150.8886
+validation,Fold 3,XGBoost D,1,TreeSHAP,solar_radiation_fcst_j_m2,416.8034,-200.6093
+validation,Fold 3,XGBoost D,2,TreeSHAP,demand_lag_2d,279.1846,-232.6305
+validation,Fold 3,XGBoost D,2,TreeSHAP,demand_lag_7d,711.5378,-628.5735
+validation,Fold 3,XGBoost D,2,TreeSHAP,demand_lag_14d,251.3759,-175.4585
+validation,Fold 3,XGBoost D,2,TreeSHAP,hour,127.5126,-23.4561
+validation,Fold 3,XGBoost D,2,TreeSHAP,day_of_week,322.0535,10.7904
+validation,Fold 3,XGBoost D,2,TreeSHAP,month,124.2351,13.5619
+validation,Fold 3,XGBoost D,2,TreeSHAP,temperature_fcst_c,156.4391,-116.9565
+validation,Fold 3,XGBoost D,2,TreeSHAP,relative_humidity_fcst_pct,205.6526,-150.5037
+validation,Fold 3,XGBoost D,2,TreeSHAP,solar_radiation_fcst_j_m2,421.5880,-213.9877
+validation,Fold 3,XGBoost D,3,TreeSHAP,demand_lag_2d,280.3849,-236.1928
+validation,Fold 3,XGBoost D,3,TreeSHAP,demand_lag_7d,737.6662,-643.6854
+validation,Fold 3,XGBoost D,3,TreeSHAP,demand_lag_14d,249.6953,-176.5104
+validation,Fold 3,XGBoost D,3,TreeSHAP,hour,128.2806,-23.5891
+validation,Fold 3,XGBoost D,3,TreeSHAP,day_of_week,321.3669,22.0804
+validation,Fold 3,XGBoost D,3,TreeSHAP,month,113.8932,17.1669
+validation,Fold 3,XGBoost D,3,TreeSHAP,temperature_fcst_c,157.4936,-117.2836
+validation,Fold 3,XGBoost D,3,TreeSHAP,relative_humidity_fcst_pct,204.6669,-154.3581
+validation,Fold 3,XGBoost D,3,TreeSHAP,solar_radiation_fcst_j_m2,418.2017,-204.7261
+validation,Fold 3,XGBoost D,4,TreeSHAP,demand_lag_2d,298.1063,-256.9990
+validation,Fold 3,XGBoost D,4,TreeSHAP,demand_lag_7d,703.2356,-615.0676
+validation,Fold 3,XGBoost D,4,TreeSHAP,demand_lag_14d,239.5078,-170.1932
+validation,Fold 3,XGBoost D,4,TreeSHAP,hour,134.2278,-21.6743
+validation,Fold 3,XGBoost D,4,TreeSHAP,day_of_week,324.8234,17.6799
+validation,Fold 3,XGBoost D,4,TreeSHAP,month,120.3701,15.4936
+validation,Fold 3,XGBoost D,4,TreeSHAP,temperature_fcst_c,158.7586,-122.3067
+validation,Fold 3,XGBoost D,4,TreeSHAP,relative_humidity_fcst_pct,212.0890,-156.2145
+validation,Fold 3,XGBoost D,4,TreeSHAP,solar_radiation_fcst_j_m2,410.8696,-202.7595
+validation,Fold 3,Polynomial LR D,-,exact linear attribution,demand_lag_2d,242.3173,-216.9503
+validation,Fold 3,Polynomial LR D,-,exact linear attribution,demand_lag_7d,601.7571,-531.0370
+validation,Fold 3,Polynomial LR D,-,exact linear attribution,demand_lag_14d,317.2997,-276.8621
+validation,Fold 3,Polynomial LR D,-,exact linear attribution,hour,743.0991,0.0000
+validation,Fold 3,Polynomial LR D,-,exact linear attribution,day_of_week,340.5059,5.4855
+validation,Fold 3,Polynomial LR D,-,exact linear attribution,month,227.6781,103.4997
+validation,Fold 3,Polynomial LR D,-,exact linear attribution,temperature_fcst_c,176.1455,-130.7866
+validation,Fold 3,Polynomial LR D,-,exact linear attribution,relative_humidity_fcst_pct,261.0234,-202.5865
+validation,Fold 3,Polynomial LR D,-,exact linear attribution,solar_radiation_fcst_j_m2,757.4932,-438.1297
+validation,Fold 4,XGBoost D,42,TreeSHAP,demand_lag_2d,221.5779,-179.1325
+validation,Fold 4,XGBoost D,42,TreeSHAP,demand_lag_7d,635.6699,-544.8427
+validation,Fold 4,XGBoost D,42,TreeSHAP,demand_lag_14d,277.2291,-192.9803
+validation,Fold 4,XGBoost D,42,TreeSHAP,hour,125.6160,-15.5357
+validation,Fold 4,XGBoost D,42,TreeSHAP,day_of_week,305.9638,8.5919
+validation,Fold 4,XGBoost D,42,TreeSHAP,month,66.2779,44.2400
+validation,Fold 4,XGBoost D,42,TreeSHAP,temperature_fcst_c,150.0905,-33.0459
+validation,Fold 4,XGBoost D,42,TreeSHAP,relative_humidity_fcst_pct,206.7919,-119.1595
+validation,Fold 4,XGBoost D,42,TreeSHAP,solar_radiation_fcst_j_m2,386.3123,-133.1452
+validation,Fold 4,XGBoost D,1,TreeSHAP,demand_lag_2d,236.5642,-192.4750
+validation,Fold 4,XGBoost D,1,TreeSHAP,demand_lag_7d,648.2522,-555.6300
+validation,Fold 4,XGBoost D,1,TreeSHAP,demand_lag_14d,258.8385,-178.1887
+validation,Fold 4,XGBoost D,1,TreeSHAP,hour,129.3127,-15.2532
+validation,Fold 4,XGBoost D,1,TreeSHAP,day_of_week,303.7651,5.7494
+validation,Fold 4,XGBoost D,1,TreeSHAP,month,65.0472,40.9798
+validation,Fold 4,XGBoost D,1,TreeSHAP,temperature_fcst_c,151.9929,-20.3247
+validation,Fold 4,XGBoost D,1,TreeSHAP,relative_humidity_fcst_pct,213.1484,-128.3013
+validation,Fold 4,XGBoost D,1,TreeSHAP,solar_radiation_fcst_j_m2,382.3427,-127.9659
+validation,Fold 4,XGBoost D,2,TreeSHAP,demand_lag_2d,239.0221,-196.7940
+validation,Fold 4,XGBoost D,2,TreeSHAP,demand_lag_7d,646.1458,-548.6833
+validation,Fold 4,XGBoost D,2,TreeSHAP,demand_lag_14d,248.1061,-168.8772
+validation,Fold 4,XGBoost D,2,TreeSHAP,hour,123.0000,-14.6093
+validation,Fold 4,XGBoost D,2,TreeSHAP,day_of_week,303.8493,1.9133
+validation,Fold 4,XGBoost D,2,TreeSHAP,month,63.8137,49.7545
+validation,Fold 4,XGBoost D,2,TreeSHAP,temperature_fcst_c,157.9559,-15.6734
+validation,Fold 4,XGBoost D,2,TreeSHAP,relative_humidity_fcst_pct,206.1952,-118.1515
+validation,Fold 4,XGBoost D,2,TreeSHAP,solar_radiation_fcst_j_m2,392.0836,-143.1518
+validation,Fold 4,XGBoost D,3,TreeSHAP,demand_lag_2d,230.7954,-187.1847
+validation,Fold 4,XGBoost D,3,TreeSHAP,demand_lag_7d,661.0754,-568.8169
+validation,Fold 4,XGBoost D,3,TreeSHAP,demand_lag_14d,247.2768,-160.2592
+validation,Fold 4,XGBoost D,3,TreeSHAP,hour,124.2014,-14.5831
+validation,Fold 4,XGBoost D,3,TreeSHAP,day_of_week,303.3014,9.4414
+validation,Fold 4,XGBoost D,3,TreeSHAP,month,65.6250,46.2256
+validation,Fold 4,XGBoost D,3,TreeSHAP,temperature_fcst_c,160.9295,-23.3346
+validation,Fold 4,XGBoost D,3,TreeSHAP,relative_humidity_fcst_pct,209.3282,-123.6542
+validation,Fold 4,XGBoost D,3,TreeSHAP,solar_radiation_fcst_j_m2,391.2849,-133.2526
+validation,Fold 4,XGBoost D,4,TreeSHAP,demand_lag_2d,246.7032,-205.0957
+validation,Fold 4,XGBoost D,4,TreeSHAP,demand_lag_7d,640.9994,-553.9782
+validation,Fold 4,XGBoost D,4,TreeSHAP,demand_lag_14d,253.9042,-161.6285
+validation,Fold 4,XGBoost D,4,TreeSHAP,hour,130.8755,-15.3584
+validation,Fold 4,XGBoost D,4,TreeSHAP,day_of_week,305.6226,11.9597
+validation,Fold 4,XGBoost D,4,TreeSHAP,month,65.4318,44.6591
+validation,Fold 4,XGBoost D,4,TreeSHAP,temperature_fcst_c,151.6324,-23.3168
+validation,Fold 4,XGBoost D,4,TreeSHAP,relative_humidity_fcst_pct,207.8255,-118.7859
+validation,Fold 4,XGBoost D,4,TreeSHAP,solar_radiation_fcst_j_m2,388.4066,-143.8699
+validation,Fold 4,Polynomial LR D,-,exact linear attribution,demand_lag_2d,223.3272,-187.0208
+validation,Fold 4,Polynomial LR D,-,exact linear attribution,demand_lag_7d,474.3130,-408.4015
+validation,Fold 4,Polynomial LR D,-,exact linear attribution,demand_lag_14d,277.9880,-242.9282
+validation,Fold 4,Polynomial LR D,-,exact linear attribution,hour,736.3877,0.0000
+validation,Fold 4,Polynomial LR D,-,exact linear attribution,day_of_week,350.0503,-9.5573
+validation,Fold 4,Polynomial LR D,-,exact linear attribution,month,102.0544,-1.0713
+validation,Fold 4,Polynomial LR D,-,exact linear attribution,temperature_fcst_c,194.5166,3.4589
+validation,Fold 4,Polynomial LR D,-,exact linear attribution,relative_humidity_fcst_pct,242.2583,-167.1110
+validation,Fold 4,Polynomial LR D,-,exact linear attribution,solar_radiation_fcst_j_m2,721.3652,-297.9969
+held-out before change,before change,XGBoost D,42,TreeSHAP,demand_lag_2d,287.3871,28.6429
+held-out before change,before change,XGBoost D,42,TreeSHAP,demand_lag_7d,791.9599,68.9821
+held-out before change,before change,XGBoost D,42,TreeSHAP,demand_lag_14d,326.7471,34.6346
+held-out before change,before change,XGBoost D,42,TreeSHAP,hour,149.5851,3.7440
+held-out before change,before change,XGBoost D,42,TreeSHAP,day_of_week,263.9361,16.7753
+held-out before change,before change,XGBoost D,42,TreeSHAP,month,132.1111,-14.6948
+held-out before change,before change,XGBoost D,42,TreeSHAP,temperature_fcst_c,155.8822,34.9839
+held-out before change,before change,XGBoost D,42,TreeSHAP,relative_humidity_fcst_pct,131.1959,95.8570
+held-out before change,before change,XGBoost D,42,TreeSHAP,solar_radiation_fcst_j_m2,234.2969,130.6603
+held-out after change,after change,XGBoost D,42,TreeSHAP,demand_lag_2d,199.1789,18.6727
+held-out after change,after change,XGBoost D,42,TreeSHAP,demand_lag_7d,502.1651,-99.1416
+held-out after change,after change,XGBoost D,42,TreeSHAP,demand_lag_14d,241.7087,12.3772
+held-out after change,after change,XGBoost D,42,TreeSHAP,hour,129.4309,-19.2805
+held-out after change,after change,XGBoost D,42,TreeSHAP,day_of_week,292.7647,8.8219
+held-out after change,after change,XGBoost D,42,TreeSHAP,month,63.8831,6.0446
+held-out after change,after change,XGBoost D,42,TreeSHAP,temperature_fcst_c,153.9057,-38.3917
+held-out after change,after change,XGBoost D,42,TreeSHAP,relative_humidity_fcst_pct,184.6830,-57.1759
+held-out after change,after change,XGBoost D,42,TreeSHAP,solar_radiation_fcst_j_m2,514.9067,-256.1613
+held-out before change,before change,XGBoost D,1,TreeSHAP,demand_lag_2d,294.1171,27.0487
+held-out before change,before change,XGBoost D,1,TreeSHAP,demand_lag_7d,801.3324,67.5355
+held-out before change,before change,XGBoost D,1,TreeSHAP,demand_lag_14d,307.4997,40.1400
+held-out before change,before change,XGBoost D,1,TreeSHAP,hour,150.8740,-0.4175
+held-out before change,before change,XGBoost D,1,TreeSHAP,day_of_week,265.1913,14.9175
+held-out before change,before change,XGBoost D,1,TreeSHAP,month,130.9656,-14.7142
+held-out before change,before change,XGBoost D,1,TreeSHAP,temperature_fcst_c,158.7248,35.2523
+held-out before change,before change,XGBoost D,1,TreeSHAP,relative_humidity_fcst_pct,132.5932,96.1405
+held-out before change,before change,XGBoost D,1,TreeSHAP,solar_radiation_fcst_j_m2,238.1454,135.4065
+held-out after change,after change,XGBoost D,1,TreeSHAP,demand_lag_2d,205.9597,16.5108
+held-out after change,after change,XGBoost D,1,TreeSHAP,demand_lag_7d,511.9925,-101.7123
+held-out after change,after change,XGBoost D,1,TreeSHAP,demand_lag_14d,227.2965,19.3606
+held-out after change,after change,XGBoost D,1,TreeSHAP,hour,129.8862,-23.0409
+held-out after change,after change,XGBoost D,1,TreeSHAP,day_of_week,293.7617,5.6562
+held-out after change,after change,XGBoost D,1,TreeSHAP,month,61.0283,13.1830
+held-out after change,after change,XGBoost D,1,TreeSHAP,temperature_fcst_c,157.1688,-35.3607
+held-out after change,after change,XGBoost D,1,TreeSHAP,relative_humidity_fcst_pct,185.7173,-56.9541
+held-out after change,after change,XGBoost D,1,TreeSHAP,solar_radiation_fcst_j_m2,512.8210,-250.5563
+held-out before change,before change,XGBoost D,2,TreeSHAP,demand_lag_2d,294.9177,22.6091
+held-out before change,before change,XGBoost D,2,TreeSHAP,demand_lag_7d,800.8043,69.4526
+held-out before change,before change,XGBoost D,2,TreeSHAP,demand_lag_14d,307.0343,38.0688
+held-out before change,before change,XGBoost D,2,TreeSHAP,hour,155.7469,1.9952
+held-out before change,before change,XGBoost D,2,TreeSHAP,day_of_week,268.1159,14.5459
+held-out before change,before change,XGBoost D,2,TreeSHAP,month,129.4014,-13.7625
+held-out before change,before change,XGBoost D,2,TreeSHAP,temperature_fcst_c,158.3584,38.9526
+held-out before change,before change,XGBoost D,2,TreeSHAP,relative_humidity_fcst_pct,136.2447,101.0783
+held-out before change,before change,XGBoost D,2,TreeSHAP,solar_radiation_fcst_j_m2,236.6599,130.6590
+held-out after change,after change,XGBoost D,2,TreeSHAP,demand_lag_2d,204.1866,12.0512
+held-out after change,after change,XGBoost D,2,TreeSHAP,demand_lag_7d,519.3931,-95.0781
+held-out after change,after change,XGBoost D,2,TreeSHAP,demand_lag_14d,226.8460,20.6945
+held-out after change,after change,XGBoost D,2,TreeSHAP,hour,134.2038,-19.4330
+held-out after change,after change,XGBoost D,2,TreeSHAP,day_of_week,296.1337,5.1572
+held-out after change,after change,XGBoost D,2,TreeSHAP,month,63.9803,15.7297
+held-out after change,after change,XGBoost D,2,TreeSHAP,temperature_fcst_c,156.4126,-38.7242
+held-out after change,after change,XGBoost D,2,TreeSHAP,relative_humidity_fcst_pct,186.0604,-54.3474
+held-out after change,after change,XGBoost D,2,TreeSHAP,solar_radiation_fcst_j_m2,514.9500,-255.0398
+held-out before change,before change,XGBoost D,3,TreeSHAP,demand_lag_2d,292.3575,28.4929
+held-out before change,before change,XGBoost D,3,TreeSHAP,demand_lag_7d,816.0360,68.4005
+held-out before change,before change,XGBoost D,3,TreeSHAP,demand_lag_14d,295.1514,38.2909
+held-out before change,before change,XGBoost D,3,TreeSHAP,hour,151.5501,1.1987
+held-out before change,before change,XGBoost D,3,TreeSHAP,day_of_week,266.1186,13.5627
+held-out before change,before change,XGBoost D,3,TreeSHAP,month,132.7054,-11.1415
+held-out before change,before change,XGBoost D,3,TreeSHAP,temperature_fcst_c,159.5917,37.6776
+held-out before change,before change,XGBoost D,3,TreeSHAP,relative_humidity_fcst_pct,128.6525,92.0477
+held-out before change,before change,XGBoost D,3,TreeSHAP,solar_radiation_fcst_j_m2,238.1375,136.1823
+held-out after change,after change,XGBoost D,3,TreeSHAP,demand_lag_2d,201.7868,16.2174
+held-out after change,after change,XGBoost D,3,TreeSHAP,demand_lag_7d,522.0814,-102.8429
+held-out after change,after change,XGBoost D,3,TreeSHAP,demand_lag_14d,215.1597,18.0921
+held-out after change,after change,XGBoost D,3,TreeSHAP,hour,130.6336,-20.9743
+held-out after change,after change,XGBoost D,3,TreeSHAP,day_of_week,296.6704,5.1659
+held-out after change,after change,XGBoost D,3,TreeSHAP,month,64.6905,13.5198
+held-out after change,after change,XGBoost D,3,TreeSHAP,temperature_fcst_c,157.2970,-38.3845
+held-out after change,after change,XGBoost D,3,TreeSHAP,relative_humidity_fcst_pct,190.3996,-65.1699
+held-out after change,after change,XGBoost D,3,TreeSHAP,solar_radiation_fcst_j_m2,521.2496,-254.9330
+held-out before change,before change,XGBoost D,4,TreeSHAP,demand_lag_2d,290.0735,24.7560
+held-out before change,before change,XGBoost D,4,TreeSHAP,demand_lag_7d,808.5549,78.4051
+held-out before change,before change,XGBoost D,4,TreeSHAP,demand_lag_14d,296.0743,29.7297
+held-out before change,before change,XGBoost D,4,TreeSHAP,hour,153.7356,0.9323
+held-out before change,before change,XGBoost D,4,TreeSHAP,day_of_week,266.6931,16.3187
+held-out before change,before change,XGBoost D,4,TreeSHAP,month,128.9841,-10.4256
+held-out before change,before change,XGBoost D,4,TreeSHAP,temperature_fcst_c,157.5530,33.1642
+held-out before change,before change,XGBoost D,4,TreeSHAP,relative_humidity_fcst_pct,136.7674,98.9088
+held-out before change,before change,XGBoost D,4,TreeSHAP,solar_radiation_fcst_j_m2,236.4697,133.3451
+held-out after change,after change,XGBoost D,4,TreeSHAP,demand_lag_2d,204.4324,16.8791
+held-out after change,after change,XGBoost D,4,TreeSHAP,demand_lag_7d,526.5638,-84.8052
+held-out after change,after change,XGBoost D,4,TreeSHAP,demand_lag_14d,208.9239,4.4532
+held-out after change,after change,XGBoost D,4,TreeSHAP,hour,132.4537,-21.8599
+held-out after change,after change,XGBoost D,4,TreeSHAP,day_of_week,292.4978,7.0246
+held-out after change,after change,XGBoost D,4,TreeSHAP,month,63.6832,12.1653
+held-out after change,after change,XGBoost D,4,TreeSHAP,temperature_fcst_c,157.9527,-34.8301
+held-out after change,after change,XGBoost D,4,TreeSHAP,relative_humidity_fcst_pct,191.6985,-60.0837
+held-out after change,after change,XGBoost D,4,TreeSHAP,solar_radiation_fcst_j_m2,513.6092,-251.8864
+held-out before change,before change,Polynomial LR D,-,exact linear attribution,demand_lag_2d,237.1517,30.9803
+held-out before change,before change,Polynomial LR D,-,exact linear attribution,demand_lag_7d,463.0040,61.0286
+held-out before change,before change,Polynomial LR D,-,exact linear attribution,demand_lag_14d,295.8015,36.5350
+held-out before change,before change,Polynomial LR D,-,exact linear attribution,hour,695.1701,0.0000
+held-out before change,before change,Polynomial LR D,-,exact linear attribution,day_of_week,333.9001,1.5398
+held-out before change,before change,Polynomial LR D,-,exact linear attribution,month,160.3114,-15.2142
+held-out before change,before change,Polynomial LR D,-,exact linear attribution,temperature_fcst_c,212.7974,39.2244
+held-out before change,before change,Polynomial LR D,-,exact linear attribution,relative_humidity_fcst_pct,154.2348,102.9948
+held-out before change,before change,Polynomial LR D,-,exact linear attribution,solar_radiation_fcst_j_m2,436.3613,283.0879
+held-out after change,after change,Polynomial LR D,-,exact linear attribution,demand_lag_2d,168.4570,16.7544
+held-out after change,after change,Polynomial LR D,-,exact linear attribution,demand_lag_7d,329.7941,17.4485
+held-out after change,after change,Polynomial LR D,-,exact linear attribution,demand_lag_14d,211.5617,0.6098
+held-out after change,after change,Polynomial LR D,-,exact linear attribution,hour,695.1701,0.0000
+held-out after change,after change,Polynomial LR D,-,exact linear attribution,day_of_week,339.7802,-4.7645
+held-out after change,after change,Polynomial LR D,-,exact linear attribution,month,81.0983,14.5210
+held-out after change,after change,Polynomial LR D,-,exact linear attribution,temperature_fcst_c,177.7125,-19.7176
+held-out after change,after change,Polynomial LR D,-,exact linear attribution,relative_humidity_fcst_pct,203.4280,-86.3060
+held-out after change,after change,Polynomial LR D,-,exact linear attribution,solar_radiation_fcst_j_m2,758.0116,-279.3253

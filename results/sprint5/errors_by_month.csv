@@ -1,0 +1,337 @@
+model,period,month,n_days,mae_mw,bias_mw
+Linear Regression A,held-out after change,4,28,759.079,-449.124
+Linear Regression A,held-out after change,5,31,457.799,-34.522
+Linear Regression A,held-out after change,6,30,390.787,-221.193
+Linear Regression A,held-out after change,7,31,329.117,-97.961
+Linear Regression A,held-out after change,8,31,370.746,-158.416
+Linear Regression A,held-out after change,9,30,475.818,-127.346
+Linear Regression A,held-out before change,1,31,558.785,61.682
+Linear Regression A,held-out before change,2,28,591.048,128.751
+Linear Regression A,held-out before change,3,29,779.191,12.859
+Linear Regression A,held-out before change,10,30,572.458,208.744
+Linear Regression A,held-out before change,11,27,477.691,-11.326
+Linear Regression A,held-out before change,12,31,708.810,14.141
+Linear Regression A,validation,1,31,479.389,34.892
+Linear Regression A,validation,2,28,569.531,73.199
+Linear Regression A,validation,3,29,617.651,247.712
+Linear Regression A,validation,4,28,891.655,13.133
+Linear Regression A,validation,5,31,648.218,66.396
+Linear Regression A,validation,6,30,652.703,223.009
+Linear Regression A,validation,7,31,664.460,-11.680
+Linear Regression A,validation,8,31,643.219,140.173
+Linear Regression A,validation,9,30,639.112,146.956
+Linear Regression A,validation,10,30,483.724,48.643
+Linear Regression A,validation,11,27,432.778,-10.459
+Linear Regression A,validation,12,31,483.474,35.666
+Linear Regression C,held-out after change,4,28,747.739,-498.806
+Linear Regression C,held-out after change,5,31,494.894,-125.821
+Linear Regression C,held-out after change,6,30,514.155,-390.615
+Linear Regression C,held-out after change,7,31,378.308,-125.314
+Linear Regression C,held-out after change,8,31,420.541,-136.077
+Linear Regression C,held-out after change,9,30,605.767,-302.170
+Linear Regression C,held-out before change,1,31,535.347,39.562
+Linear Regression C,held-out before change,2,28,592.179,133.449
+Linear Regression C,held-out before change,3,29,722.422,37.956
+Linear Regression C,held-out before change,10,30,555.679,155.684
+Linear Regression C,held-out before change,11,27,455.594,19.142
+Linear Regression C,held-out before change,12,31,593.481,104.329
+Linear Regression C,validation,1,31,436.398,-98.275
+Linear Regression C,validation,2,28,605.804,-75.375
+Linear Regression C,validation,3,29,593.224,247.924
+Linear Regression C,validation,4,28,875.317,-168.155
+Linear Regression C,validation,5,31,684.195,-144.270
+Linear Regression C,validation,6,30,746.363,374.532
+Linear Regression C,validation,7,31,714.419,-26.865
+Linear Regression C,validation,8,31,702.570,-65.764
+Linear Regression C,validation,9,30,719.606,272.635
+Linear Regression C,validation,10,30,487.391,42.873
+Linear Regression C,validation,11,27,436.646,76.243
+Linear Regression C,validation,12,31,451.234,15.152
+Linear Regression D,held-out after change,4,28,807.667,-570.581
+Linear Regression D,held-out after change,5,31,714.885,-491.743
+Linear Regression D,held-out after change,6,30,1018.398,-900.797
+Linear Regression D,held-out after change,7,31,609.091,-331.416
+Linear Regression D,held-out after change,8,31,554.465,-265.131
+Linear Regression D,held-out after change,9,30,784.238,-596.685
+Linear Regression D,held-out before change,1,31,522.191,247.771
+Linear Regression D,held-out before change,2,28,569.910,398.168
+Linear Regression D,held-out before change,3,29,730.105,393.146
+Linear Regression D,held-out before change,10,30,582.143,449.204
+Linear Regression D,held-out before change,11,27,444.482,285.538
+Linear Regression D,held-out before change,12,31,662.893,145.744
+Linear Regression D,validation,1,31,385.426,37.268
+Linear Regression D,validation,2,28,444.506,128.766
+Linear Regression D,validation,3,29,492.465,250.095
+Linear Regression D,validation,4,28,633.475,-19.006
+Linear Regression D,validation,5,31,601.566,-243.568
+Linear Regression D,validation,6,30,731.569,520.959
+Linear Regression D,validation,7,31,579.447,-143.280
+Linear Regression D,validation,8,31,667.020,-207.602
+Linear Regression D,validation,9,30,650.372,399.649
+Linear Regression D,validation,10,30,361.266,80.051
+Linear Regression D,validation,11,27,366.512,35.179
+Linear Regression D,validation,12,31,433.376,57.398
+Polynomial LR D,held-out after change,4,28,816.891,-554.353
+Polynomial LR D,held-out after change,5,31,700.126,-466.104
+Polynomial LR D,held-out after change,6,30,886.503,-764.424
+Polynomial LR D,held-out after change,7,31,565.217,-327.937
+Polynomial LR D,held-out after change,8,31,500.123,-293.007
+Polynomial LR D,held-out after change,9,30,609.347,-426.652
+Polynomial LR D,held-out before change,1,31,498.281,205.871
+Polynomial LR D,held-out before change,2,28,528.790,320.525
+Polynomial LR D,held-out before change,3,29,705.107,449.742
+Polynomial LR D,held-out before change,10,30,580.934,456.879
+Polynomial LR D,held-out before change,11,27,404.093,253.670
+Polynomial LR D,held-out before change,12,31,577.335,229.088
+Polynomial LR D,validation,1,31,378.060,-23.984
+Polynomial LR D,validation,2,28,461.525,-64.874
+Polynomial LR D,validation,3,29,486.622,191.787
+Polynomial LR D,validation,4,28,633.020,1.700
+Polynomial LR D,validation,5,31,540.427,-152.212
+Polynomial LR D,validation,6,30,603.235,373.868
+Polynomial LR D,validation,7,31,520.537,-119.325
+Polynomial LR D,validation,8,31,552.995,77.820
+Polynomial LR D,validation,9,30,563.481,346.906
+Polynomial LR D,validation,10,30,353.206,83.682
+Polynomial LR D,validation,11,27,368.658,37.151
+Polynomial LR D,validation,12,31,443.405,61.326
+Random Forest A,held-out after change,4,28,724.855,-380.605
+Random Forest A,held-out after change,5,31,481.350,-145.810
+Random Forest A,held-out after change,6,30,401.579,-213.490
+Random Forest A,held-out after change,7,31,315.453,-26.812
+Random Forest A,held-out after change,8,31,305.338,-80.146
+Random Forest A,held-out after change,9,30,470.123,-53.605
+Random Forest A,held-out before change,1,31,607.769,-218.839
+Random Forest A,held-out before change,2,28,577.092,152.555
+Random Forest A,held-out before change,3,29,779.594,33.219
+Random Forest A,held-out before change,10,30,536.491,120.680
+Random Forest A,held-out before change,11,27,471.034,-231.036
+Random Forest A,held-out before change,12,31,705.458,76.042
+Random Forest A,validation,1,31,506.948,-178.368
+Random Forest A,validation,2,28,575.585,160.795
+Random Forest A,validation,3,29,656.823,382.719
+Random Forest A,validation,4,28,899.681,265.333
+Random Forest A,validation,5,31,701.909,319.908
+Random Forest A,validation,6,30,694.296,341.963
+Random Forest A,validation,7,31,615.298,182.506
+Random Forest A,validation,8,31,697.653,245.876
+Random Forest A,validation,9,30,627.564,117.090
+Random Forest A,validation,10,30,441.740,-49.057
+Random Forest A,validation,11,27,368.997,-96.065
+Random Forest A,validation,12,31,466.863,100.145
+Random Forest C,held-out after change,4,28,704.704,-377.549
+Random Forest C,held-out after change,5,31,492.526,-169.590
+Random Forest C,held-out after change,6,30,407.619,-264.395
+Random Forest C,held-out after change,7,31,308.228,-58.142
+Random Forest C,held-out after change,8,31,302.114,-101.762
+Random Forest C,held-out after change,9,30,462.775,-128.967
+Random Forest C,held-out before change,1,31,597.686,-187.397
+Random Forest C,held-out before change,2,28,574.449,216.689
+Random Forest C,held-out before change,3,29,732.657,150.929
+Random Forest C,held-out before change,10,30,535.195,115.844
+Random Forest C,held-out before change,11,27,472.936,-223.213
+Random Forest C,held-out before change,12,31,658.925,117.509
+Random Forest C,validation,1,31,472.399,-166.790
+Random Forest C,validation,2,28,564.057,150.843
+Random Forest C,validation,3,29,685.966,440.357
+Random Forest C,validation,4,28,856.359,232.487
+Random Forest C,validation,5,31,692.738,274.056
+Random Forest C,validation,6,30,671.875,305.012
+Random Forest C,validation,7,31,596.519,123.984
+Random Forest C,validation,8,31,678.000,175.027
+Random Forest C,validation,9,30,611.825,58.134
+Random Forest C,validation,10,30,444.726,-60.406
+Random Forest C,validation,11,27,370.990,-131.196
+Random Forest C,validation,12,31,440.910,114.681
+Random Forest D,held-out after change,4,28,827.572,-566.947
+Random Forest D,held-out after change,5,31,705.213,-507.091
+Random Forest D,held-out after change,6,30,901.961,-821.793
+Random Forest D,held-out after change,7,31,565.939,-353.232
+Random Forest D,held-out after change,8,31,445.302,-298.341
+Random Forest D,held-out after change,9,30,745.985,-461.413
+Random Forest D,held-out before change,1,31,503.124,-89.042
+Random Forest D,held-out before change,2,28,498.966,305.437
+Random Forest D,held-out before change,3,29,701.054,402.578
+Random Forest D,held-out before change,10,30,484.583,284.594
+Random Forest D,held-out before change,11,27,403.334,-150.666
+Random Forest D,held-out before change,12,31,645.439,182.712
+Random Forest D,validation,1,31,431.119,-122.114
+Random Forest D,validation,2,28,420.919,151.360
+Random Forest D,validation,3,29,556.040,385.296
+Random Forest D,validation,4,28,671.989,227.769
+Random Forest D,validation,5,31,574.582,245.197
+Random Forest D,validation,6,30,609.162,346.561
+Random Forest D,validation,7,31,476.158,143.802
+Random Forest D,validation,8,31,623.395,259.076
+Random Forest D,validation,9,30,525.533,195.717
+Random Forest D,validation,10,30,360.406,-29.132
+Random Forest D,validation,11,27,346.452,-141.437
+Random Forest D,validation,12,31,427.494,165.043
+SARIMA A,held-out after change,4,28,552.536,-126.802
+SARIMA A,held-out after change,5,31,383.175,26.974
+SARIMA A,held-out after change,6,30,324.436,-100.741
+SARIMA A,held-out after change,7,31,256.178,55.777
+SARIMA A,held-out after change,8,31,276.499,-39.549
+SARIMA A,held-out after change,9,30,442.134,4.839
+SARIMA A,held-out before change,1,31,478.572,-73.388
+SARIMA A,held-out before change,2,28,576.010,211.399
+SARIMA A,held-out before change,3,29,808.277,53.824
+SARIMA A,held-out before change,10,30,412.082,-13.083
+SARIMA A,held-out before change,11,27,451.970,-188.117
+SARIMA A,held-out before change,12,31,517.554,240.420
+SARIMA A,validation,1,31,394.384,-89.138
+SARIMA A,validation,2,28,492.158,177.709
+SARIMA A,validation,3,29,480.149,-28.609
+SARIMA A,validation,4,28,740.559,-35.402
+SARIMA A,validation,5,31,547.556,-63.977
+SARIMA A,validation,6,30,625.737,-90.905
+SARIMA A,validation,7,31,594.666,28.640
+SARIMA A,validation,8,31,554.794,11.578
+SARIMA A,validation,9,30,555.557,-68.054
+SARIMA A,validation,10,30,399.220,22.519
+SARIMA A,validation,11,27,347.240,-54.425
+SARIMA A,validation,12,31,375.645,221.629
+SARIMAX C,held-out after change,4,28,543.368,-126.348
+SARIMAX C,held-out after change,5,31,391.231,19.030
+SARIMAX C,held-out after change,6,30,349.936,-99.181
+SARIMAX C,held-out after change,7,31,279.744,69.035
+SARIMAX C,held-out after change,8,31,295.232,-37.169
+SARIMAX C,held-out after change,9,30,467.747,5.569
+SARIMAX C,held-out before change,1,31,453.436,-66.508
+SARIMAX C,held-out before change,2,28,556.591,211.338
+SARIMAX C,held-out before change,3,29,783.829,39.750
+SARIMAX C,held-out before change,10,30,417.465,-29.286
+SARIMAX C,held-out before change,11,27,432.098,-175.570
+SARIMAX C,held-out before change,12,31,488.621,225.577
+SARIMAX C,validation,1,31,372.580,-86.283
+SARIMAX C,validation,2,28,479.127,182.006
+SARIMAX C,validation,3,29,455.103,-34.038
+SARIMAX C,validation,4,28,722.198,-40.668
+SARIMAX C,validation,5,31,556.130,-63.286
+SARIMAX C,validation,6,30,625.939,-99.775
+SARIMAX C,validation,7,31,614.696,33.650
+SARIMAX C,validation,8,31,576.190,16.201
+SARIMAX C,validation,9,30,560.527,-48.882
+SARIMAX C,validation,10,30,408.269,19.766
+SARIMAX C,validation,11,27,330.436,-47.721
+SARIMAX C,validation,12,31,342.917,206.776
+SARIMAX D,held-out after change,4,28,534.124,-128.263
+SARIMAX D,held-out after change,5,31,371.585,13.825
+SARIMAX D,held-out after change,6,30,354.660,-90.335
+SARIMAX D,held-out after change,7,31,287.170,80.113
+SARIMAX D,held-out after change,8,31,293.852,-40.320
+SARIMAX D,held-out after change,9,30,472.608,4.896
+SARIMAX D,held-out before change,1,31,442.822,-68.479
+SARIMAX D,held-out before change,2,28,541.858,207.077
+SARIMAX D,held-out before change,3,29,759.431,39.173
+SARIMAX D,held-out before change,10,30,410.758,-34.445
+SARIMAX D,held-out before change,11,27,421.569,-170.806
+SARIMAX D,held-out before change,12,31,481.137,220.426
+SARIMAX D,validation,1,31,367.659,-90.314
+SARIMAX D,validation,2,28,461.590,178.932
+SARIMAX D,validation,3,29,437.758,-32.329
+SARIMAX D,validation,4,28,691.953,-39.294
+SARIMAX D,validation,5,31,535.908,-62.327
+SARIMAX D,validation,6,30,592.484,-97.301
+SARIMAX D,validation,7,31,597.451,35.971
+SARIMAX D,validation,8,31,574.261,15.576
+SARIMAX D,validation,9,30,544.816,-37.613
+SARIMAX D,validation,10,30,394.658,18.901
+SARIMAX D,validation,11,27,327.000,-48.421
+SARIMAX D,validation,12,31,336.477,206.110
+Weekly naive,held-out after change,4,28,791.101,-198.536
+Weekly naive,held-out after change,5,31,538.082,116.602
+Weekly naive,held-out after change,6,30,387.524,-203.123
+Weekly naive,held-out after change,7,31,350.812,96.964
+Weekly naive,held-out after change,8,31,361.580,-75.805
+Weekly naive,held-out after change,9,30,528.858,-81.530
+Weekly naive,held-out before change,1,31,674.722,-264.162
+Weekly naive,held-out before change,2,28,736.042,318.734
+Weekly naive,held-out before change,3,29,1166.398,167.789
+Weekly naive,held-out before change,10,30,568.969,-1.776
+Weekly naive,held-out before change,11,27,594.586,-363.723
+Weekly naive,held-out before change,12,31,824.772,181.859
+Weekly naive,validation,1,31,531.363,-192.202
+Weekly naive,validation,2,28,674.248,314.795
+Weekly naive,validation,3,29,665.852,235.457
+Weekly naive,validation,4,28,1020.392,145.156
+Weekly naive,validation,5,31,744.627,82.548
+Weekly naive,validation,6,30,700.878,-173.649
+Weekly naive,validation,7,31,764.539,90.691
+Weekly naive,validation,8,31,778.141,-37.978
+Weekly naive,validation,9,30,805.886,-123.479
+Weekly naive,validation,10,30,528.217,-49.419
+Weekly naive,validation,11,27,505.817,-257.396
+Weekly naive,validation,12,31,496.423,244.639
+XGBoost A,held-out after change,4,28,727.079,-417.199
+XGBoost A,held-out after change,5,31,535.826,-231.570
+XGBoost A,held-out after change,6,30,367.679,-139.601
+XGBoost A,held-out after change,7,31,328.758,-71.782
+XGBoost A,held-out after change,8,31,318.593,-45.712
+XGBoost A,held-out after change,9,30,460.017,5.280
+XGBoost A,held-out before change,1,31,577.566,-152.728
+XGBoost A,held-out before change,2,28,544.903,58.637
+XGBoost A,held-out before change,3,29,775.307,-85.240
+XGBoost A,held-out before change,10,30,562.302,127.633
+XGBoost A,held-out before change,11,27,472.516,-176.968
+XGBoost A,held-out before change,12,31,693.328,-13.270
+XGBoost A,validation,1,31,471.809,-131.875
+XGBoost A,validation,2,28,578.649,37.658
+XGBoost A,validation,3,29,635.518,302.484
+XGBoost A,validation,4,28,897.201,212.161
+XGBoost A,validation,5,31,766.747,404.609
+XGBoost A,validation,6,30,763.086,426.469
+XGBoost A,validation,7,31,607.447,181.113
+XGBoost A,validation,8,31,740.161,332.320
+XGBoost A,validation,9,30,633.592,187.473
+XGBoost A,validation,10,30,461.696,-32.538
+XGBoost A,validation,11,27,385.469,24.003
+XGBoost A,validation,12,31,458.848,30.733
+XGBoost C,held-out after change,4,28,744.387,-479.692
+XGBoost C,held-out after change,5,31,580.955,-320.571
+XGBoost C,held-out after change,6,30,365.286,-183.044
+XGBoost C,held-out after change,7,31,318.027,-92.945
+XGBoost C,held-out after change,8,31,304.969,-78.004
+XGBoost C,held-out after change,9,30,438.879,-48.756
+XGBoost C,held-out before change,1,31,556.243,-83.158
+XGBoost C,held-out before change,2,28,561.422,91.823
+XGBoost C,held-out before change,3,29,692.556,48.709
+XGBoost C,held-out before change,10,30,578.444,209.667
+XGBoost C,held-out before change,11,27,455.871,-132.628
+XGBoost C,held-out before change,12,31,625.496,34.759
+XGBoost C,validation,1,31,432.337,-98.579
+XGBoost C,validation,2,28,614.829,-104.672
+XGBoost C,validation,3,29,651.583,301.249
+XGBoost C,validation,4,28,869.319,18.878
+XGBoost C,validation,5,31,743.327,175.100
+XGBoost C,validation,6,30,717.189,391.978
+XGBoost C,validation,7,31,603.865,93.041
+XGBoost C,validation,8,31,672.154,166.670
+XGBoost C,validation,9,30,621.532,216.047
+XGBoost C,validation,10,30,440.965,-10.500
+XGBoost C,validation,11,27,364.305,12.751
+XGBoost C,validation,12,31,442.107,44.486
+XGBoost D,held-out after change,4,28,868.551,-625.730
+XGBoost D,held-out after change,5,31,814.483,-666.842
+XGBoost D,held-out after change,6,30,880.867,-766.104
+XGBoost D,held-out after change,7,31,651.622,-469.874
+XGBoost D,held-out after change,8,31,495.011,-352.755
+XGBoost D,held-out after change,9,30,703.866,-407.085
+XGBoost D,held-out before change,1,31,476.632,-26.161
+XGBoost D,held-out before change,2,28,441.110,212.379
+XGBoost D,held-out before change,3,29,671.797,421.517
+XGBoost D,held-out before change,10,30,503.408,358.238
+XGBoost D,held-out before change,11,27,345.491,33.096
+XGBoost D,held-out before change,12,31,593.477,92.632
+XGBoost D,validation,1,31,371.307,-76.334
+XGBoost D,validation,2,28,403.612,-106.819
+XGBoost D,validation,3,29,500.690,314.052
+XGBoost D,validation,4,28,585.745,111.275
+XGBoost D,validation,5,31,532.336,148.926
+XGBoost D,validation,6,30,662.687,472.442
+XGBoost D,validation,7,31,416.776,97.739
+XGBoost D,validation,8,31,579.044,315.800
+XGBoost D,validation,9,30,526.896,331.741
+XGBoost D,validation,10,30,323.557,47.595
+XGBoost D,validation,11,27,322.937,38.465
+XGBoost D,validation,12,31,407.486,96.646

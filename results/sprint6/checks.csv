@@ -1,0 +1,115 @@
+period,window,model,seed,check,value
+validation,Fold 1,XGBoost D,42,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 1,XGBoost D,42,largest |sum of SHAP values - forecast| (MW),0.0216324
+validation,Fold 1,XGBoost D,42,largest |pred_contribs - shap.TreeExplainer| on 300 rows (MW),0
+validation,Fold 1,XGBoost D,1,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 1,XGBoost D,1,largest |sum of SHAP values - forecast| (MW),0.0212033
+validation,Fold 1,XGBoost D,2,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 1,XGBoost D,2,largest |sum of SHAP values - forecast| (MW),0.0212503
+validation,Fold 1,XGBoost D,3,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 1,XGBoost D,3,largest |sum of SHAP values - forecast| (MW),0.0230827
+validation,Fold 1,XGBoost D,4,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 1,XGBoost D,4,largest |sum of SHAP values - forecast| (MW),0.0301737
+validation,Fold 1,SARIMAX D,-,largest |refitted - stored forecast| (MW),0.000499941
+validation,Fold 1,SARIMAX D,-,largest relative residual of raw = mu + sd * z,1.20763e-07
+validation,Fold 1,SARIMAX D,-,largest |closed form - full recursion| for permuted regressors (MW),1.28178e-05
+validation,Fold 1,Polynomial LR D,-,largest |refitted - stored forecast| (MW),0.000499102
+validation,Fold 1,Random Forest D,42,largest |refitted - stored forecast| (MW),0.000499971
+validation,Fold 1,Random Forest D,1,largest |refitted - stored forecast| (MW),0.000499673
+validation,Fold 1,Random Forest D,2,largest |refitted - stored forecast| (MW),0.000499912
+validation,Fold 1,Random Forest D,3,largest |refitted - stored forecast| (MW),0.000499983
+validation,Fold 1,Random Forest D,4,largest |refitted - stored forecast| (MW),0.000499529
+validation,Fold 2,XGBoost D,42,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 2,XGBoost D,42,largest |sum of SHAP values - forecast| (MW),0.0243562
+validation,Fold 2,XGBoost D,1,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 2,XGBoost D,1,largest |sum of SHAP values - forecast| (MW),0.0193139
+validation,Fold 2,XGBoost D,2,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 2,XGBoost D,2,largest |sum of SHAP values - forecast| (MW),0.0188739
+validation,Fold 2,XGBoost D,3,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 2,XGBoost D,3,largest |sum of SHAP values - forecast| (MW),0.0188395
+validation,Fold 2,XGBoost D,4,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 2,XGBoost D,4,largest |sum of SHAP values - forecast| (MW),0.023033
+validation,Fold 2,SARIMAX D,-,largest |refitted - stored forecast| (MW),0.000499439
+validation,Fold 2,SARIMAX D,-,largest relative residual of raw = mu + sd * z,1.46395e-07
+validation,Fold 2,SARIMAX D,-,largest |closed form - full recursion| for permuted regressors (MW),1.20313e-05
+validation,Fold 2,Polynomial LR D,-,largest |refitted - stored forecast| (MW),0.000499986
+validation,Fold 2,Random Forest D,42,largest |refitted - stored forecast| (MW),0.000499985
+validation,Fold 2,Random Forest D,1,largest |refitted - stored forecast| (MW),0.000499615
+validation,Fold 2,Random Forest D,2,largest |refitted - stored forecast| (MW),0.000499506
+validation,Fold 2,Random Forest D,3,largest |refitted - stored forecast| (MW),0.000499734
+validation,Fold 2,Random Forest D,4,largest |refitted - stored forecast| (MW),0.00049976
+validation,Fold 3,XGBoost D,42,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 3,XGBoost D,42,largest |sum of SHAP values - forecast| (MW),0.0161806
+validation,Fold 3,XGBoost D,1,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 3,XGBoost D,1,largest |sum of SHAP values - forecast| (MW),0.0191471
+validation,Fold 3,XGBoost D,2,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 3,XGBoost D,2,largest |sum of SHAP values - forecast| (MW),0.0200936
+validation,Fold 3,XGBoost D,3,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 3,XGBoost D,3,largest |sum of SHAP values - forecast| (MW),0.0272151
+validation,Fold 3,XGBoost D,4,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 3,XGBoost D,4,largest |sum of SHAP values - forecast| (MW),0.0268981
+validation,Fold 3,SARIMAX D,-,largest |refitted - stored forecast| (MW),0.000499645
+validation,Fold 3,SARIMAX D,-,largest relative residual of raw = mu + sd * z,1.00498e-07
+validation,Fold 3,SARIMAX D,-,largest |closed form - full recursion| for permuted regressors (MW),1.23385e-05
+validation,Fold 3,Polynomial LR D,-,largest |refitted - stored forecast| (MW),0.000499637
+validation,Fold 3,Random Forest D,42,largest |refitted - stored forecast| (MW),0.000499933
+validation,Fold 3,Random Forest D,1,largest |refitted - stored forecast| (MW),0.000499878
+validation,Fold 3,Random Forest D,2,largest |refitted - stored forecast| (MW),0.000499799
+validation,Fold 3,Random Forest D,3,largest |refitted - stored forecast| (MW),0.000499976
+validation,Fold 3,Random Forest D,4,largest |refitted - stored forecast| (MW),0.000499496
+validation,Fold 4,XGBoost D,42,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 4,XGBoost D,42,largest |sum of SHAP values - forecast| (MW),0.0146675
+validation,Fold 4,XGBoost D,1,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 4,XGBoost D,1,largest |sum of SHAP values - forecast| (MW),0.0177031
+validation,Fold 4,XGBoost D,2,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 4,XGBoost D,2,largest |sum of SHAP values - forecast| (MW),0.0197066
+validation,Fold 4,XGBoost D,3,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 4,XGBoost D,3,largest |sum of SHAP values - forecast| (MW),0.0137794
+validation,Fold 4,XGBoost D,4,largest |refitted - stored forecast| (MW),0.0005
+validation,Fold 4,XGBoost D,4,largest |sum of SHAP values - forecast| (MW),0.0164559
+validation,Fold 4,SARIMAX D,-,largest |refitted - stored forecast| (MW),0.000499912
+validation,Fold 4,SARIMAX D,-,largest relative residual of raw = mu + sd * z,1.00859e-07
+validation,Fold 4,SARIMAX D,-,largest |closed form - full recursion| for permuted regressors (MW),1.28165e-05
+validation,Fold 4,Polynomial LR D,-,largest |refitted - stored forecast| (MW),0.000499812
+validation,Fold 4,Random Forest D,42,largest |refitted - stored forecast| (MW),0.000499569
+validation,Fold 4,Random Forest D,1,largest |refitted - stored forecast| (MW),0.000499979
+validation,Fold 4,Random Forest D,2,largest |refitted - stored forecast| (MW),0.000499941
+validation,Fold 4,Random Forest D,3,largest |refitted - stored forecast| (MW),0.000499633
+validation,Fold 4,Random Forest D,4,largest |refitted - stored forecast| (MW),0.000499985
+held-out before change,before change,XGBoost D,42,largest |refitted - stored forecast| (MW),0.0005
+held-out before change,before change,XGBoost D,42,largest |sum of SHAP values - forecast| (MW),0.0187248
+held-out after change,after change,XGBoost D,42,largest |refitted - stored forecast| (MW),0.0005
+held-out after change,after change,XGBoost D,42,largest |sum of SHAP values - forecast| (MW),0.0169543
+held-out before change,before change,XGBoost D,1,largest |refitted - stored forecast| (MW),0.0005
+held-out before change,before change,XGBoost D,1,largest |sum of SHAP values - forecast| (MW),0.0238903
+held-out after change,after change,XGBoost D,1,largest |refitted - stored forecast| (MW),0.0005
+held-out after change,after change,XGBoost D,1,largest |sum of SHAP values - forecast| (MW),0.017156
+held-out before change,before change,XGBoost D,2,largest |refitted - stored forecast| (MW),0.0005
+held-out before change,before change,XGBoost D,2,largest |sum of SHAP values - forecast| (MW),0.0175662
+held-out after change,after change,XGBoost D,2,largest |refitted - stored forecast| (MW),0.0005
+held-out after change,after change,XGBoost D,2,largest |sum of SHAP values - forecast| (MW),0.0181329
+held-out before change,before change,XGBoost D,3,largest |refitted - stored forecast| (MW),0.0005
+held-out before change,before change,XGBoost D,3,largest |sum of SHAP values - forecast| (MW),0.0234926
+held-out after change,after change,XGBoost D,3,largest |refitted - stored forecast| (MW),0.0005
+held-out after change,after change,XGBoost D,3,largest |sum of SHAP values - forecast| (MW),0.0201738
+held-out before change,before change,XGBoost D,4,largest |refitted - stored forecast| (MW),0.0005
+held-out before change,before change,XGBoost D,4,largest |sum of SHAP values - forecast| (MW),0.0216857
+held-out after change,after change,XGBoost D,4,largest |refitted - stored forecast| (MW),0.0005
+held-out after change,after change,XGBoost D,4,largest |sum of SHAP values - forecast| (MW),0.0175624
+held-out before change,before change,SARIMAX D,-,largest |refitted - stored forecast| (MW),0.000499996
+held-out before change,before change,SARIMAX D,-,largest relative residual of raw = mu + sd * z,1.06816e-07
+held-out before change,before change,SARIMAX D,-,largest |closed form - full recursion| for permuted regressors (MW),1.30632e-05
+held-out after change,after change,SARIMAX D,-,largest |refitted - stored forecast| (MW),0.000499905
+held-out after change,after change,SARIMAX D,-,largest relative residual of raw = mu + sd * z,9.29786e-08
+held-out before change,before change,Polynomial LR D,-,largest |refitted - stored forecast| (MW),0.000499993
+held-out after change,after change,Polynomial LR D,-,largest |refitted - stored forecast| (MW),0.000499984
+held-out before change,before change,Random Forest D,42,largest |refitted - stored forecast| (MW),0.000499842
+held-out after change,after change,Random Forest D,42,largest |refitted - stored forecast| (MW),0.000499978
+held-out before change,before change,Random Forest D,1,largest |refitted - stored forecast| (MW),0.000499979
+held-out after change,after change,Random Forest D,1,largest |refitted - stored forecast| (MW),0.000499814
+held-out before change,before change,Random Forest D,2,largest |refitted - stored forecast| (MW),0.000499957
+held-out after change,after change,Random Forest D,2,largest |refitted - stored forecast| (MW),0.000499931
+held-out before change,before change,Random Forest D,3,largest |refitted - stored forecast| (MW),0.000499926
+held-out after change,after change,Random Forest D,3,largest |refitted - stored forecast| (MW),0.0005
+held-out before change,before change,Random Forest D,4,largest |refitted - stored forecast| (MW),0.00049999
+held-out after change,after change,Random Forest D,4,largest |refitted - stored forecast| (MW),0.000499992

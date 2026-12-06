@@ -1,0 +1,115 @@
+kind,fold,family,variant,mae_mw,rmse_mw,mape_pct,bias_mw,n_hours,n_days
+ablation,Fold 1,Linear Regression,C,459.0844,632.5826,3.6087,43.3465,,
+ablation,Fold 1,Linear Regression,C+RH,444.6741,596.4258,3.4753,39.9916,,
+ablation,Fold 1,Linear Regression,C+Solar,391.2849,537.6316,3.0941,61.4428,,
+ablation,Fold 1,Linear Regression,D,388.2780,529.1066,3.0630,58.3035,,
+holiday_mean,Fold 1,Linear Regression,D,388.2780,529.1066,3.0630,58.3035,,
+holiday_subgroup,Fold 1,Linear Regression,D [holiday days],749.1411,,,,48.0000,2.0000
+holiday_subgroup,Fold 1,Linear Regression,D [other days],379.8859,,,,2064.0000,86.0000
+holiday_mean,Fold 1,Linear Regression,D + holiday,389.7697,525.4229,3.0890,59.1089,,
+holiday_subgroup,Fold 1,Linear Regression,D + holiday [holiday days],838.1797,,,,48.0000,2.0000
+holiday_subgroup,Fold 1,Linear Regression,D + holiday [other days],379.3416,,,,2064.0000,86.0000
+ablation,Fold 1,Polynomial LR,C,461.3838,634.7841,3.6269,43.6638,,
+ablation,Fold 1,Polynomial LR,C+RH,453.4352,600.9743,3.5418,41.1275,,
+ablation,Fold 1,Polynomial LR,C+Solar,392.9715,541.0762,3.1086,65.4133,,
+ablation,Fold 1,Polynomial LR,D,389.7216,527.3907,3.0700,61.5298,,
+holiday_mean,Fold 1,Polynomial LR,D,389.7216,527.3907,3.0700,61.5298,,
+holiday_subgroup,Fold 1,Polynomial LR,D [holiday days],754.2545,,,,48.0000,2.0000
+holiday_subgroup,Fold 1,Polynomial LR,D [other days],381.2441,,,,2064.0000,86.0000
+holiday_mean,Fold 1,Polynomial LR,D + holiday,389.5664,518.9069,3.0795,62.2885,,
+holiday_subgroup,Fold 1,Polynomial LR,D + holiday [holiday days],772.9743,,,,48.0000,2.0000
+holiday_subgroup,Fold 1,Polynomial LR,D + holiday [other days],380.6499,,,,2064.0000,86.0000
+ablation,Fold 1,XGBoost,C,415.4313,623.6817,3.2068,17.4829,,
+ablation,Fold 1,XGBoost,C+RH,398.1636,579.7953,3.0551,20.6296,,
+ablation,Fold 1,XGBoost,C+Solar,348.9998,513.9778,2.7068,62.8313,,
+ablation,Fold 1,XGBoost,D,351.7493,510.2204,2.7111,62.4702,,
+holiday_mean,Fold 1,XGBoost,D,351.7493,510.2204,2.7111,62.4702,,
+holiday_subgroup,Fold 1,XGBoost,D [holiday days],663.7330,,,,48.0000,2.0000
+holiday_subgroup,Fold 1,XGBoost,D [other days],344.4938,,,,2064.0000,86.0000
+holiday_mean,Fold 1,XGBoost,D + holiday,343.2276,501.2124,2.6555,67.5864,,
+holiday_subgroup,Fold 1,XGBoost,D + holiday [holiday days],484.2173,,,,48.0000,2.0000
+holiday_subgroup,Fold 1,XGBoost,D + holiday [other days],339.9488,,,,2064.0000,86.0000
+ablation,Fold 2,Linear Regression,C,541.9811,793.4874,4.5893,23.0999,,
+ablation,Fold 2,Linear Regression,C+RH,498.6044,710.6783,4.2070,-16.0009,,
+ablation,Fold 2,Linear Regression,C+Solar,462.6886,664.6809,3.9856,167.2457,,
+ablation,Fold 2,Linear Regression,D,439.4982,633.6738,3.7805,136.5171,,
+holiday_mean,Fold 2,Linear Regression,D,439.4982,633.6738,3.7805,136.5171,,
+holiday_subgroup,Fold 2,Linear Regression,D [holiday days],1218.5759,,,,24.0000,1.0000
+holiday_subgroup,Fold 2,Linear Regression,D [other days],430.5433,,,,2088.0000,87.0000
+holiday_mean,Fold 2,Linear Regression,D + holiday,436.0264,625.1483,3.7514,138.1785,,
+holiday_subgroup,Fold 2,Linear Regression,D + holiday [holiday days],677.8320,,,,24.0000,1.0000
+holiday_subgroup,Fold 2,Linear Regression,D + holiday [other days],433.2470,,,,2088.0000,87.0000
+ablation,Fold 2,Polynomial LR,C,543.8014,794.0192,4.6011,17.3632,,
+ablation,Fold 2,Polynomial LR,C+RH,521.3913,722.0559,4.3584,-89.7166,,
+ablation,Fold 2,Polynomial LR,C+Solar,462.7022,645.5464,3.9420,96.9408,,
+ablation,Fold 2,Polynomial LR,D,440.3933,610.0247,3.7348,34.1120,,
+holiday_mean,Fold 2,Polynomial LR,D,440.3933,610.0247,3.7348,34.1120,,
+holiday_subgroup,Fold 2,Polynomial LR,D [holiday days],1149.0074,,,,24.0000,1.0000
+holiday_subgroup,Fold 2,Polynomial LR,D [other days],432.2484,,,,2088.0000,87.0000
+holiday_mean,Fold 2,Polynomial LR,D + holiday,437.7400,600.3190,3.7135,35.1039,,
+holiday_subgroup,Fold 2,Polynomial LR,D + holiday [holiday days],692.2593,,,,24.0000,1.0000
+holiday_subgroup,Fold 2,Polynomial LR,D + holiday [other days],434.8145,,,,2088.0000,87.0000
+ablation,Fold 2,XGBoost,C,566.0564,837.6416,4.7989,32.1747,,
+ablation,Fold 2,XGBoost,C+RH,493.6447,700.7497,4.1115,-46.0908,,
+ablation,Fold 2,XGBoost,C+Solar,454.8082,644.9675,3.9018,82.8097,,
+ablation,Fold 2,XGBoost,D,425.8269,603.9544,3.6262,38.0885,,
+holiday_mean,Fold 2,XGBoost,D,425.8269,603.9544,3.6262,38.0885,,
+holiday_subgroup,Fold 2,XGBoost,D [holiday days],1138.3618,,,,24.0000,1.0000
+holiday_subgroup,Fold 2,XGBoost,D [other days],417.6369,,,,2088.0000,87.0000
+holiday_mean,Fold 2,XGBoost,D + holiday,413.3410,584.3911,3.5144,36.8386,,
+holiday_subgroup,Fold 2,XGBoost,D + holiday [holiday days],304.1114,,,,24.0000,1.0000
+holiday_subgroup,Fold 2,XGBoost,D + holiday [other days],414.5965,,,,2088.0000,87.0000
+ablation,Fold 3,Linear Regression,C,765.2788,1089.4825,7.6110,23.0926,,
+ablation,Fold 3,Linear Regression,C+RH,780.6662,1063.2793,7.6546,-68.8533,,
+ablation,Fold 3,Linear Regression,C+Solar,638.5563,899.8416,6.3272,140.6999,,
+ablation,Fold 3,Linear Regression,D,655.4260,907.9870,6.4737,84.7867,,
+holiday_mean,Fold 3,Linear Regression,D,655.4260,907.9870,6.4737,84.7867,,
+holiday_subgroup,Fold 3,Linear Regression,D [holiday days],1017.6658,,,,192.0000,8.0000
+holiday_subgroup,Fold 3,Linear Regression,D [other days],619.6492,,,,1944.0000,81.0000
+holiday_mean,Fold 3,Linear Regression,D + holiday,629.5687,853.9350,6.1776,78.2066,,
+holiday_subgroup,Fold 3,Linear Regression,D + holiday [holiday days],904.8312,,,,192.0000,8.0000
+holiday_subgroup,Fold 3,Linear Regression,D + holiday [other days],602.3823,,,,1944.0000,81.0000
+ablation,Fold 3,Polynomial LR,C,764.4230,1088.9369,7.6035,22.9399,,
+ablation,Fold 3,Polynomial LR,C+RH,754.0057,1033.5621,7.4074,-82.9568,,
+ablation,Fold 3,Polynomial LR,C+Solar,587.9836,855.3118,5.8474,143.9351,,
+ablation,Fold 3,Polynomial LR,D,590.7287,845.7215,5.8550,73.5399,,
+holiday_mean,Fold 3,Polynomial LR,D,590.7287,845.7215,5.8550,73.5399,,
+holiday_subgroup,Fold 3,Polynomial LR,D [holiday days],996.3916,,,,192.0000,8.0000
+holiday_subgroup,Fold 3,Polynomial LR,D [other days],550.6633,,,,1944.0000,81.0000
+holiday_mean,Fold 3,Polynomial LR,D + holiday,568.6409,796.4885,5.6002,66.7677,,
+holiday_subgroup,Fold 3,Polynomial LR,D + holiday [holiday days],868.3221,,,,192.0000,8.0000
+holiday_subgroup,Fold 3,Polynomial LR,D + holiday [other days],539.0427,,,,1944.0000,81.0000
+ablation,Fold 3,XGBoost,C,771.6424,1087.9533,7.9600,204.5778,,
+ablation,Fold 3,XGBoost,C+RH,680.9873,936.1383,6.8877,143.7995,,
+ablation,Fold 3,XGBoost,C+Solar,622.0309,896.8697,6.4274,292.1988,,
+ablation,Fold 3,XGBoost,D,595.8086,855.5494,6.1170,250.9753,,
+holiday_mean,Fold 3,XGBoost,D,595.8086,855.5494,6.1170,250.9753,,
+holiday_subgroup,Fold 3,XGBoost,D [holiday days],1042.5061,,,,192.0000,8.0000
+holiday_subgroup,Fold 3,XGBoost,D [other days],551.6903,,,,1944.0000,81.0000
+holiday_mean,Fold 3,XGBoost,D + holiday,575.3911,806.5388,5.8893,230.5667,,
+holiday_subgroup,Fold 3,XGBoost,D + holiday [holiday days],800.6644,,,,192.0000,8.0000
+holiday_subgroup,Fold 3,XGBoost,D + holiday [other days],553.1419,,,,1944.0000,81.0000
+ablation,Fold 4,Linear Regression,C,712.1176,941.7476,7.0020,57.6908,,
+ablation,Fold 4,Linear Regression,C+RH,767.3476,990.2304,7.3633,-166.3223,,
+ablation,Fold 4,Linear Regression,C+Solar,620.1056,794.6061,6.0721,106.1915,,
+ablation,Fold 4,Linear Regression,D,632.0832,814.9463,6.1440,12.0883,,
+holiday_mean,Fold 4,Linear Regression,D,632.0832,814.9463,6.1440,12.0883,,
+holiday_subgroup,Fold 4,Linear Regression,D [other days],632.0832,,,,2208.0000,92.0000
+holiday_mean,Fold 4,Linear Regression,D + holiday,635.4502,818.4131,6.1721,15.8213,,
+holiday_subgroup,Fold 4,Linear Regression,D + holiday [other days],635.4502,,,,2208.0000,92.0000
+ablation,Fold 4,Polynomial LR,C,700.8386,930.8290,6.9161,72.5731,,
+ablation,Fold 4,Polynomial LR,C+RH,705.6989,908.9090,6.8355,-120.2369,,
+ablation,Fold 4,Polynomial LR,C+Solar,559.1891,734.0561,5.5865,209.6646,,
+ablation,Fold 4,Polynomial LR,D,545.4773,710.0245,5.4155,99.1363,,
+holiday_mean,Fold 4,Polynomial LR,D,545.4773,710.0245,5.4155,99.1363,,
+holiday_subgroup,Fold 4,Polynomial LR,D [other days],545.4773,,,,2208.0000,92.0000
+holiday_mean,Fold 4,Polynomial LR,D + holiday,546.7816,710.7998,5.4229,101.2992,,
+holiday_subgroup,Fold 4,Polynomial LR,D + holiday [other days],546.7816,,,,2208.0000,92.0000
+ablation,Fold 4,XGBoost,C,634.0466,863.5900,6.3374,158.8963,,
+ablation,Fold 4,XGBoost,C+RH,565.7516,761.9999,5.6251,115.0050,,
+ablation,Fold 4,XGBoost,C+Solar,540.4534,739.5012,5.4334,286.7954,,
+ablation,Fold 4,XGBoost,D,507.1494,690.5407,5.0902,243.2442,,
+holiday_mean,Fold 4,XGBoost,D,507.1494,690.5407,5.0902,243.2442,,
+holiday_subgroup,Fold 4,XGBoost,D [other days],507.1494,,,,2208.0000,92.0000
+holiday_mean,Fold 4,XGBoost,D + holiday,509.7559,694.3969,5.1120,243.4686,,
+holiday_subgroup,Fold 4,XGBoost,D + holiday [other days],509.7559,,,,2208.0000,92.0000

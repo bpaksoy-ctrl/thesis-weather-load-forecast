@@ -1,0 +1,477 @@
+fold,family,info_set,model,seed,split,mae_mw,rmse_mw,mape_pct,bias_mw
+Fold 1,XGBoost,A,XGBoost A,42.0000,training,405.3578,577.2912,3.3879,0.6753
+Fold 1,XGBoost,A,XGBoost A,42.0000,validation,435.0561,645.4189,3.3537,6.6017
+Fold 1,XGBoost,A,XGBoost A,1.0000,training,404.6521,575.3703,3.3816,1.0079
+Fold 1,XGBoost,A,XGBoost A,1.0000,validation,436.4508,646.8393,3.3639,10.2821
+Fold 1,XGBoost,A,XGBoost A,2.0000,training,406.8066,578.4773,3.3978,-0.3821
+Fold 1,XGBoost,A,XGBoost A,2.0000,validation,439.1873,650.6374,3.3868,6.1105
+Fold 1,XGBoost,A,XGBoost A,3.0000,training,406.3244,577.4668,3.3942,-0.0158
+Fold 1,XGBoost,A,XGBoost A,3.0000,validation,437.6302,648.4379,3.3725,7.3702
+Fold 1,XGBoost,A,XGBoost A,4.0000,training,405.7841,576.2718,3.3911,-1.3133
+Fold 1,XGBoost,A,XGBoost A,4.0000,validation,438.1994,650.5447,3.3767,5.1274
+Fold 1,XGBoost,B,XGBoost B,42.0000,training,345.4398,481.4759,2.9066,0.1061
+Fold 1,XGBoost,B,XGBoost B,42.0000,validation,490.5580,698.4131,3.7454,-18.1051
+Fold 1,XGBoost,B,XGBoost B,1.0000,training,345.4222,480.5973,2.9078,0.4465
+Fold 1,XGBoost,B,XGBoost B,1.0000,validation,491.7969,699.4625,3.7597,-15.6116
+Fold 1,XGBoost,B,XGBoost B,2.0000,training,347.0114,482.5886,2.9209,-0.1592
+Fold 1,XGBoost,B,XGBoost B,2.0000,validation,490.1616,700.6495,3.7470,-7.4826
+Fold 1,XGBoost,B,XGBoost B,3.0000,training,346.7309,482.8451,2.9198,0.1403
+Fold 1,XGBoost,B,XGBoost B,3.0000,validation,487.5465,698.0073,3.7296,-9.1413
+Fold 1,XGBoost,B,XGBoost B,4.0000,training,346.7415,483.0999,2.9178,-1.3266
+Fold 1,XGBoost,B,XGBoost B,4.0000,validation,480.6966,691.2185,3.6764,-0.6489
+Fold 1,XGBoost,B-mean,XGBoost B-mean,42.0000,training,366.0711,519.2380,3.0758,0.3611
+Fold 1,XGBoost,B-mean,XGBoost B-mean,42.0000,validation,463.9239,666.5383,3.5600,26.6746
+Fold 1,XGBoost,B-mean,XGBoost B-mean,1.0000,training,365.3068,518.8379,3.0684,0.4094
+Fold 1,XGBoost,B-mean,XGBoost B-mean,1.0000,validation,471.7336,675.3694,3.6197,29.8420
+Fold 1,XGBoost,B-mean,XGBoost B-mean,2.0000,training,364.1973,517.0459,3.0625,-0.1169
+Fold 1,XGBoost,B-mean,XGBoost B-mean,2.0000,validation,469.3384,675.2116,3.6015,23.0900
+Fold 1,XGBoost,B-mean,XGBoost B-mean,3.0000,training,367.4992,521.5283,3.0888,0.1221
+Fold 1,XGBoost,B-mean,XGBoost B-mean,3.0000,validation,464.4956,669.8548,3.5640,15.4950
+Fold 1,XGBoost,B-mean,XGBoost B-mean,4.0000,training,367.3912,520.9353,3.0845,-1.0572
+Fold 1,XGBoost,B-mean,XGBoost B-mean,4.0000,validation,468.3691,674.0054,3.5927,19.9177
+Fold 1,XGBoost,C,XGBoost C,42.0000,training,371.9469,531.9306,3.1046,0.1547
+Fold 1,XGBoost,C,XGBoost C,42.0000,validation,415.4313,623.6817,3.2068,17.4829
+Fold 1,XGBoost,C,XGBoost C,1.0000,training,371.7557,531.7992,3.1065,0.8211
+Fold 1,XGBoost,C,XGBoost C,1.0000,validation,421.0037,630.6448,3.2477,18.7038
+Fold 1,XGBoost,C,XGBoost C,2.0000,training,372.5362,533.2352,3.1102,-0.6341
+Fold 1,XGBoost,C,XGBoost C,2.0000,validation,417.4229,628.0366,3.2211,15.8137
+Fold 1,XGBoost,C,XGBoost C,3.0000,training,373.7558,534.4836,3.1214,-0.3855
+Fold 1,XGBoost,C,XGBoost C,3.0000,validation,419.7039,629.8525,3.2352,12.2557
+Fold 1,XGBoost,C,XGBoost C,4.0000,training,373.0904,533.7143,3.1122,-1.4911
+Fold 1,XGBoost,C,XGBoost C,4.0000,validation,415.6725,624.6190,3.2082,15.7644
+Fold 1,XGBoost,D,XGBoost D,42.0000,training,287.9289,411.8952,2.4011,0.1550
+Fold 1,XGBoost,D,XGBoost D,42.0000,validation,351.7493,510.2204,2.7111,62.4702
+Fold 1,XGBoost,D,XGBoost D,1.0000,training,287.8878,410.1468,2.4016,0.7401
+Fold 1,XGBoost,D,XGBoost D,1.0000,validation,354.2428,514.4283,2.7346,61.9912
+Fold 1,XGBoost,D,XGBoost D,2.0000,training,287.6105,410.7803,2.3982,-0.4287
+Fold 1,XGBoost,D,XGBoost D,2.0000,validation,351.7597,510.5397,2.7117,59.3765
+Fold 1,XGBoost,D,XGBoost D,3.0000,training,287.6846,411.4896,2.3988,-0.0474
+Fold 1,XGBoost,D,XGBoost D,3.0000,validation,354.0306,515.5190,2.7352,64.9735
+Fold 1,XGBoost,D,XGBoost D,4.0000,training,288.0832,411.3399,2.4007,-0.7690
+Fold 1,XGBoost,D,XGBoost D,4.0000,validation,352.8808,510.3760,2.7258,61.5556
+Fold 2,XGBoost,A,XGBoost A,42.0000,training,405.9577,580.7552,3.3445,0.3683
+Fold 2,XGBoost,A,XGBoost A,42.0000,validation,560.1801,841.2261,4.7586,69.2350
+Fold 2,XGBoost,A,XGBoost A,1.0000,training,406.1942,581.1236,3.3467,0.5451
+Fold 2,XGBoost,A,XGBoost A,1.0000,validation,560.3749,844.8855,4.7591,66.1557
+Fold 2,XGBoost,A,XGBoost A,2.0000,training,406.8296,581.7315,3.3521,-0.2749
+Fold 2,XGBoost,A,XGBoost A,2.0000,validation,557.7408,841.2281,4.7345,65.2164
+Fold 2,XGBoost,A,XGBoost A,3.0000,training,404.1033,578.9401,3.3295,0.1230
+Fold 2,XGBoost,A,XGBoost A,3.0000,validation,557.3495,839.0938,4.7281,66.6974
+Fold 2,XGBoost,A,XGBoost A,4.0000,training,405.8540,580.3393,3.3425,-0.7704
+Fold 2,XGBoost,A,XGBoost A,4.0000,validation,563.1192,844.2100,4.7733,58.7378
+Fold 2,XGBoost,B,XGBoost B,42.0000,training,351.2024,498.3272,2.9087,0.3511
+Fold 2,XGBoost,B,XGBoost B,42.0000,validation,634.4819,907.0615,5.3224,65.8807
+Fold 2,XGBoost,B,XGBoost B,1.0000,training,352.7425,499.3805,2.9203,0.3221
+Fold 2,XGBoost,B,XGBoost B,1.0000,validation,627.8772,899.0667,5.2565,54.4516
+Fold 2,XGBoost,B,XGBoost B,2.0000,training,351.1370,497.6080,2.9085,0.1242
+Fold 2,XGBoost,B,XGBoost B,2.0000,validation,620.5391,895.7883,5.2124,63.1554
+Fold 2,XGBoost,B,XGBoost B,3.0000,training,351.7539,498.9160,2.9142,0.1433
+Fold 2,XGBoost,B,XGBoost B,3.0000,validation,617.3545,894.7044,5.1807,57.7389
+Fold 2,XGBoost,B,XGBoost B,4.0000,training,351.5699,498.5498,2.9087,-0.9057
+Fold 2,XGBoost,B,XGBoost B,4.0000,validation,623.9333,895.9219,5.2466,64.9494
+Fold 2,XGBoost,B-mean,XGBoost B-mean,42.0000,training,368.1893,526.8490,3.0475,0.4093
+Fold 2,XGBoost,B-mean,XGBoost B-mean,42.0000,validation,644.1368,920.2912,5.4164,41.0165
+Fold 2,XGBoost,B-mean,XGBoost B-mean,1.0000,training,368.2887,525.3337,3.0484,0.3098
+Fold 2,XGBoost,B-mean,XGBoost B-mean,1.0000,validation,636.2460,908.4556,5.3433,29.3666
+Fold 2,XGBoost,B-mean,XGBoost B-mean,2.0000,training,369.6081,526.9774,3.0611,-0.0746
+Fold 2,XGBoost,B-mean,XGBoost B-mean,2.0000,validation,648.5745,923.6222,5.4502,33.4112
+Fold 2,XGBoost,B-mean,XGBoost B-mean,3.0000,training,369.3994,527.9668,3.0575,0.2187
+Fold 2,XGBoost,B-mean,XGBoost B-mean,3.0000,validation,644.2653,921.8380,5.4199,38.5004
+Fold 2,XGBoost,B-mean,XGBoost B-mean,4.0000,training,371.2813,529.9318,3.0693,-0.8846
+Fold 2,XGBoost,B-mean,XGBoost B-mean,4.0000,validation,640.0160,914.7509,5.3763,33.1519
+Fold 2,XGBoost,C,XGBoost C,42.0000,training,372.4048,536.7871,3.0684,0.2595
+Fold 2,XGBoost,C,XGBoost C,42.0000,validation,566.0564,837.6416,4.7989,32.1747
+Fold 2,XGBoost,C,XGBoost C,1.0000,training,374.1819,540.1729,3.0813,0.6822
+Fold 2,XGBoost,C,XGBoost C,1.0000,validation,562.4894,834.8138,4.7778,32.6197
+Fold 2,XGBoost,C,XGBoost C,2.0000,training,372.6981,538.2049,3.0696,-0.3937
+Fold 2,XGBoost,C,XGBoost C,2.0000,validation,561.1991,834.3374,4.7596,29.1436
+Fold 2,XGBoost,C,XGBoost C,3.0000,training,373.5077,538.6286,3.0773,-0.0163
+Fold 2,XGBoost,C,XGBoost C,3.0000,validation,561.1030,833.7712,4.7626,30.1748
+Fold 2,XGBoost,C,XGBoost C,4.0000,training,370.5796,535.6822,3.0509,-0.9982
+Fold 2,XGBoost,C,XGBoost C,4.0000,validation,562.4236,833.5235,4.7727,32.1066
+Fold 2,XGBoost,D,XGBoost D,42.0000,training,289.5195,412.3504,2.3754,0.0604
+Fold 2,XGBoost,D,XGBoost D,42.0000,validation,425.8269,603.9544,3.6262,38.0885
+Fold 2,XGBoost,D,XGBoost D,1.0000,training,289.9777,412.8391,2.3792,0.4377
+Fold 2,XGBoost,D,XGBoost D,1.0000,validation,428.9970,605.1456,3.6551,45.1812
+Fold 2,XGBoost,D,XGBoost D,2.0000,training,290.2526,411.8572,2.3825,-0.3478
+Fold 2,XGBoost,D,XGBoost D,2.0000,validation,427.7727,605.8246,3.6478,51.0660
+Fold 2,XGBoost,D,XGBoost D,3.0000,training,290.6914,413.8174,2.3840,0.2212
+Fold 2,XGBoost,D,XGBoost D,3.0000,validation,417.0132,594.1788,3.5488,40.0678
+Fold 2,XGBoost,D,XGBoost D,4.0000,training,290.1080,413.4633,2.3803,-0.4399
+Fold 2,XGBoost,D,XGBoost D,4.0000,validation,421.5077,595.0167,3.5871,38.6777
+Fold 3,XGBoost,A,XGBoost A,42.0000,training,419.5241,607.3871,3.4633,0.1608
+Fold 3,XGBoost,A,XGBoost A,42.0000,validation,807.6552,1189.1342,8.5209,358.2664
+Fold 3,XGBoost,A,XGBoost A,1.0000,training,421.1224,609.0370,3.4787,0.4712
+Fold 3,XGBoost,A,XGBoost A,1.0000,validation,802.6384,1183.0659,8.4523,341.9242
+Fold 3,XGBoost,A,XGBoost A,2.0000,training,420.1726,608.8094,3.4689,-0.2838
+Fold 3,XGBoost,A,XGBoost A,2.0000,validation,805.6356,1192.2571,8.4930,350.5526
+Fold 3,XGBoost,A,XGBoost A,3.0000,training,417.2570,604.1813,3.4439,0.2267
+Fold 3,XGBoost,A,XGBoost A,3.0000,validation,810.8485,1196.6579,8.5604,359.7797
+Fold 3,XGBoost,A,XGBoost A,4.0000,training,419.9692,607.1220,3.4672,-0.6450
+Fold 3,XGBoost,A,XGBoost A,4.0000,validation,805.9959,1188.3500,8.4982,346.6376
+Fold 3,XGBoost,B,XGBoost B,42.0000,training,369.5975,526.7038,3.0602,0.0116
+Fold 3,XGBoost,B,XGBoost B,42.0000,validation,804.6948,1179.8469,8.3976,314.6813
+Fold 3,XGBoost,B,XGBoost B,1.0000,training,369.9520,527.2830,3.0621,0.5366
+Fold 3,XGBoost,B,XGBoost B,1.0000,validation,800.2998,1173.9753,8.3373,309.2743
+Fold 3,XGBoost,B,XGBoost B,2.0000,training,369.2632,525.3377,3.0580,-0.2021
+Fold 3,XGBoost,B,XGBoost B,2.0000,validation,815.6871,1196.2710,8.4993,318.3876
+Fold 3,XGBoost,B,XGBoost B,3.0000,training,368.6396,525.9868,3.0529,-0.0788
+Fold 3,XGBoost,B,XGBoost B,3.0000,validation,801.4467,1170.9251,8.3507,309.8292
+Fold 3,XGBoost,B,XGBoost B,4.0000,training,367.9816,524.1072,3.0457,-0.7285
+Fold 3,XGBoost,B,XGBoost B,4.0000,validation,805.5889,1184.1903,8.3988,311.3611
+Fold 3,XGBoost,B-mean,XGBoost B-mean,42.0000,training,386.1962,556.1240,3.1987,0.1262
+Fold 3,XGBoost,B-mean,XGBoost B-mean,42.0000,validation,778.9644,1146.0770,8.1695,305.5271
+Fold 3,XGBoost,B-mean,XGBoost B-mean,1.0000,training,387.7318,557.7231,3.2089,0.6721
+Fold 3,XGBoost,B-mean,XGBoost B-mean,1.0000,validation,788.0919,1160.6932,8.2769,323.9006
+Fold 3,XGBoost,B-mean,XGBoost B-mean,2.0000,training,387.4076,556.9410,3.2081,-0.0188
+Fold 3,XGBoost,B-mean,XGBoost B-mean,2.0000,validation,785.1001,1161.2962,8.2336,307.9555
+Fold 3,XGBoost,B-mean,XGBoost B-mean,3.0000,training,388.5463,559.2347,3.2172,0.1901
+Fold 3,XGBoost,B-mean,XGBoost B-mean,3.0000,validation,782.1757,1154.2451,8.1895,308.3112
+Fold 3,XGBoost,B-mean,XGBoost B-mean,4.0000,training,387.7620,557.5219,3.2087,-0.6195
+Fold 3,XGBoost,B-mean,XGBoost B-mean,4.0000,validation,786.5983,1157.8782,8.2449,315.3113
+Fold 3,XGBoost,C,XGBoost C,42.0000,training,390.2554,566.7434,3.2181,0.0570
+Fold 3,XGBoost,C,XGBoost C,42.0000,validation,771.6424,1087.9533,7.9600,204.5778
+Fold 3,XGBoost,C,XGBoost C,1.0000,training,389.9891,567.5324,3.2153,0.6776
+Fold 3,XGBoost,C,XGBoost C,1.0000,validation,777.2743,1097.2010,8.0104,207.8151
+Fold 3,XGBoost,C,XGBoost C,2.0000,training,390.4859,569.0063,3.2194,-0.2950
+Fold 3,XGBoost,C,XGBoost C,2.0000,validation,772.7645,1089.1542,7.9466,195.2494
+Fold 3,XGBoost,C,XGBoost C,3.0000,training,390.1755,568.8901,3.2181,0.1871
+Fold 3,XGBoost,C,XGBoost C,3.0000,validation,774.0801,1091.3759,7.9629,196.6463
+Fold 3,XGBoost,C,XGBoost C,4.0000,training,389.7609,568.9197,3.2130,-0.9756
+Fold 3,XGBoost,C,XGBoost C,4.0000,validation,775.0103,1089.4132,7.9686,190.9942
+Fold 3,XGBoost,D,XGBoost D,42.0000,training,296.5332,422.7012,2.4366,-0.1837
+Fold 3,XGBoost,D,XGBoost D,42.0000,validation,595.8086,855.5494,6.1170,250.9753
+Fold 3,XGBoost,D,XGBoost D,1.0000,training,295.4916,420.8175,2.4266,0.2577
+Fold 3,XGBoost,D,XGBoost D,1.0000,validation,593.8204,851.0664,6.0930,245.2669
+Fold 3,XGBoost,D,XGBoost D,2.0000,training,294.5924,420.6119,2.4195,-0.4200
+Fold 3,XGBoost,D,XGBoost D,2.0000,validation,593.0627,854.0685,6.0838,241.5440
+Fold 3,XGBoost,D,XGBoost D,3.0000,training,295.9172,423.4072,2.4292,-0.0105
+Fold 3,XGBoost,D,XGBoost D,3.0000,validation,591.4895,849.0304,6.0586,244.9541
+Fold 3,XGBoost,D,XGBoost D,4.0000,training,295.6795,422.0539,2.4280,-0.2474
+Fold 3,XGBoost,D,XGBoost D,4.0000,validation,591.2047,850.3070,6.0769,247.9149
+Fold 4,XGBoost,A,XGBoost A,42.0000,training,448.9576,659.8407,3.8372,0.5450
+Fold 4,XGBoost,A,XGBoost A,42.0000,validation,659.8827,924.0119,6.7419,233.5935
+Fold 4,XGBoost,A,XGBoost A,1.0000,training,448.9908,659.3788,3.8369,0.8826
+Fold 4,XGBoost,A,XGBoost A,1.0000,validation,661.8840,925.6258,6.7543,231.3715
+Fold 4,XGBoost,A,XGBoost A,2.0000,training,448.5519,659.5986,3.8322,0.0164
+Fold 4,XGBoost,A,XGBoost A,2.0000,validation,657.8330,917.3742,6.7116,233.7496
+Fold 4,XGBoost,A,XGBoost A,3.0000,training,448.5008,659.2895,3.8340,0.0013
+Fold 4,XGBoost,A,XGBoost A,3.0000,validation,659.3658,922.6001,6.7162,228.1116
+Fold 4,XGBoost,A,XGBoost A,4.0000,training,449.2816,660.5969,3.8380,-0.4878
+Fold 4,XGBoost,A,XGBoost A,4.0000,validation,664.4907,925.9551,6.7943,243.8599
+Fold 4,XGBoost,B,XGBoost B,42.0000,training,396.0396,574.4924,3.3802,-0.1043
+Fold 4,XGBoost,B,XGBoost B,42.0000,validation,672.5446,925.5020,6.8116,289.1608
+Fold 4,XGBoost,B,XGBoost B,1.0000,training,397.1901,574.7817,3.3909,0.6862
+Fold 4,XGBoost,B,XGBoost B,1.0000,validation,670.9600,926.8912,6.7875,280.2515
+Fold 4,XGBoost,B,XGBoost B,2.0000,training,397.7267,577.7867,3.3944,-0.1595
+Fold 4,XGBoost,B,XGBoost B,2.0000,validation,665.2935,914.8586,6.7172,273.4619
+Fold 4,XGBoost,B,XGBoost B,3.0000,training,397.5574,578.1114,3.3979,-0.2130
+Fold 4,XGBoost,B,XGBoost B,3.0000,validation,672.7792,924.6768,6.7990,277.9543
+Fold 4,XGBoost,B,XGBoost B,4.0000,training,396.1692,574.6697,3.3780,-0.5951
+Fold 4,XGBoost,B,XGBoost B,4.0000,validation,679.5351,937.1900,6.8810,283.2325
+Fold 4,XGBoost,B-mean,XGBoost B-mean,42.0000,training,415.3976,605.2082,3.5501,0.0802
+Fold 4,XGBoost,B-mean,XGBoost B-mean,42.0000,validation,677.2386,932.8006,6.8976,343.8810
+Fold 4,XGBoost,B-mean,XGBoost B-mean,1.0000,training,413.9931,604.7762,3.5349,0.6231
+Fold 4,XGBoost,B-mean,XGBoost B-mean,1.0000,validation,678.2801,942.1037,6.9156,325.4750
+Fold 4,XGBoost,B-mean,XGBoost B-mean,2.0000,training,414.8490,605.5659,3.5447,-0.0027
+Fold 4,XGBoost,B-mean,XGBoost B-mean,2.0000,validation,669.4580,922.6923,6.8004,317.2588
+Fold 4,XGBoost,B-mean,XGBoost B-mean,3.0000,training,414.7619,605.9056,3.5452,0.2031
+Fold 4,XGBoost,B-mean,XGBoost B-mean,3.0000,validation,674.6019,931.9803,6.8727,326.5586
+Fold 4,XGBoost,B-mean,XGBoost B-mean,4.0000,training,415.1093,605.8647,3.5449,-0.3945
+Fold 4,XGBoost,B-mean,XGBoost B-mean,4.0000,validation,678.6137,938.8916,6.9109,336.2354
+Fold 4,XGBoost,C,XGBoost C,42.0000,training,419.5298,616.8121,3.5845,0.3167
+Fold 4,XGBoost,C,XGBoost C,42.0000,validation,634.0466,863.5900,6.3374,158.8963
+Fold 4,XGBoost,C,XGBoost C,1.0000,training,418.8867,615.6994,3.5775,0.9461
+Fold 4,XGBoost,C,XGBoost C,1.0000,validation,635.3781,860.9458,6.3483,156.0750
+Fold 4,XGBoost,C,XGBoost C,2.0000,training,418.8540,616.4878,3.5764,-0.2107
+Fold 4,XGBoost,C,XGBoost C,2.0000,validation,631.6252,859.3896,6.3046,158.8022
+Fold 4,XGBoost,C,XGBoost C,3.0000,training,418.8448,616.1386,3.5755,-0.1718
+Fold 4,XGBoost,C,XGBoost C,3.0000,validation,632.9670,862.6353,6.3327,159.0250
+Fold 4,XGBoost,C,XGBoost C,4.0000,training,420.4623,618.3026,3.5901,-0.5822
+Fold 4,XGBoost,C,XGBoost C,4.0000,validation,629.1648,855.8781,6.2805,157.0085
+Fold 4,XGBoost,D,XGBoost D,42.0000,training,320.8812,466.6630,2.7320,-0.1869
+Fold 4,XGBoost,D,XGBoost D,42.0000,validation,507.1494,690.5407,5.0902,243.2442
+Fold 4,XGBoost,D,XGBoost D,1.0000,training,319.1421,464.6927,2.7175,0.2568
+Fold 4,XGBoost,D,XGBoost D,1.0000,validation,506.6149,688.9885,5.0850,240.3312
+Fold 4,XGBoost,D,XGBoost D,2.0000,training,320.7304,467.4416,2.7294,-0.2227
+Fold 4,XGBoost,D,XGBoost D,2.0000,validation,510.0287,695.8503,5.1302,255.0055
+Fold 4,XGBoost,D,XGBoost D,3.0000,training,320.0849,467.0045,2.7243,0.0339
+Fold 4,XGBoost,D,XGBoost D,3.0000,validation,506.5288,691.5565,5.0984,255.7867
+Fold 4,XGBoost,D,XGBoost D,4.0000,training,320.1466,465.5502,2.7232,-0.4824
+Fold 4,XGBoost,D,XGBoost D,4.0000,validation,506.4872,688.1968,5.0777,243.2378
+Fold 1,Weekly naive,-,Weekly naive,,validation,510.1442,781.1987,3.9450,-9.6413
+Fold 1,Linear Regression,A,Linear Regression A,,training,550.7794,784.2104,4.6453,0.0000
+Fold 1,Linear Regression,A,Linear Regression A,,validation,468.0048,647.8624,3.6666,25.9381
+Fold 1,Linear Regression,B,Linear Regression B,,training,545.1031,776.5304,4.6050,-0.0000
+Fold 1,Linear Regression,B,Linear Regression B,,validation,475.2304,658.2994,3.7242,50.3364
+Fold 1,Linear Regression,B-mean,Linear Regression B-mean,,training,545.0241,778.3489,4.6049,-0.0000
+Fold 1,Linear Regression,B-mean,Linear Regression B-mean,,validation,474.5737,654.8818,3.7212,48.7100
+Fold 1,Linear Regression,C,Linear Regression C,,training,533.5514,752.2628,4.5062,0.0000
+Fold 1,Linear Regression,C,Linear Regression C,,validation,459.0844,632.5826,3.6087,43.3465
+Fold 1,Linear Regression,D,Linear Regression D,,training,462.5631,636.0809,3.9026,0.0000
+Fold 1,Linear Regression,D,Linear Regression D,,validation,388.2780,529.1066,3.0630,58.3035
+Fold 1,Polynomial LR,B,Polynomial LR B,,training,534.5000,768.1123,4.5148,-0.0000
+Fold 1,Polynomial LR,B,Polynomial LR B,,validation,484.1895,669.0114,3.7862,53.4179
+Fold 1,Polynomial LR,B-mean,Polynomial LR B-mean,,training,534.0717,769.7096,4.5113,-0.0000
+Fold 1,Polynomial LR,B-mean,Polynomial LR B-mean,,validation,484.3225,667.9622,3.7912,53.9870
+Fold 1,Polynomial LR,C,Polynomial LR C,,training,531.5775,751.9167,4.4905,-0.0000
+Fold 1,Polynomial LR,C,Polynomial LR C,,validation,461.3838,634.7841,3.6269,43.6638
+Fold 1,Polynomial LR,D,Polynomial LR D,,training,440.5444,613.9278,3.7277,0.0000
+Fold 1,Polynomial LR,D,Polynomial LR D,,validation,389.7216,527.3907,3.0700,61.5298
+Fold 1,Random Forest,A,Random Forest A,42.0000,training,351.0742,523.1851,2.9412,-0.7511
+Fold 1,Random Forest,A,Random Forest A,42.0000,validation,428.5201,650.8365,3.2967,-9.8940
+Fold 1,Random Forest,A,Random Forest A,1.0000,training,352.4539,525.7961,2.9532,-0.6148
+Fold 1,Random Forest,A,Random Forest A,1.0000,validation,426.3884,650.1041,3.2794,-10.9749
+Fold 1,Random Forest,A,Random Forest A,2.0000,training,352.1879,524.6890,2.9514,0.2723
+Fold 1,Random Forest,A,Random Forest A,2.0000,validation,428.2849,651.7282,3.2965,-11.6577
+Fold 1,Random Forest,A,Random Forest A,3.0000,training,352.4380,525.2122,2.9549,0.6664
+Fold 1,Random Forest,A,Random Forest A,3.0000,validation,428.3541,651.5922,3.2965,-9.3007
+Fold 1,Random Forest,A,Random Forest A,4.0000,training,353.2678,527.3096,2.9609,-0.3818
+Fold 1,Random Forest,A,Random Forest A,4.0000,validation,429.8080,655.2796,3.3049,-12.7734
+Fold 1,Random Forest,B,Random Forest B,42.0000,training,284.8079,424.4466,2.3922,-1.3557
+Fold 1,Random Forest,B,Random Forest B,42.0000,validation,457.9648,678.0081,3.5036,-32.4632
+Fold 1,Random Forest,B,Random Forest B,1.0000,training,286.1331,425.9826,2.4013,-2.4436
+Fold 1,Random Forest,B,Random Forest B,1.0000,validation,458.7520,678.9163,3.5073,-38.9588
+Fold 1,Random Forest,B,Random Forest B,2.0000,training,285.0047,425.6612,2.3935,-0.9694
+Fold 1,Random Forest,B,Random Forest B,2.0000,validation,456.3356,677.9518,3.4915,-33.4924
+Fold 1,Random Forest,B,Random Forest B,3.0000,training,284.5709,424.1377,2.3908,-0.4118
+Fold 1,Random Forest,B,Random Forest B,3.0000,validation,459.1062,680.0324,3.5085,-37.2833
+Fold 1,Random Forest,B,Random Forest B,4.0000,training,285.8693,426.9532,2.4009,-0.9318
+Fold 1,Random Forest,B,Random Forest B,4.0000,validation,457.3433,676.9269,3.4976,-34.3291
+Fold 1,Random Forest,B-mean,Random Forest B-mean,42.0000,training,316.1337,473.5806,2.6577,-1.2442
+Fold 1,Random Forest,B-mean,Random Forest B-mean,42.0000,validation,445.5638,668.2339,3.4139,-21.1558
+Fold 1,Random Forest,B-mean,Random Forest B-mean,1.0000,training,316.9139,474.5972,2.6626,-1.7599
+Fold 1,Random Forest,B-mean,Random Forest B-mean,1.0000,validation,443.8307,666.5822,3.4024,-21.3637
+Fold 1,Random Forest,B-mean,Random Forest B-mean,2.0000,training,315.6291,472.8662,2.6533,-0.8929
+Fold 1,Random Forest,B-mean,Random Forest B-mean,2.0000,validation,443.8663,665.4406,3.3996,-21.2710
+Fold 1,Random Forest,B-mean,Random Forest B-mean,3.0000,training,315.5299,472.9192,2.6530,-1.0223
+Fold 1,Random Forest,B-mean,Random Forest B-mean,3.0000,validation,444.3608,668.1309,3.4043,-25.0778
+Fold 1,Random Forest,B-mean,Random Forest B-mean,4.0000,training,315.3652,472.1097,2.6513,-0.6710
+Fold 1,Random Forest,B-mean,Random Forest B-mean,4.0000,validation,442.9991,665.7304,3.3935,-20.6728
+Fold 1,Random Forest,C,Random Forest C,42.0000,training,319.9078,482.5043,2.6851,-0.4964
+Fold 1,Random Forest,C,Random Forest C,42.0000,validation,421.0663,644.9483,3.2406,-21.8887
+Fold 1,Random Forest,C,Random Forest C,1.0000,training,320.8513,483.4219,2.6930,-1.0734
+Fold 1,Random Forest,C,Random Forest C,1.0000,validation,419.8230,645.2190,3.2308,-21.9511
+Fold 1,Random Forest,C,Random Forest C,2.0000,training,320.9701,483.2354,2.6936,0.4331
+Fold 1,Random Forest,C,Random Forest C,2.0000,validation,421.0963,645.8590,3.2406,-20.0301
+Fold 1,Random Forest,C,Random Forest C,3.0000,training,320.5790,482.4469,2.6915,1.0533
+Fold 1,Random Forest,C,Random Forest C,3.0000,validation,421.4369,646.7035,3.2423,-19.6243
+Fold 1,Random Forest,C,Random Forest C,4.0000,training,320.5690,483.5079,2.6908,0.3720
+Fold 1,Random Forest,C,Random Forest C,4.0000,validation,420.3683,646.5165,3.2363,-18.7420
+Fold 1,Random Forest,D,Random Forest D,42.0000,training,267.3583,396.7280,2.2314,-0.4600
+Fold 1,Random Forest,D,Random Forest D,42.0000,validation,380.6913,572.1725,2.9299,5.0726
+Fold 1,Random Forest,D,Random Forest D,1.0000,training,266.7413,395.0270,2.2255,-0.4822
+Fold 1,Random Forest,D,Random Forest D,1.0000,validation,378.7277,569.1875,2.9141,3.7652
+Fold 1,Random Forest,D,Random Forest D,2.0000,training,267.0750,396.0553,2.2280,-0.4089
+Fold 1,Random Forest,D,Random Forest D,2.0000,validation,379.3660,570.2913,2.9214,5.6570
+Fold 1,Random Forest,D,Random Forest D,3.0000,training,266.8914,395.2659,2.2274,0.3022
+Fold 1,Random Forest,D,Random Forest D,3.0000,validation,379.4100,570.1133,2.9208,6.1871
+Fold 1,Random Forest,D,Random Forest D,4.0000,training,267.1208,395.9246,2.2299,0.2963
+Fold 1,Random Forest,D,Random Forest D,4.0000,validation,380.5940,571.5375,2.9286,3.3865
+Fold 2,Weekly naive,-,Weekly naive,,validation,621.1468,1014.2997,5.2021,110.0484
+Fold 2,Linear Regression,A,Linear Regression A,,training,531.3026,758.2612,4.4290,0.0000
+Fold 2,Linear Regression,A,Linear Regression A,,validation,553.6343,819.6470,4.7281,117.2142
+Fold 2,Linear Regression,B,Linear Regression B,,training,527.6458,753.1086,4.4025,0.0000
+Fold 2,Linear Regression,B,Linear Regression B,,validation,555.9863,822.1152,4.7219,57.9839
+Fold 2,Linear Regression,B-mean,Linear Regression B-mean,,training,527.7506,754.2968,4.4039,0.0000
+Fold 2,Linear Regression,B-mean,Linear Regression B-mean,,validation,559.2038,822.2336,4.7482,63.2827
+Fold 2,Linear Regression,C,Linear Regression C,,training,514.2626,729.0595,4.2943,-0.0000
+Fold 2,Linear Regression,C,Linear Regression C,,validation,541.9811,793.4874,4.5893,23.0999
+Fold 2,Linear Regression,D,Linear Regression D,,training,446.3926,615.5759,3.7216,0.0000
+Fold 2,Linear Regression,D,Linear Regression D,,validation,439.4982,633.6738,3.7805,136.5171
+Fold 2,Polynomial LR,B,Polynomial LR B,,training,520.7538,747.7237,4.3423,0.0000
+Fold 2,Polynomial LR,B,Polynomial LR B,,validation,573.6449,829.8701,4.8444,2.0662
+Fold 2,Polynomial LR,B-mean,Polynomial LR B-mean,,training,520.8553,748.9478,4.3438,0.0000
+Fold 2,Polynomial LR,B-mean,Polynomial LR B-mean,,validation,578.5605,832.2259,4.8871,10.3091
+Fold 2,Polynomial LR,C,Polynomial LR C,,training,513.6496,729.0067,4.2895,-0.0000
+Fold 2,Polynomial LR,C,Polynomial LR C,,validation,543.8014,794.0192,4.6011,17.3632
+Fold 2,Polynomial LR,D,Polynomial LR D,,training,429.1902,597.0256,3.5830,0.0000
+Fold 2,Polynomial LR,D,Polynomial LR D,,validation,440.3933,610.0247,3.7348,34.1120
+Fold 2,Random Forest,A,Random Forest A,42.0000,training,343.9915,514.0402,2.8419,-0.3531
+Fold 2,Random Forest,A,Random Forest A,42.0000,validation,579.7183,878.6993,4.9554,113.4385
+Fold 2,Random Forest,A,Random Forest A,1.0000,training,344.3287,515.0501,2.8464,-0.2641
+Fold 2,Random Forest,A,Random Forest A,1.0000,validation,577.1332,875.6086,4.9364,116.5649
+Fold 2,Random Forest,A,Random Forest A,2.0000,training,344.1366,513.8557,2.8434,0.4828
+Fold 2,Random Forest,A,Random Forest A,2.0000,validation,577.1703,877.1574,4.9363,115.3148
+Fold 2,Random Forest,A,Random Forest A,3.0000,training,344.8225,514.9828,2.8502,-0.1406
+Fold 2,Random Forest,A,Random Forest A,3.0000,validation,577.3456,876.3338,4.9359,115.8975
+Fold 2,Random Forest,A,Random Forest A,4.0000,training,344.6392,515.5112,2.8469,0.0342
+Fold 2,Random Forest,A,Random Forest A,4.0000,validation,579.5218,879.4955,4.9523,111.0394
+Fold 2,Random Forest,B,Random Forest B,42.0000,training,282.5229,421.5447,2.3375,-0.7433
+Fold 2,Random Forest,B,Random Forest B,42.0000,validation,600.4907,913.1060,5.1115,107.1679
+Fold 2,Random Forest,B,Random Forest B,1.0000,training,283.4681,422.4574,2.3446,-1.5417
+Fold 2,Random Forest,B,Random Forest B,1.0000,validation,600.0430,912.7647,5.1140,112.1376
+Fold 2,Random Forest,B,Random Forest B,2.0000,training,282.4702,421.1370,2.3366,-0.2731
+Fold 2,Random Forest,B,Random Forest B,2.0000,validation,600.0307,912.4388,5.1146,112.8951
+Fold 2,Random Forest,B,Random Forest B,3.0000,training,283.3290,423.1524,2.3436,-0.8677
+Fold 2,Random Forest,B,Random Forest B,3.0000,validation,597.2342,908.3795,5.0802,107.7425
+Fold 2,Random Forest,B,Random Forest B,4.0000,training,283.1275,422.4223,2.3422,-0.7461
+Fold 2,Random Forest,B,Random Forest B,4.0000,validation,599.7881,912.3500,5.1116,109.8620
+Fold 2,Random Forest,B-mean,Random Forest B-mean,42.0000,training,312.7336,467.9109,2.5882,-0.8685
+Fold 2,Random Forest,B-mean,Random Forest B-mean,42.0000,validation,608.2106,915.5438,5.1861,107.3480
+Fold 2,Random Forest,B-mean,Random Forest B-mean,1.0000,training,312.4133,467.8712,2.5854,-1.2551
+Fold 2,Random Forest,B-mean,Random Forest B-mean,1.0000,validation,607.2708,915.1054,5.1821,108.8098
+Fold 2,Random Forest,B-mean,Random Forest B-mean,2.0000,training,312.2239,466.3292,2.5847,-0.1800
+Fold 2,Random Forest,B-mean,Random Forest B-mean,2.0000,validation,609.2661,916.8319,5.1972,108.2654
+Fold 2,Random Forest,B-mean,Random Forest B-mean,3.0000,training,312.5803,467.4781,2.5871,-0.5761
+Fold 2,Random Forest,B-mean,Random Forest B-mean,3.0000,validation,609.0394,914.8510,5.1867,102.4047
+Fold 2,Random Forest,B-mean,Random Forest B-mean,4.0000,training,311.9983,466.6769,2.5820,-0.4429
+Fold 2,Random Forest,B-mean,Random Forest B-mean,4.0000,validation,610.3504,918.7732,5.2048,106.7656
+Fold 2,Random Forest,C,Random Forest C,42.0000,training,314.0264,473.6342,2.5985,-0.6118
+Fold 2,Random Forest,C,Random Forest C,42.0000,validation,571.8790,884.5938,4.9421,137.3044
+Fold 2,Random Forest,C,Random Forest C,1.0000,training,314.1246,474.1922,2.5995,-0.4340
+Fold 2,Random Forest,C,Random Forest C,1.0000,validation,571.8337,884.6434,4.9370,134.7482
+Fold 2,Random Forest,C,Random Forest C,2.0000,training,315.1609,475.7369,2.6081,0.7061
+Fold 2,Random Forest,C,Random Forest C,2.0000,validation,574.0324,887.1318,4.9574,132.9713
+Fold 2,Random Forest,C,Random Forest C,3.0000,training,314.4637,474.7703,2.6025,-0.3782
+Fold 2,Random Forest,C,Random Forest C,3.0000,validation,571.6616,884.0052,4.9335,131.4519
+Fold 2,Random Forest,C,Random Forest C,4.0000,training,314.1152,474.2444,2.6001,-0.0194
+Fold 2,Random Forest,C,Random Forest C,4.0000,validation,570.3079,882.6429,4.9266,135.3138
+Fold 2,Random Forest,D,Random Forest D,42.0000,training,259.7832,384.2395,2.1400,-0.5277
+Fold 2,Random Forest,D,Random Forest D,42.0000,validation,468.8266,690.7917,4.0431,134.0370
+Fold 2,Random Forest,D,Random Forest D,1.0000,training,259.3110,383.5635,2.1342,-0.7657
+Fold 2,Random Forest,D,Random Forest D,1.0000,validation,468.8160,690.3872,4.0357,129.8410
+Fold 2,Random Forest,D,Random Forest D,2.0000,training,259.3101,383.4770,2.1353,-0.1709
+Fold 2,Random Forest,D,Random Forest D,2.0000,validation,468.7694,692.0105,4.0436,132.9311
+Fold 2,Random Forest,D,Random Forest D,3.0000,training,260.3629,385.6511,2.1447,-0.1337
+Fold 2,Random Forest,D,Random Forest D,3.0000,validation,470.2260,697.2792,4.0513,128.9147
+Fold 2,Random Forest,D,Random Forest D,4.0000,training,259.4600,384.3616,2.1378,-0.2589
+Fold 2,Random Forest,D,Random Forest D,4.0000,validation,468.5653,691.7983,4.0380,134.8510
+Fold 3,Weekly naive,-,Weekly naive,,validation,816.6378,1314.7108,8.0478,15.8864
+Fold 3,Linear Regression,A,Linear Regression A,,training,534.9733,767.1276,4.4656,0.0000
+Fold 3,Linear Regression,A,Linear Regression A,,validation,726.3167,1087.7825,7.3269,102.4299
+Fold 3,Linear Regression,B,Linear Regression B,,training,532.5561,763.6823,4.4488,0.0000
+Fold 3,Linear Regression,B,Linear Regression B,,validation,739.9316,1096.8874,7.4465,77.8462
+Fold 3,Linear Regression,B-mean,Linear Regression B-mean,,training,533.1151,764.5419,4.4530,0.0000
+Fold 3,Linear Regression,B-mean,Linear Regression B-mean,,validation,736.4509,1093.5588,7.4134,80.2425
+Fold 3,Linear Regression,C,Linear Regression C,,training,518.7731,738.2590,4.3357,0.0000
+Fold 3,Linear Regression,C,Linear Regression C,,validation,765.2788,1089.4825,7.6110,23.0926
+Fold 3,Linear Regression,D,Linear Regression D,,training,443.8269,615.2765,3.7087,0.0000
+Fold 3,Linear Regression,D,Linear Regression D,,validation,655.4260,907.9870,6.4737,84.7867
+Fold 3,Polynomial LR,B,Polynomial LR B,,training,528.9907,760.1519,4.4174,0.0000
+Fold 3,Polynomial LR,B,Polynomial LR B,,validation,718.6800,1076.7784,7.2525,84.9415
+Fold 3,Polynomial LR,B-mean,Polynomial LR B-mean,,training,529.6540,761.1935,4.4227,0.0000
+Fold 3,Polynomial LR,B-mean,Polynomial LR B-mean,,validation,716.2221,1073.9516,7.2271,88.4093
+Fold 3,Polynomial LR,C,Polynomial LR C,,training,518.6656,738.2552,4.3348,0.0000
+Fold 3,Polynomial LR,C,Polynomial LR C,,validation,764.4230,1088.9369,7.6035,22.9399
+Fold 3,Polynomial LR,D,Polynomial LR D,,training,429.2691,597.1312,3.5887,0.0000
+Fold 3,Polynomial LR,D,Polynomial LR D,,validation,590.7287,845.7215,5.8550,73.5399
+Fold 3,Random Forest,A,Random Forest A,42.0000,training,351.3747,529.6450,2.9114,0.2383
+Fold 3,Random Forest,A,Random Forest A,42.0000,validation,760.2798,1148.1301,7.9956,309.4080
+Fold 3,Random Forest,A,Random Forest A,1.0000,training,352.3874,531.0181,2.9199,0.0324
+Fold 3,Random Forest,A,Random Forest A,1.0000,validation,764.2309,1154.5365,8.0510,314.8935
+Fold 3,Random Forest,A,Random Forest A,2.0000,training,352.2041,530.6711,2.9178,0.4055
+Fold 3,Random Forest,A,Random Forest A,2.0000,validation,762.5813,1150.2579,8.0227,311.9877
+Fold 3,Random Forest,A,Random Forest A,3.0000,training,352.7013,531.5796,2.9226,0.3912
+Fold 3,Random Forest,A,Random Forest A,3.0000,validation,757.8260,1148.2675,7.9566,303.0769
+Fold 3,Random Forest,A,Random Forest A,4.0000,training,352.4982,532.1225,2.9207,0.7271
+Fold 3,Random Forest,A,Random Forest A,4.0000,validation,762.8996,1153.4081,8.0268,311.4961
+Fold 3,Random Forest,B,Random Forest B,42.0000,training,292.4217,441.2653,2.4214,-1.0354
+Fold 3,Random Forest,B,Random Forest B,42.0000,validation,758.6464,1147.0866,7.9642,281.0599
+Fold 3,Random Forest,B,Random Forest B,1.0000,training,291.5363,440.0793,2.4141,-1.4608
+Fold 3,Random Forest,B,Random Forest B,1.0000,validation,754.4470,1143.4652,7.9100,275.6584
+Fold 3,Random Forest,B,Random Forest B,2.0000,training,290.8504,439.3050,2.4094,-0.5611
+Fold 3,Random Forest,B,Random Forest B,2.0000,validation,757.8500,1145.1234,7.9465,278.9286
+Fold 3,Random Forest,B,Random Forest B,3.0000,training,291.3297,440.3772,2.4123,-0.5176
+Fold 3,Random Forest,B,Random Forest B,3.0000,validation,762.8290,1151.4615,8.0109,290.2986
+Fold 3,Random Forest,B,Random Forest B,4.0000,training,291.0418,439.3421,2.4109,-0.6420
+Fold 3,Random Forest,B,Random Forest B,4.0000,validation,756.4221,1141.6859,7.9357,280.9059
+Fold 3,Random Forest,B-mean,Random Forest B-mean,42.0000,training,323.1481,488.3592,2.6791,-0.7085
+Fold 3,Random Forest,B-mean,Random Forest B-mean,42.0000,validation,755.7831,1142.5850,7.9505,292.4657
+Fold 3,Random Forest,B-mean,Random Forest B-mean,1.0000,training,323.0955,488.1685,2.6793,-0.7517
+Fold 3,Random Forest,B-mean,Random Forest B-mean,1.0000,validation,753.3181,1144.4637,7.9238,288.2224
+Fold 3,Random Forest,B-mean,Random Forest B-mean,2.0000,training,323.7333,488.9502,2.6844,-0.2989
+Fold 3,Random Forest,B-mean,Random Forest B-mean,2.0000,validation,753.9206,1139.9942,7.9277,288.8641
+Fold 3,Random Forest,B-mean,Random Forest B-mean,3.0000,training,322.6729,487.3443,2.6759,-0.0169
+Fold 3,Random Forest,B-mean,Random Forest B-mean,3.0000,validation,752.7055,1140.8245,7.9165,289.6132
+Fold 3,Random Forest,B-mean,Random Forest B-mean,4.0000,training,323.0467,487.0151,2.6791,-0.1491
+Fold 3,Random Forest,B-mean,Random Forest B-mean,4.0000,validation,752.7147,1135.7425,7.9180,294.9729
+Fold 3,Random Forest,C,Random Forest C,42.0000,training,321.6862,492.0310,2.6691,-0.0817
+Fold 3,Random Forest,C,Random Forest C,42.0000,validation,737.9239,1118.6872,7.7481,271.3745
+Fold 3,Random Forest,C,Random Forest C,1.0000,training,322.2126,492.6328,2.6731,-0.1504
+Fold 3,Random Forest,C,Random Forest C,1.0000,validation,738.1498,1117.3308,7.7485,272.3127
+Fold 3,Random Forest,C,Random Forest C,2.0000,training,321.8388,492.4618,2.6701,0.4335
+Fold 3,Random Forest,C,Random Forest C,2.0000,validation,737.3716,1117.2733,7.7352,266.6911
+Fold 3,Random Forest,C,Random Forest C,3.0000,training,322.2210,492.3071,2.6731,-0.1945
+Fold 3,Random Forest,C,Random Forest C,3.0000,validation,739.5361,1117.2273,7.7631,275.4213
+Fold 3,Random Forest,C,Random Forest C,4.0000,training,321.9957,492.0602,2.6720,0.5967
+Fold 3,Random Forest,C,Random Forest C,4.0000,validation,732.9269,1109.8960,7.6928,271.2624
+Fold 3,Random Forest,D,Random Forest D,42.0000,training,259.8896,385.9600,2.1444,0.0262
+Fold 3,Random Forest,D,Random Forest D,42.0000,validation,619.6215,911.7000,6.4482,275.1492
+Fold 3,Random Forest,D,Random Forest D,1.0000,training,259.7885,385.9809,2.1431,-0.5379
+Fold 3,Random Forest,D,Random Forest D,1.0000,validation,613.6719,905.9036,6.3771,269.7482
+Fold 3,Random Forest,D,Random Forest D,2.0000,training,259.6173,386.0629,2.1419,0.2027
+Fold 3,Random Forest,D,Random Forest D,2.0000,validation,618.2638,910.7697,6.4291,275.5921
+Fold 3,Random Forest,D,Random Forest D,3.0000,training,259.6510,385.8503,2.1423,-0.6777
+Fold 3,Random Forest,D,Random Forest D,3.0000,validation,617.3492,909.4792,6.4237,276.8880
+Fold 3,Random Forest,D,Random Forest D,4.0000,training,259.7590,386.6883,2.1435,0.3612
+Fold 3,Random Forest,D,Random Forest D,4.0000,validation,615.5089,907.3276,6.4001,272.0310
+Fold 4,Weekly naive,-,Weekly naive,,validation,782.6053,1147.3638,7.6617,-22.5028
+Fold 4,Linear Regression,A,Linear Regression A,,training,563.0519,819.1533,4.8686,-0.0000
+Fold 4,Linear Regression,A,Linear Regression A,,validation,649.0370,897.2075,6.4869,91.2171
+Fold 4,Linear Regression,B,Linear Regression B,,training,561.3591,817.3689,4.8571,-0.0000
+Fold 4,Linear Regression,B,Linear Regression B,,validation,660.9167,910.5284,6.5800,70.2667
+Fold 4,Linear Regression,B-mean,Linear Regression B-mean,,training,561.5909,817.6833,4.8585,-0.0000
+Fold 4,Linear Regression,B-mean,Linear Regression B-mean,,validation,660.8163,909.8315,6.5895,80.4839
+Fold 4,Linear Regression,C,Linear Regression C,,training,549.9523,794.1755,4.7582,-0.0000
+Fold 4,Linear Regression,C,Linear Regression C,,validation,712.1176,941.7476,7.0020,57.6908
+Fold 4,Linear Regression,D,Linear Regression D,,training,466.7699,657.3055,4.0272,0.0000
+Fold 4,Linear Regression,D,Linear Regression D,,validation,632.0832,814.9463,6.1440,12.0883
+Fold 4,Polynomial LR,B,Polynomial LR B,,training,557.3413,811.0682,4.8189,0.0000
+Fold 4,Polynomial LR,B,Polynomial LR B,,validation,644.9552,883.1162,6.4834,159.7366
+Fold 4,Polynomial LR,B-mean,Polynomial LR B-mean,,training,557.7149,811.5259,4.8219,0.0000
+Fold 4,Polynomial LR,B-mean,Polynomial LR B-mean,,validation,645.2760,881.4088,6.4963,173.6949
+Fold 4,Polynomial LR,C,Polynomial LR C,,training,548.9226,793.8501,4.7499,-0.0000
+Fold 4,Polynomial LR,C,Polynomial LR C,,validation,700.8386,930.8290,6.9161,72.5731
+Fold 4,Polynomial LR,D,Polynomial LR D,,training,449.0550,634.5182,3.8769,0.0000
+Fold 4,Polynomial LR,D,Polynomial LR D,,validation,545.4773,710.0245,5.4155,99.1363
+Fold 4,Random Forest,A,Random Forest A,42.0000,training,369.9848,565.1014,3.1827,-0.0533
+Fold 4,Random Forest,A,Random Forest A,42.0000,validation,646.9895,906.3254,6.5841,186.4610
+Fold 4,Random Forest,A,Random Forest A,1.0000,training,369.7481,564.9834,3.1805,0.3235
+Fold 4,Random Forest,A,Random Forest A,1.0000,validation,649.2368,908.8965,6.5991,182.3552
+Fold 4,Random Forest,A,Random Forest A,2.0000,training,370.6473,565.4658,3.1875,0.6735
+Fold 4,Random Forest,A,Random Forest A,2.0000,validation,646.1170,904.3009,6.5739,182.6578
+Fold 4,Random Forest,A,Random Forest A,3.0000,training,370.6287,565.5562,3.1875,0.6639
+Fold 4,Random Forest,A,Random Forest A,3.0000,validation,647.3025,905.8767,6.5858,183.0045
+Fold 4,Random Forest,A,Random Forest A,4.0000,training,370.3776,566.0456,3.1853,0.6660
+Fold 4,Random Forest,A,Random Forest A,4.0000,validation,645.5929,905.3367,6.5606,178.1603
+Fold 4,Random Forest,B,Random Forest B,42.0000,training,304.2284,465.0055,2.6057,-1.1453
+Fold 4,Random Forest,B,Random Forest B,42.0000,validation,654.8726,913.6061,6.6689,233.0697
+Fold 4,Random Forest,B,Random Forest B,1.0000,training,304.3338,465.1672,2.6079,-0.6475
+Fold 4,Random Forest,B,Random Forest B,1.0000,validation,656.8802,915.1502,6.6949,239.6391
+Fold 4,Random Forest,B,Random Forest B,2.0000,training,303.3990,463.8200,2.5985,-0.5892
+Fold 4,Random Forest,B,Random Forest B,2.0000,validation,653.8517,909.3587,6.6592,236.8687
+Fold 4,Random Forest,B,Random Forest B,3.0000,training,305.2038,466.8941,2.6145,-0.5542
+Fold 4,Random Forest,B,Random Forest B,3.0000,validation,654.7912,914.8667,6.6765,235.0201
+Fold 4,Random Forest,B,Random Forest B,4.0000,training,304.4253,466.1653,2.6074,-0.4113
+Fold 4,Random Forest,B,Random Forest B,4.0000,validation,657.1378,916.4415,6.6926,234.5011
+Fold 4,Random Forest,B-mean,Random Forest B-mean,42.0000,training,337.5564,516.7880,2.8994,-0.6503
+Fold 4,Random Forest,B-mean,Random Forest B-mean,42.0000,validation,650.1955,911.5903,6.6412,223.8380
+Fold 4,Random Forest,B-mean,Random Forest B-mean,1.0000,training,337.8321,516.9839,2.9034,-0.4510
+Fold 4,Random Forest,B-mean,Random Forest B-mean,1.0000,validation,647.6182,909.2140,6.6111,221.5766
+Fold 4,Random Forest,B-mean,Random Forest B-mean,2.0000,training,337.7510,517.4235,2.9023,-0.0069
+Fold 4,Random Forest,B-mean,Random Forest B-mean,2.0000,validation,648.8568,910.3799,6.6271,222.1287
+Fold 4,Random Forest,B-mean,Random Forest B-mean,3.0000,training,337.8604,516.8396,2.9020,-0.6538
+Fold 4,Random Forest,B-mean,Random Forest B-mean,3.0000,validation,647.9107,908.7769,6.6160,224.7983
+Fold 4,Random Forest,B-mean,Random Forest B-mean,4.0000,training,336.9614,515.5949,2.8955,-0.2214
+Fold 4,Random Forest,B-mean,Random Forest B-mean,4.0000,validation,644.4902,903.3596,6.5794,223.0503
+Fold 4,Random Forest,C,Random Forest C,42.0000,training,337.1448,521.5890,2.8992,-0.1439
+Fold 4,Random Forest,C,Random Forest C,42.0000,validation,628.6446,885.8644,6.3289,121.8044
+Fold 4,Random Forest,C,Random Forest C,1.0000,training,337.3492,521.2368,2.9004,-0.5035
+Fold 4,Random Forest,C,Random Forest C,1.0000,validation,629.0112,885.7390,6.3195,117.3895
+Fold 4,Random Forest,C,Random Forest C,2.0000,training,337.9723,522.4110,2.9045,-0.0759
+Fold 4,Random Forest,C,Random Forest C,2.0000,validation,628.8101,886.4439,6.3226,120.6537
+Fold 4,Random Forest,C,Random Forest C,3.0000,training,337.5714,521.6402,2.9028,0.1820
+Fold 4,Random Forest,C,Random Forest C,3.0000,validation,629.6813,886.1508,6.3323,119.7184
+Fold 4,Random Forest,C,Random Forest C,4.0000,training,337.8517,522.6506,2.9049,0.2255
+Fold 4,Random Forest,C,Random Forest C,4.0000,validation,628.6823,884.9349,6.3219,118.9855
+Fold 4,Random Forest,D,Random Forest D,42.0000,training,271.9237,409.8456,2.3227,-0.6967
+Fold 4,Random Forest,D,Random Forest D,42.0000,validation,542.1273,735.0989,5.4376,198.1589
+Fold 4,Random Forest,D,Random Forest D,1.0000,training,271.7427,409.6124,2.3218,-0.4505
+Fold 4,Random Forest,D,Random Forest D,1.0000,validation,541.6358,734.0523,5.4392,200.2127
+Fold 4,Random Forest,D,Random Forest D,2.0000,training,271.8774,409.4241,2.3227,0.2131
+Fold 4,Random Forest,D,Random Forest D,2.0000,validation,541.3926,735.5057,5.4377,202.0262
+Fold 4,Random Forest,D,Random Forest D,3.0000,training,271.4549,409.1383,2.3200,0.1358
+Fold 4,Random Forest,D,Random Forest D,3.0000,validation,541.8767,734.5777,5.4354,198.5699
+Fold 4,Random Forest,D,Random Forest D,4.0000,training,271.7294,409.4373,2.3225,-0.5257
+Fold 4,Random Forest,D,Random Forest D,4.0000,validation,542.3229,735.9994,5.4509,198.8980

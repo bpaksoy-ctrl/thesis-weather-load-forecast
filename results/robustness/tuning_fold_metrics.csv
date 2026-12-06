@@ -1,0 +1,1153 @@
+family,info_set,config,fold,split,mae_mw,rmse_mw,mape_pct,bias_mw
+XGBoost,A,sprint3_original,Fold 1,training,478.5683,692.6910,4.0001,-0.0383
+XGBoost,A,sprint3_original,Fold 1,validation,445.0565,653.4374,3.4251,-9.4637
+XGBoost,A,sprint3_original,Fold 2,training,470.8139,683.9649,3.8825,-0.0430
+XGBoost,A,sprint3_original,Fold 2,validation,563.0444,839.2232,4.7745,64.7443
+XGBoost,A,sprint3_original,Fold 3,training,478.9766,700.0218,3.9594,0.0400
+XGBoost,A,sprint3_original,Fold 3,validation,771.2562,1152.8477,8.0613,278.6758
+XGBoost,A,sprint3_original,Fold 4,training,508.1174,753.4712,4.3554,0.3584
+XGBoost,A,sprint3_original,Fold 4,validation,639.5919,894.6434,6.4544,165.8947
+XGBoost,A,depth2_reg20,Fold 1,training,519.0210,759.1301,4.3425,0.8891
+XGBoost,A,depth2_reg20,Fold 1,validation,459.2839,669.7380,3.5353,-4.2188
+XGBoost,A,depth2_reg20,Fold 2,training,506.4555,741.9465,4.1837,0.7703
+XGBoost,A,depth2_reg20,Fold 2,validation,574.9472,852.4559,4.8801,79.3085
+XGBoost,A,depth2_reg20,Fold 3,training,512.6163,753.9835,4.2430,0.7692
+XGBoost,A,depth2_reg20,Fold 3,validation,756.4013,1158.3378,7.9017,240.8383
+XGBoost,A,depth2_reg20,Fold 4,training,537.0574,803.2429,4.6069,0.6664
+XGBoost,A,depth2_reg20,Fold 4,validation,647.8622,914.2787,6.5182,117.8490
+XGBoost,A,depth2_slow,Fold 1,training,519.8351,760.5169,4.3507,1.2408
+XGBoost,A,depth2_slow,Fold 1,validation,457.2391,668.1899,3.5203,-0.7350
+XGBoost,A,depth2_slow,Fold 2,training,504.8594,740.6728,4.1701,1.2075
+XGBoost,A,depth2_slow,Fold 2,validation,573.5373,851.5010,4.8674,77.9478
+XGBoost,A,depth2_slow,Fold 3,training,511.6314,753.4374,4.2352,0.7084
+XGBoost,A,depth2_slow,Fold 3,validation,754.9461,1155.9132,7.8878,241.0547
+XGBoost,A,depth2_slow,Fold 4,training,536.7754,804.6398,4.6065,0.8846
+XGBoost,A,depth2_slow,Fold 4,validation,648.9453,913.1784,6.5250,119.4435
+XGBoost,A,depth2_strongreg,Fold 1,training,530.1380,778.4383,4.4376,1.2816
+XGBoost,A,depth2_strongreg,Fold 1,validation,462.3258,679.3015,3.5534,-7.3015
+XGBoost,A,depth2_strongreg,Fold 2,training,513.7074,757.2158,4.2456,1.1093
+XGBoost,A,depth2_strongreg,Fold 2,validation,586.7718,871.8702,4.9965,103.3071
+XGBoost,A,depth2_strongreg,Fold 3,training,520.0954,769.9301,4.3077,1.0246
+XGBoost,A,depth2_strongreg,Fold 3,validation,769.4809,1180.2223,8.0782,276.0187
+XGBoost,A,depth2_strongreg,Fold 4,training,546.3116,820.2753,4.6902,1.3899
+XGBoost,A,depth2_strongreg,Fold 4,validation,655.8614,928.5714,6.6247,123.3285
+XGBoost,A,depth3_reg30,Fold 1,training,500.4617,733.0670,4.1855,0.5376
+XGBoost,A,depth3_reg30,Fold 1,validation,451.0624,661.5907,3.4685,-8.0548
+XGBoost,A,depth3_reg30,Fold 2,training,487.5122,715.6569,4.0250,0.4375
+XGBoost,A,depth3_reg30,Fold 2,validation,571.1281,850.3256,4.8418,78.0597
+XGBoost,A,depth3_reg30,Fold 3,training,494.9018,729.5872,4.0945,0.6208
+XGBoost,A,depth3_reg30,Fold 3,validation,757.4646,1147.1231,7.9141,263.4870
+XGBoost,A,depth3_reg30,Fold 4,training,522.4318,781.6919,4.4799,0.7916
+XGBoost,A,depth3_reg30,Fold 4,validation,643.9371,904.4756,6.4929,143.5215
+XGBoost,A,depth2_short,Fold 1,training,528.4352,773.9597,4.4236,0.7229
+XGBoost,A,depth2_short,Fold 1,validation,458.2275,673.0200,3.5231,-8.7127
+XGBoost,A,depth2_short,Fold 2,training,511.3362,751.9445,4.2238,1.1895
+XGBoost,A,depth2_short,Fold 2,validation,581.4457,866.3494,4.9452,94.0999
+XGBoost,A,depth2_short,Fold 3,training,517.0701,764.9676,4.2815,0.9102
+XGBoost,A,depth2_short,Fold 3,validation,761.0036,1165.4324,7.9581,253.6187
+XGBoost,A,depth2_short,Fold 4,training,544.1160,816.5882,4.6719,0.7233
+XGBoost,A,depth2_short,Fold 4,validation,652.6173,922.0740,6.5756,121.7631
+XGBoost,A,depth3_sparse,Fold 1,training,488.1275,709.1312,4.0795,0.0787
+XGBoost,A,depth3_sparse,Fold 1,validation,447.1285,655.0286,3.4408,-6.7787
+XGBoost,A,depth3_sparse,Fold 2,training,477.6855,695.5931,3.9408,-0.2968
+XGBoost,A,depth3_sparse,Fold 2,validation,566.7247,839.6231,4.8002,71.3759
+XGBoost,A,depth3_sparse,Fold 3,training,483.8817,710.2239,4.0025,0.2241
+XGBoost,A,depth3_sparse,Fold 3,validation,764.0995,1146.7267,7.9902,273.3067
+XGBoost,A,depth3_sparse,Fold 4,training,513.5199,763.2503,4.4016,0.4616
+XGBoost,A,depth3_sparse,Fold 4,validation,641.7353,896.8503,6.4615,147.4426
+XGBoost,A,depth4_check,Fold 1,training,480.2824,699.1670,4.0212,1.0498
+XGBoost,A,depth4_check,Fold 1,validation,444.1419,658.8458,3.4186,-9.6333
+XGBoost,A,depth4_check,Fold 2,training,468.9010,685.4168,3.8743,1.1159
+XGBoost,A,depth4_check,Fold 2,validation,570.4699,847.2668,4.8380,80.9725
+XGBoost,A,depth4_check,Fold 3,training,477.2268,700.7368,3.9499,1.2870
+XGBoost,A,depth4_check,Fold 3,validation,765.3783,1146.2028,8.0052,286.1272
+XGBoost,A,depth4_check,Fold 4,training,505.3628,752.3422,4.3350,0.9943
+XGBoost,A,depth4_check,Fold 4,validation,636.3389,891.2090,6.4286,157.7648
+XGBoost,A,depth4_more,Fold 1,training,405.3578,577.2912,3.3879,0.6753
+XGBoost,A,depth4_more,Fold 1,validation,435.0561,645.4189,3.3537,6.6017
+XGBoost,A,depth4_more,Fold 2,training,405.9577,580.7552,3.3445,0.3683
+XGBoost,A,depth4_more,Fold 2,validation,560.1801,841.2261,4.7586,69.2350
+XGBoost,A,depth4_more,Fold 3,training,419.5241,607.3871,3.4633,0.1608
+XGBoost,A,depth4_more,Fold 3,validation,807.6552,1189.1342,8.5209,358.2664
+XGBoost,A,depth4_more,Fold 4,training,448.9576,659.8407,3.8372,0.5450
+XGBoost,A,depth4_more,Fold 4,validation,659.8827,924.0119,6.7419,233.5935
+XGBoost,A,depth5_slow,Fold 1,training,385.1464,546.4974,3.2178,0.3706
+XGBoost,A,depth5_slow,Fold 1,validation,431.3563,646.4454,3.3233,8.9347
+XGBoost,A,depth5_slow,Fold 2,training,384.5082,549.5936,3.1685,0.1687
+XGBoost,A,depth5_slow,Fold 2,validation,559.6852,843.1046,4.7518,73.5049
+XGBoost,A,depth5_slow,Fold 3,training,400.6311,578.2902,3.3056,0.0229
+XGBoost,A,depth5_slow,Fold 3,validation,800.8405,1182.6675,8.4303,340.7301
+XGBoost,A,depth5_slow,Fold 4,training,429.0431,629.4867,3.6643,-0.0235
+XGBoost,A,depth5_slow,Fold 4,validation,659.2499,921.7140,6.7222,229.7915
+XGBoost,A,depth6_slow,Fold 1,training,409.9948,588.3561,3.4369,1.0357
+XGBoost,A,depth6_slow,Fold 1,validation,435.3327,651.5621,3.3463,1.6432
+XGBoost,A,depth6_slow,Fold 2,training,404.7586,583.7181,3.3456,1.2515
+XGBoost,A,depth6_slow,Fold 2,validation,557.0984,833.4482,4.7259,71.8687
+XGBoost,A,depth6_slow,Fold 3,training,414.0437,603.6405,3.4256,1.3174
+XGBoost,A,depth6_slow,Fold 3,validation,787.3466,1164.2032,8.2752,324.5274
+XGBoost,A,depth6_slow,Fold 4,training,442.6857,654.5676,3.7926,1.0245
+XGBoost,A,depth6_slow,Fold 4,validation,639.9087,894.8066,6.4986,200.5761
+XGBoost,A,depth8_slow,Fold 1,training,410.1437,594.2105,3.4429,1.6626
+XGBoost,A,depth8_slow,Fold 1,validation,435.0698,651.6165,3.3453,-0.8643
+XGBoost,A,depth8_slow,Fold 2,training,403.3124,585.6203,3.3396,1.7289
+XGBoost,A,depth8_slow,Fold 2,validation,554.4079,834.4429,4.7066,73.0623
+XGBoost,A,depth8_slow,Fold 3,training,410.8875,601.4383,3.4056,1.5261
+XGBoost,A,depth8_slow,Fold 3,validation,781.7831,1152.1854,8.1979,319.7033
+XGBoost,A,depth8_slow,Fold 4,training,437.3631,649.2894,3.7561,1.7106
+XGBoost,A,depth8_slow,Fold 4,validation,643.2034,897.7846,6.5377,205.8332
+XGBoost,B,sprint3_original,Fold 1,training,436.8161,633.4235,3.6764,-0.7334
+XGBoost,B,sprint3_original,Fold 1,validation,482.7806,693.5688,3.6896,-12.2847
+XGBoost,B,sprint3_original,Fold 2,training,436.9138,635.8398,3.6166,-0.4013
+XGBoost,B,sprint3_original,Fold 2,validation,619.1890,894.4422,5.1896,39.9065
+XGBoost,B,sprint3_original,Fold 3,training,451.3401,658.9766,3.7379,-0.1902
+XGBoost,B,sprint3_original,Fold 3,validation,766.5447,1149.9918,7.9762,244.1635
+XGBoost,B,sprint3_original,Fold 4,training,482.0829,715.4194,4.1275,-0.0402
+XGBoost,B,sprint3_original,Fold 4,validation,662.9638,911.7571,6.7128,254.7737
+XGBoost,B,depth2_reg20,Fold 1,training,486.2256,716.6213,4.0938,0.5814
+XGBoost,B,depth2_reg20,Fold 1,validation,486.9794,699.0958,3.7280,-6.6453
+XGBoost,B,depth2_reg20,Fold 2,training,482.4236,711.4786,3.9969,0.7401
+XGBoost,B,depth2_reg20,Fold 2,validation,608.2685,891.5749,5.1298,37.6163
+XGBoost,B,depth2_reg20,Fold 3,training,496.4304,730.9903,4.1124,0.7157
+XGBoost,B,depth2_reg20,Fold 3,validation,766.6009,1172.7221,7.9961,241.8550
+XGBoost,B,depth2_reg20,Fold 4,training,523.2275,782.4831,4.4893,0.5832
+XGBoost,B,depth2_reg20,Fold 4,validation,661.9916,926.4981,6.7385,228.3880
+XGBoost,B,depth2_slow,Fold 1,training,486.2021,715.6762,4.0896,0.7013
+XGBoost,B,depth2_slow,Fold 1,validation,483.1628,693.7472,3.6994,-8.3377
+XGBoost,B,depth2_slow,Fold 2,training,480.7883,709.1195,3.9831,0.9756
+XGBoost,B,depth2_slow,Fold 2,validation,615.0856,897.1789,5.1825,32.1170
+XGBoost,B,depth2_slow,Fold 3,training,496.4383,731.1500,4.1119,0.6775
+XGBoost,B,depth2_slow,Fold 3,validation,766.0126,1173.9466,7.9905,238.9535
+XGBoost,B,depth2_slow,Fold 4,training,523.5649,785.0590,4.4938,0.7378
+XGBoost,B,depth2_slow,Fold 4,validation,661.9970,927.7961,6.7367,225.1199
+XGBoost,B,depth2_strongreg,Fold 1,training,505.2718,744.5385,4.2502,0.4549
+XGBoost,B,depth2_strongreg,Fold 1,validation,478.8728,695.5171,3.6599,-22.7919
+XGBoost,B,depth2_strongreg,Fold 2,training,495.9331,733.6779,4.1070,0.7397
+XGBoost,B,depth2_strongreg,Fold 2,validation,605.9057,893.7068,5.1274,60.8010
+XGBoost,B,depth2_strongreg,Fold 3,training,509.6678,753.1454,4.2234,0.9609
+XGBoost,B,depth2_strongreg,Fold 3,validation,778.7714,1190.9910,8.1792,281.2925
+XGBoost,B,depth2_strongreg,Fold 4,training,535.7958,805.1232,4.6025,0.9950
+XGBoost,B,depth2_strongreg,Fold 4,validation,659.9222,935.2755,6.7439,198.1334
+XGBoost,B,depth3_reg30,Fold 1,training,461.4491,680.6126,3.8854,-0.8916
+XGBoost,B,depth3_reg30,Fold 1,validation,482.9968,695.9343,3.6926,-19.2997
+XGBoost,B,depth3_reg30,Fold 2,training,457.5988,676.3331,3.7899,-0.3289
+XGBoost,B,depth3_reg30,Fold 2,validation,603.4260,889.2285,5.0741,58.5202
+XGBoost,B,depth3_reg30,Fold 3,training,473.0214,698.8538,3.9175,0.6513
+XGBoost,B,depth3_reg30,Fold 3,validation,761.9567,1156.2757,7.9386,247.7866
+XGBoost,B,depth3_reg30,Fold 4,training,502.0723,753.8478,4.3043,0.5168
+XGBoost,B,depth3_reg30,Fold 4,validation,658.7510,919.2368,6.6977,227.3733
+XGBoost,B,depth2_short,Fold 1,training,499.2888,735.7326,4.2007,0.3388
+XGBoost,B,depth2_short,Fold 1,validation,480.2155,692.1241,3.6753,-12.8751
+XGBoost,B,depth2_short,Fold 2,training,492.7174,727.2233,4.0812,0.7300
+XGBoost,B,depth2_short,Fold 2,validation,607.8484,893.0110,5.1376,56.1713
+XGBoost,B,depth2_short,Fold 3,training,506.6781,748.5136,4.1967,0.6430
+XGBoost,B,depth2_short,Fold 3,validation,765.9823,1178.6995,8.0079,245.0331
+XGBoost,B,depth2_short,Fold 4,training,532.0974,800.3909,4.5704,0.3654
+XGBoost,B,depth2_short,Fold 4,validation,655.6557,927.2729,6.6863,200.1669
+XGBoost,B,depth3_sparse,Fold 1,training,445.4146,650.9319,3.7505,-0.3281
+XGBoost,B,depth3_sparse,Fold 1,validation,491.2539,701.1208,3.7566,-20.3545
+XGBoost,B,depth3_sparse,Fold 2,training,444.4881,650.8910,3.6823,-0.5730
+XGBoost,B,depth3_sparse,Fold 2,validation,613.1621,893.2513,5.1508,41.8070
+XGBoost,B,depth3_sparse,Fold 3,training,460.3869,674.3105,3.8119,-0.0891
+XGBoost,B,depth3_sparse,Fold 3,validation,769.2805,1156.9700,8.0159,258.8230
+XGBoost,B,depth3_sparse,Fold 4,training,488.0167,727.5906,4.1830,0.0431
+XGBoost,B,depth3_sparse,Fold 4,validation,661.4836,913.9984,6.6995,240.8977
+XGBoost,B,depth4_check,Fold 1,training,434.9820,638.0193,3.6653,-0.1279
+XGBoost,B,depth4_check,Fold 1,validation,481.6392,696.0982,3.6889,-24.6119
+XGBoost,B,depth4_check,Fold 2,training,432.6868,636.5391,3.5884,0.2842
+XGBoost,B,depth4_check,Fold 2,validation,611.2018,889.8739,5.1376,75.8456
+XGBoost,B,depth4_check,Fold 3,training,451.8360,664.2013,3.7456,0.8254
+XGBoost,B,depth4_check,Fold 3,validation,760.8858,1145.3090,7.9361,255.1063
+XGBoost,B,depth4_check,Fold 4,training,478.8654,713.0814,4.1056,0.5215
+XGBoost,B,depth4_check,Fold 4,validation,660.0331,918.8669,6.7236,242.9209
+XGBoost,B,depth4_more,Fold 1,training,345.4398,481.4759,2.9066,0.1061
+XGBoost,B,depth4_more,Fold 1,validation,490.5580,698.4131,3.7454,-18.1051
+XGBoost,B,depth4_more,Fold 2,training,351.2024,498.3272,2.9087,0.3511
+XGBoost,B,depth4_more,Fold 2,validation,634.4819,907.0615,5.3224,65.8807
+XGBoost,B,depth4_more,Fold 3,training,369.5975,526.7038,3.0602,0.0116
+XGBoost,B,depth4_more,Fold 3,validation,804.6948,1179.8469,8.3976,314.6813
+XGBoost,B,depth4_more,Fold 4,training,396.0396,574.4924,3.3802,-0.1043
+XGBoost,B,depth4_more,Fold 4,validation,672.5446,925.5020,6.8116,289.1608
+XGBoost,B,depth5_slow,Fold 1,training,318.1154,444.1544,2.6787,0.2019
+XGBoost,B,depth5_slow,Fold 1,validation,478.3309,686.8535,3.6596,-6.7573
+XGBoost,B,depth5_slow,Fold 2,training,325.8702,461.9644,2.7006,0.0014
+XGBoost,B,depth5_slow,Fold 2,validation,614.2657,891.5899,5.1595,56.7359
+XGBoost,B,depth5_slow,Fold 3,training,342.5762,489.3673,2.8367,-0.1511
+XGBoost,B,depth5_slow,Fold 3,validation,788.1462,1155.8485,8.1955,302.0366
+XGBoost,B,depth5_slow,Fold 4,training,367.9391,533.8377,3.1388,-0.2121
+XGBoost,B,depth5_slow,Fold 4,validation,665.5080,918.2749,6.7345,270.4830
+XGBoost,B,depth6_slow,Fold 1,training,337.9730,480.7863,2.8500,-0.2630
+XGBoost,B,depth6_slow,Fold 1,validation,473.8568,684.5642,3.6233,-15.9174
+XGBoost,B,depth6_slow,Fold 2,training,340.8995,487.9180,2.8292,0.1351
+XGBoost,B,depth6_slow,Fold 2,validation,604.4439,878.0958,5.0837,69.4299
+XGBoost,B,depth6_slow,Fold 3,training,353.5790,510.5643,2.9334,0.2964
+XGBoost,B,depth6_slow,Fold 3,validation,768.7863,1136.6302,7.9884,278.5144
+XGBoost,B,depth6_slow,Fold 4,training,382.9594,562.7340,3.2741,0.0924
+XGBoost,B,depth6_slow,Fold 4,validation,660.1937,911.0885,6.6965,260.2857
+XGBoost,B,depth8_slow,Fold 1,training,335.0638,477.2643,2.8268,-0.3120
+XGBoost,B,depth8_slow,Fold 1,validation,478.2711,689.7736,3.6583,-30.9056
+XGBoost,B,depth8_slow,Fold 2,training,332.7586,477.2631,2.7662,0.0527
+XGBoost,B,depth8_slow,Fold 2,validation,605.8831,884.6490,5.1184,94.9632
+XGBoost,B,depth8_slow,Fold 3,training,344.1271,497.2705,2.8590,0.4336
+XGBoost,B,depth8_slow,Fold 3,validation,762.2287,1132.8148,7.9201,263.2445
+XGBoost,B,depth8_slow,Fold 4,training,366.1275,536.8748,3.1370,0.2550
+XGBoost,B,depth8_slow,Fold 4,validation,665.8041,922.6705,6.7742,267.2360
+XGBoost,C,sprint3_original,Fold 1,training,450.1802,658.2330,3.7651,-0.2937
+XGBoost,C,sprint3_original,Fold 1,validation,429.4731,638.6454,3.3163,1.3822
+XGBoost,C,sprint3_original,Fold 2,training,442.7024,650.2267,3.6531,-0.1925
+XGBoost,C,sprint3_original,Fold 2,validation,563.9286,833.7895,4.7674,30.2494
+XGBoost,C,sprint3_original,Fold 3,training,454.7467,671.4400,3.7596,0.1765
+XGBoost,C,sprint3_original,Fold 3,validation,744.4432,1092.0932,7.6940,192.9185
+XGBoost,C,sprint3_original,Fold 4,training,485.0882,720.1702,4.1592,0.1575
+XGBoost,C,sprint3_original,Fold 4,validation,637.9575,880.3368,6.3626,113.1798
+XGBoost,C,depth2_reg20,Fold 1,training,492.2783,727.1511,4.1199,0.6699
+XGBoost,C,depth2_reg20,Fold 1,validation,443.0194,657.8496,3.4183,1.6989
+XGBoost,C,depth2_reg20,Fold 2,training,481.5403,712.6265,3.9772,0.7443
+XGBoost,C,depth2_reg20,Fold 2,validation,560.6900,828.4289,4.7191,16.9294
+XGBoost,C,depth2_reg20,Fold 3,training,492.0761,731.3014,4.0705,0.3852
+XGBoost,C,depth2_reg20,Fold 3,validation,743.1608,1119.6762,7.6862,172.2349
+XGBoost,C,depth2_reg20,Fold 4,training,520.1221,781.0285,4.4648,0.3925
+XGBoost,C,depth2_reg20,Fold 4,validation,656.9656,918.4749,6.5691,77.8042
+XGBoost,C,depth2_slow,Fold 1,training,493.5422,729.7645,4.1324,0.9008
+XGBoost,C,depth2_slow,Fold 1,validation,442.1908,656.2080,3.4083,0.7500
+XGBoost,C,depth2_slow,Fold 2,training,481.6919,713.4485,3.9815,0.9872
+XGBoost,C,depth2_slow,Fold 2,validation,565.6940,832.1387,4.7647,18.2645
+XGBoost,C,depth2_slow,Fold 3,training,490.5400,730.2140,4.0597,0.5766
+XGBoost,C,depth2_slow,Fold 3,validation,743.0152,1121.4150,7.7101,191.2711
+XGBoost,C,depth2_slow,Fold 4,training,519.7813,782.4188,4.4653,0.6398
+XGBoost,C,depth2_slow,Fold 4,validation,655.1557,915.8037,6.5558,84.0417
+XGBoost,C,depth2_strongreg,Fold 1,training,510.1380,755.5157,4.2712,0.8835
+XGBoost,C,depth2_strongreg,Fold 1,validation,452.3865,672.8702,3.4791,-11.0584
+XGBoost,C,depth2_strongreg,Fold 2,training,496.1458,736.3099,4.1007,1.4204
+XGBoost,C,depth2_strongreg,Fold 2,validation,578.8640,860.8743,4.9198,70.7721
+XGBoost,C,depth2_strongreg,Fold 3,training,504.6915,750.8401,4.1808,1.0645
+XGBoost,C,depth2_strongreg,Fold 3,validation,754.5988,1150.7621,7.9072,237.7999
+XGBoost,C,depth2_strongreg,Fold 4,training,531.9917,803.0803,4.5746,0.8945
+XGBoost,C,depth2_strongreg,Fold 4,validation,656.5532,928.6107,6.6176,91.7740
+XGBoost,C,depth3_reg30,Fold 1,training,472.3017,697.8904,3.9551,0.0047
+XGBoost,C,depth3_reg30,Fold 1,validation,439.9753,653.9029,3.3885,-9.3458
+XGBoost,C,depth3_reg30,Fold 2,training,461.9730,684.6617,3.8198,0.2292
+XGBoost,C,depth3_reg30,Fold 2,validation,562.4169,840.2765,4.7727,53.5828
+XGBoost,C,depth3_reg30,Fold 3,training,472.7321,704.2205,3.9122,0.2983
+XGBoost,C,depth3_reg30,Fold 3,validation,733.6392,1102.6170,7.6074,202.0952
+XGBoost,C,depth3_reg30,Fold 4,training,501.3960,751.8424,4.3041,0.2818
+XGBoost,C,depth3_reg30,Fold 4,validation,646.2037,899.1358,6.4695,105.1369
+XGBoost,C,depth2_short,Fold 1,training,504.4239,748.1011,4.2262,0.4539
+XGBoost,C,depth2_short,Fold 1,validation,447.6458,666.6751,3.4442,-4.9381
+XGBoost,C,depth2_short,Fold 2,training,492.5256,729.1689,4.0741,1.0889
+XGBoost,C,depth2_short,Fold 2,validation,569.8352,844.4523,4.8191,44.6678
+XGBoost,C,depth2_short,Fold 3,training,500.1348,745.9543,4.1411,0.7193
+XGBoost,C,depth2_short,Fold 3,validation,746.9839,1143.3360,7.8013,218.1488
+XGBoost,C,depth2_short,Fold 4,training,528.4465,797.0418,4.5418,0.4329
+XGBoost,C,depth2_short,Fold 4,validation,655.9537,923.8378,6.5931,89.7745
+XGBoost,C,depth3_sparse,Fold 1,training,457.4045,671.9464,3.8273,-0.2586
+XGBoost,C,depth3_sparse,Fold 1,validation,431.9389,640.9278,3.3336,-1.5497
+XGBoost,C,depth3_sparse,Fold 2,training,448.1315,660.9303,3.7004,-0.0175
+XGBoost,C,depth3_sparse,Fold 2,validation,558.4687,831.2331,4.7246,33.6519
+XGBoost,C,depth3_sparse,Fold 3,training,460.6670,683.0979,3.8076,0.1309
+XGBoost,C,depth3_sparse,Fold 3,validation,738.2627,1089.6448,7.6214,183.1861
+XGBoost,C,depth3_sparse,Fold 4,training,490.3211,730.8343,4.2045,0.1964
+XGBoost,C,depth3_sparse,Fold 4,validation,642.5675,886.8448,6.4060,101.6547
+XGBoost,C,depth4_check,Fold 1,training,450.9398,660.7075,3.7788,0.5958
+XGBoost,C,depth4_check,Fold 1,validation,430.7049,644.0535,3.3243,-2.6338
+XGBoost,C,depth4_check,Fold 2,training,441.3605,649.8375,3.6485,0.8805
+XGBoost,C,depth4_check,Fold 2,validation,561.6549,837.5922,4.7643,57.1167
+XGBoost,C,depth4_check,Fold 3,training,453.9051,672.8045,3.7555,1.0592
+XGBoost,C,depth4_check,Fold 3,validation,736.8757,1091.2122,7.6446,221.0703
+XGBoost,C,depth4_check,Fold 4,training,482.9927,719.8592,4.1462,0.7739
+XGBoost,C,depth4_check,Fold 4,validation,634.2595,880.5035,6.3318,106.4458
+XGBoost,C,depth4_more,Fold 1,training,371.9469,531.9306,3.1046,0.1547
+XGBoost,C,depth4_more,Fold 1,validation,415.4313,623.6817,3.2068,17.4829
+XGBoost,C,depth4_more,Fold 2,training,372.4048,536.7871,3.0684,0.2595
+XGBoost,C,depth4_more,Fold 2,validation,566.0564,837.6416,4.7989,32.1747
+XGBoost,C,depth4_more,Fold 3,training,390.2554,566.7434,3.2181,0.0570
+XGBoost,C,depth4_more,Fold 3,validation,771.6424,1087.9533,7.9600,204.5778
+XGBoost,C,depth4_more,Fold 4,training,419.5298,616.8121,3.5845,0.3167
+XGBoost,C,depth4_more,Fold 4,validation,634.0466,863.5900,6.3374,158.8963
+XGBoost,C,depth5_slow,Fold 1,training,349.2993,499.3675,2.9192,0.1981
+XGBoost,C,depth5_slow,Fold 1,validation,417.7102,630.4994,3.2226,22.1948
+XGBoost,C,depth5_slow,Fold 2,training,350.9998,505.3363,2.8918,0.0251
+XGBoost,C,depth5_slow,Fold 2,validation,563.8183,842.6451,4.8063,50.8782
+XGBoost,C,depth5_slow,Fold 3,training,367.1873,534.8883,3.0274,-0.0765
+XGBoost,C,depth5_slow,Fold 3,validation,760.5573,1081.5249,7.8528,207.7617
+XGBoost,C,depth5_slow,Fold 4,training,395.2228,583.6399,3.3729,-0.1068
+XGBoost,C,depth5_slow,Fold 4,validation,633.8219,867.4749,6.3483,157.8492
+XGBoost,C,depth6_slow,Fold 1,training,369.7246,535.1324,3.0994,-0.0132
+XGBoost,C,depth6_slow,Fold 1,validation,421.9813,638.0720,3.2500,7.6294
+XGBoost,C,depth6_slow,Fold 2,training,367.6978,534.8218,3.0381,0.3143
+XGBoost,C,depth6_slow,Fold 2,validation,563.8046,844.0170,4.8109,64.5580
+XGBoost,C,depth6_slow,Fold 3,training,380.4746,559.7296,3.1458,0.0431
+XGBoost,C,depth6_slow,Fold 3,validation,761.5076,1083.4460,7.8726,221.6958
+XGBoost,C,depth6_slow,Fold 4,training,406.8002,604.9987,3.4810,0.4297
+XGBoost,C,depth6_slow,Fold 4,validation,632.3098,869.1761,6.2983,121.5498
+XGBoost,C,depth8_slow,Fold 1,training,367.7207,533.8116,3.0866,0.0209
+XGBoost,C,depth8_slow,Fold 1,validation,420.2650,633.4060,3.2365,6.4721
+XGBoost,C,depth8_slow,Fold 2,training,363.2336,530.3335,3.0060,0.2669
+XGBoost,C,depth8_slow,Fold 2,validation,560.7764,839.8263,4.7966,66.3035
+XGBoost,C,depth8_slow,Fold 3,training,373.4074,550.3999,3.0913,0.3648
+XGBoost,C,depth8_slow,Fold 3,validation,759.3059,1083.4874,7.8456,218.8906
+XGBoost,C,depth8_slow,Fold 4,training,397.8832,593.1724,3.4116,0.5285
+XGBoost,C,depth8_slow,Fold 4,validation,632.3869,870.9486,6.3387,139.0309
+XGBoost,D,sprint3_original,Fold 1,training,372.4250,541.4176,3.1016,-0.3578
+XGBoost,D,sprint3_original,Fold 1,validation,367.0628,532.7139,2.8266,32.5890
+XGBoost,D,sprint3_original,Fold 2,training,369.2580,534.8247,3.0324,-0.3685
+XGBoost,D,sprint3_original,Fold 2,validation,437.0081,626.4787,3.6891,46.3111
+XGBoost,D,sprint3_original,Fold 3,training,372.4719,539.5013,3.0619,-0.0355
+XGBoost,D,sprint3_original,Fold 3,validation,615.2879,889.1527,6.3114,238.2854
+XGBoost,D,sprint3_original,Fold 4,training,394.5956,578.2619,3.3583,0.1813
+XGBoost,D,sprint3_original,Fold 4,validation,525.4365,716.0423,5.2749,195.9150
+XGBoost,D,depth2_reg20,Fold 1,training,434.2257,631.6719,3.6171,0.0768
+XGBoost,D,depth2_reg20,Fold 1,validation,395.1365,577.2586,3.0255,13.8357
+XGBoost,D,depth2_reg20,Fold 2,training,427.9952,620.2980,3.5201,0.1050
+XGBoost,D,depth2_reg20,Fold 2,validation,480.7680,687.6115,4.0414,54.8427
+XGBoost,D,depth2_reg20,Fold 3,training,426.3860,618.5793,3.5070,0.3199
+XGBoost,D,depth2_reg20,Fold 3,validation,661.0388,956.8788,6.8175,253.3709
+XGBoost,D,depth2_reg20,Fold 4,training,450.8374,660.9861,3.8383,0.1374
+XGBoost,D,depth2_reg20,Fold 4,validation,547.9200,743.2019,5.5146,170.0756
+XGBoost,D,depth2_slow,Fold 1,training,434.4461,631.5775,3.6233,0.4932
+XGBoost,D,depth2_slow,Fold 1,validation,394.6148,573.9397,3.0236,16.7825
+XGBoost,D,depth2_slow,Fold 2,training,428.2180,621.1061,3.5193,0.5200
+XGBoost,D,depth2_slow,Fold 2,validation,481.3547,687.4648,4.0433,53.7974
+XGBoost,D,depth2_slow,Fold 3,training,427.8679,620.4237,3.5218,0.4995
+XGBoost,D,depth2_slow,Fold 3,validation,662.5030,959.0012,6.8307,254.2111
+XGBoost,D,depth2_slow,Fold 4,training,450.2581,661.1851,3.8329,0.3689
+XGBoost,D,depth2_slow,Fold 4,validation,549.7551,744.9672,5.5389,171.6114
+XGBoost,D,depth2_strongreg,Fold 1,training,458.9344,664.0938,3.8264,0.4449
+XGBoost,D,depth2_strongreg,Fold 1,validation,409.5339,597.6060,3.1335,8.2094
+XGBoost,D,depth2_strongreg,Fold 2,training,449.5647,650.6102,3.7006,0.7766
+XGBoost,D,depth2_strongreg,Fold 2,validation,502.6300,718.8071,4.2369,73.6187
+XGBoost,D,depth2_strongreg,Fold 3,training,451.8957,652.3210,3.7237,0.7643
+XGBoost,D,depth2_strongreg,Fold 3,validation,691.2213,1002.8230,7.1802,277.6924
+XGBoost,D,depth2_strongreg,Fold 4,training,472.8006,690.6402,4.0306,0.6892
+XGBoost,D,depth2_strongreg,Fold 4,validation,572.5124,776.4482,5.7681,157.1206
+XGBoost,D,depth3_reg30,Fold 1,training,402.9061,588.9521,3.3564,-0.5981
+XGBoost,D,depth3_reg30,Fold 1,validation,377.3936,551.0459,2.9009,25.2078
+XGBoost,D,depth3_reg30,Fold 2,training,397.5515,578.6841,3.2661,-0.1521
+XGBoost,D,depth3_reg30,Fold 2,validation,465.0714,661.2038,3.9262,59.9727
+XGBoost,D,depth3_reg30,Fold 3,training,398.7549,579.4516,3.2801,-0.0942
+XGBoost,D,depth3_reg30,Fold 3,validation,637.5623,922.1726,6.5624,250.9661
+XGBoost,D,depth3_reg30,Fold 4,training,421.1516,618.2436,3.5861,0.0809
+XGBoost,D,depth3_reg30,Fold 4,validation,536.6307,728.7755,5.3876,187.5215
+XGBoost,D,depth2_short,Fold 1,training,452.9574,655.5893,3.7758,0.4294
+XGBoost,D,depth2_short,Fold 1,validation,403.6172,587.1103,3.0894,8.6623
+XGBoost,D,depth2_short,Fold 2,training,442.8564,642.5839,3.6400,0.7274
+XGBoost,D,depth2_short,Fold 2,validation,498.1945,712.9275,4.1965,70.7867
+XGBoost,D,depth2_short,Fold 3,training,446.4906,645.4410,3.6803,0.7393
+XGBoost,D,depth2_short,Fold 3,validation,683.1327,992.6816,7.0687,261.8869
+XGBoost,D,depth2_short,Fold 4,training,468.5426,684.9575,3.9928,0.1804
+XGBoost,D,depth2_short,Fold 4,validation,566.0201,766.1962,5.7017,162.5672
+XGBoost,D,depth3_sparse,Fold 1,training,382.1559,557.8154,3.1836,-0.5949
+XGBoost,D,depth3_sparse,Fold 1,validation,370.9022,538.3192,2.8522,28.8777
+XGBoost,D,depth3_sparse,Fold 2,training,377.9190,548.2079,3.1030,-0.6093
+XGBoost,D,depth3_sparse,Fold 2,validation,445.1258,635.7782,3.7547,47.6471
+XGBoost,D,depth3_sparse,Fold 3,training,380.3610,551.8574,3.1275,-0.4655
+XGBoost,D,depth3_sparse,Fold 3,validation,618.7744,895.2860,6.3476,239.6375
+XGBoost,D,depth3_sparse,Fold 4,training,401.1258,589.5427,3.4144,-0.3005
+XGBoost,D,depth3_sparse,Fold 4,validation,528.4969,717.6599,5.3021,191.4475
+XGBoost,D,depth4_check,Fold 1,training,377.9608,550.3963,3.1481,0.7173
+XGBoost,D,depth4_check,Fold 1,validation,375.6489,547.7908,2.8921,25.5438
+XGBoost,D,depth4_check,Fold 2,training,375.9755,544.9729,3.0903,0.2550
+XGBoost,D,depth4_check,Fold 2,validation,455.5574,652.4630,3.8673,73.7544
+XGBoost,D,depth4_check,Fold 3,training,375.5638,544.5668,3.0874,0.8718
+XGBoost,D,depth4_check,Fold 3,validation,626.7264,906.3657,6.4479,265.7639
+XGBoost,D,depth4_check,Fold 4,training,396.5428,582.9699,3.3772,0.3691
+XGBoost,D,depth4_check,Fold 4,validation,531.3444,723.3587,5.3335,200.3302
+XGBoost,D,depth4_more,Fold 1,training,287.9289,411.8952,2.4011,0.1550
+XGBoost,D,depth4_more,Fold 1,validation,351.7493,510.2204,2.7111,62.4702
+XGBoost,D,depth4_more,Fold 2,training,289.5195,412.3504,2.3754,0.0604
+XGBoost,D,depth4_more,Fold 2,validation,425.8269,603.9544,3.6262,38.0885
+XGBoost,D,depth4_more,Fold 3,training,296.5332,422.7012,2.4366,-0.1837
+XGBoost,D,depth4_more,Fold 3,validation,595.8086,855.5494,6.1170,250.9753
+XGBoost,D,depth4_more,Fold 4,training,320.8812,466.6630,2.7320,-0.1869
+XGBoost,D,depth4_more,Fold 4,validation,507.1494,690.5407,5.0902,243.2442
+XGBoost,D,depth5_slow,Fold 1,training,265.0830,377.7016,2.2117,-0.3752
+XGBoost,D,depth5_slow,Fold 1,validation,354.1161,517.9323,2.7319,58.3651
+XGBoost,D,depth5_slow,Fold 2,training,269.3902,382.8898,2.2094,-0.3561
+XGBoost,D,depth5_slow,Fold 2,validation,428.9197,609.9018,3.6550,45.3983
+XGBoost,D,depth5_slow,Fold 3,training,275.8684,392.9002,2.2638,-0.2780
+XGBoost,D,depth5_slow,Fold 3,validation,587.8804,853.1753,6.0430,243.5564
+XGBoost,D,depth5_slow,Fold 4,training,300.3106,438.2228,2.5526,-0.1271
+XGBoost,D,depth5_slow,Fold 4,validation,513.0217,698.3898,5.1457,260.0489
+XGBoost,D,depth6_slow,Fold 1,training,284.9476,408.8989,2.3791,-0.1600
+XGBoost,D,depth6_slow,Fold 1,validation,358.6217,523.8602,2.7608,43.7152
+XGBoost,D,depth6_slow,Fold 2,training,283.2568,404.9462,2.3280,0.1782
+XGBoost,D,depth6_slow,Fold 2,validation,429.3271,613.6757,3.6594,59.8777
+XGBoost,D,depth6_slow,Fold 3,training,285.8421,410.2608,2.3516,-0.0702
+XGBoost,D,depth6_slow,Fold 3,validation,583.0289,847.5749,6.0000,249.1886
+XGBoost,D,depth6_slow,Fold 4,training,310.6686,455.0956,2.6498,-0.1169
+XGBoost,D,depth6_slow,Fold 4,validation,519.2437,703.8426,5.2247,252.8206
+XGBoost,D,depth8_slow,Fold 1,training,281.4074,405.8350,2.3557,-0.2193
+XGBoost,D,depth8_slow,Fold 1,validation,352.1959,512.6575,2.7067,34.9029
+XGBoost,D,depth8_slow,Fold 2,training,276.5765,397.9004,2.2815,0.2238
+XGBoost,D,depth8_slow,Fold 2,validation,428.6439,612.9304,3.6553,61.0743
+XGBoost,D,depth8_slow,Fold 3,training,277.5079,400.4795,2.2870,0.0123
+XGBoost,D,depth8_slow,Fold 3,validation,585.4513,851.2192,6.0489,252.0742
+XGBoost,D,depth8_slow,Fold 4,training,298.5226,437.5913,2.5511,-0.0271
+XGBoost,D,depth8_slow,Fold 4,validation,511.9736,697.9750,5.1519,243.6995
+XGBoost,A+,sprint3_original,Fold 1,training,434.4132,631.9893,3.6461,-0.2799
+XGBoost,A+,sprint3_original,Fold 1,validation,438.7535,647.7384,3.3778,-23.4695
+XGBoost,A+,sprint3_original,Fold 2,training,425.5618,621.1775,3.5230,-0.1075
+XGBoost,A+,sprint3_original,Fold 2,validation,551.3215,832.0142,4.6079,33.7514
+XGBoost,A+,sprint3_original,Fold 3,training,440.2122,643.9737,3.6434,-0.0179
+XGBoost,A+,sprint3_original,Fold 3,validation,747.3407,1145.8438,7.7859,263.7712
+XGBoost,A+,sprint3_original,Fold 4,training,469.6632,696.2145,4.0161,0.2433
+XGBoost,A+,sprint3_original,Fold 4,validation,666.6213,920.4925,6.6801,156.6016
+XGBoost,A+,depth2_reg20,Fold 1,training,488.2537,720.2177,4.1029,0.6339
+XGBoost,A+,depth2_reg20,Fold 1,validation,451.9471,660.2735,3.4715,-24.9590
+XGBoost,A+,depth2_reg20,Fold 2,training,476.3849,702.9554,3.9448,0.4070
+XGBoost,A+,depth2_reg20,Fold 2,validation,562.9910,848.2778,4.7361,52.6834
+XGBoost,A+,depth2_reg20,Fold 3,training,485.9176,720.9587,4.0269,0.4368
+XGBoost,A+,depth2_reg20,Fold 3,validation,743.7511,1152.1784,7.7624,254.9292
+XGBoost,A+,depth2_reg20,Fold 4,training,513.9482,770.2449,4.4069,0.3569
+XGBoost,A+,depth2_reg20,Fold 4,validation,654.0836,921.2715,6.5605,110.1317
+XGBoost,A+,depth2_slow,Fold 1,training,489.8055,722.6195,4.1149,1.1538
+XGBoost,A+,depth2_slow,Fold 1,validation,448.9379,656.8166,3.4469,-23.2144
+XGBoost,A+,depth2_slow,Fold 2,training,476.1846,704.2487,3.9439,0.8945
+XGBoost,A+,depth2_slow,Fold 2,validation,561.7403,845.5357,4.7226,48.8678
+XGBoost,A+,depth2_slow,Fold 3,training,487.5282,722.1669,4.0399,0.6775
+XGBoost,A+,depth2_slow,Fold 3,validation,739.7868,1146.1218,7.7223,245.6900
+XGBoost,A+,depth2_slow,Fold 4,training,514.9500,772.5237,4.4174,0.8085
+XGBoost,A+,depth2_slow,Fold 4,validation,651.2988,916.7873,6.5254,104.3474
+XGBoost,A+,depth2_strongreg,Fold 1,training,506.1778,748.7285,4.2546,0.1956
+XGBoost,A+,depth2_strongreg,Fold 1,validation,454.5287,663.9808,3.4841,-26.7176
+XGBoost,A+,depth2_strongreg,Fold 2,training,490.8696,727.7662,4.0670,0.5966
+XGBoost,A+,depth2_strongreg,Fold 2,validation,567.7714,857.9786,4.7919,70.8312
+XGBoost,A+,depth2_strongreg,Fold 3,training,499.4754,742.0841,4.1404,0.7232
+XGBoost,A+,depth2_strongreg,Fold 3,validation,745.1582,1161.8251,7.8167,257.5266
+XGBoost,A+,depth2_strongreg,Fold 4,training,527.8540,794.1446,4.5355,0.9722
+XGBoost,A+,depth2_strongreg,Fold 4,validation,657.3428,928.1178,6.6232,109.0522
+XGBoost,A+,depth3_reg30,Fold 1,training,460.9138,678.9279,3.8689,-0.1215
+XGBoost,A+,depth3_reg30,Fold 1,validation,442.2037,650.2439,3.3992,-19.0989
+XGBoost,A+,depth3_reg30,Fold 2,training,448.8523,662.8770,3.7156,-0.2360
+XGBoost,A+,depth3_reg30,Fold 2,validation,554.0350,838.7433,4.6443,49.6466
+XGBoost,A+,depth3_reg30,Fold 3,training,461.1167,680.9501,3.8194,0.3922
+XGBoost,A+,depth3_reg30,Fold 3,validation,745.5713,1153.6831,7.8092,266.6124
+XGBoost,A+,depth3_reg30,Fold 4,training,491.4769,735.7892,4.2096,0.4668
+XGBoost,A+,depth3_reg30,Fold 4,validation,657.1845,914.2638,6.6062,139.2753
+XGBoost,A+,depth2_short,Fold 1,training,501.2633,740.7420,4.2137,0.4898
+XGBoost,A+,depth2_short,Fold 1,validation,451.8160,661.0628,3.4629,-30.2897
+XGBoost,A+,depth2_short,Fold 2,training,487.2114,721.5330,4.0375,0.8511
+XGBoost,A+,depth2_short,Fold 2,validation,569.1940,862.2172,4.7983,66.3146
+XGBoost,A+,depth2_short,Fold 3,training,496.9266,738.4781,4.1175,0.5784
+XGBoost,A+,depth2_short,Fold 3,validation,741.5068,1152.7356,7.7819,258.1615
+XGBoost,A+,depth2_short,Fold 4,training,526.3359,789.3617,4.5219,0.4721
+XGBoost,A+,depth2_short,Fold 4,validation,653.3085,921.6855,6.5562,95.9691
+XGBoost,A+,depth3_sparse,Fold 1,training,442.3422,646.9401,3.7137,-0.3107
+XGBoost,A+,depth3_sparse,Fold 1,validation,441.1339,648.3844,3.3925,-21.7592
+XGBoost,A+,depth3_sparse,Fold 2,training,432.9830,635.0752,3.5859,0.0427
+XGBoost,A+,depth3_sparse,Fold 2,validation,550.7435,832.5579,4.6107,42.4783
+XGBoost,A+,depth3_sparse,Fold 3,training,446.5341,655.4690,3.6973,0.1669
+XGBoost,A+,depth3_sparse,Fold 3,validation,745.4646,1144.0062,7.7846,265.9447
+XGBoost,A+,depth3_sparse,Fold 4,training,475.3402,706.6322,4.0681,0.4819
+XGBoost,A+,depth3_sparse,Fold 4,validation,659.5405,913.0394,6.6189,140.3517
+XGBoost,A+,depth4_check,Fold 1,training,431.9147,631.2723,3.6295,0.2071
+XGBoost,A+,depth4_check,Fold 1,validation,439.9129,651.5279,3.3846,-15.1072
+XGBoost,A+,depth4_check,Fold 2,training,425.6234,622.7696,3.5241,0.8355
+XGBoost,A+,depth4_check,Fold 2,validation,551.1417,834.4809,4.6078,49.4260
+XGBoost,A+,depth4_check,Fold 3,training,434.6473,637.6038,3.5989,0.8283
+XGBoost,A+,depth4_check,Fold 3,validation,747.5390,1150.8558,7.8343,283.5346
+XGBoost,A+,depth4_check,Fold 4,training,464.6964,690.1159,3.9780,0.6832
+XGBoost,A+,depth4_check,Fold 4,validation,656.1199,907.6308,6.5964,145.4730
+XGBoost,A+,depth4_more,Fold 1,training,331.1225,466.4017,2.7808,0.0434
+XGBoost,A+,depth4_more,Fold 1,validation,432.4296,639.6420,3.3371,9.0826
+XGBoost,A+,depth4_more,Fold 2,training,336.4507,478.7569,2.7852,-0.1428
+XGBoost,A+,depth4_more,Fold 2,validation,540.7761,818.9924,4.5095,37.9506
+XGBoost,A+,depth4_more,Fold 3,training,351.3369,504.8131,2.9057,-0.1558
+XGBoost,A+,depth4_more,Fold 3,validation,761.0425,1160.8672,7.9329,290.2473
+XGBoost,A+,depth4_more,Fold 4,training,379.6420,549.5209,3.2369,0.2584
+XGBoost,A+,depth4_more,Fold 4,validation,668.2191,913.3446,6.7142,184.5374
+XGBoost,A+,depth5_slow,Fold 1,training,302.8065,426.1763,2.5402,0.3131
+XGBoost,A+,depth5_slow,Fold 1,validation,424.2224,631.8319,3.2743,10.6469
+XGBoost,A+,depth5_slow,Fold 2,training,310.8939,441.1453,2.5740,0.1644
+XGBoost,A+,depth5_slow,Fold 2,validation,541.1500,819.6091,4.5032,32.3874
+XGBoost,A+,depth5_slow,Fold 3,training,324.2410,463.6231,2.6796,-0.1480
+XGBoost,A+,depth5_slow,Fold 3,validation,756.8850,1171.7171,7.9176,282.9586
+XGBoost,A+,depth5_slow,Fold 4,training,348.3051,502.2856,2.9619,-0.1872
+XGBoost,A+,depth5_slow,Fold 4,validation,666.1354,915.6527,6.6803,158.0294
+XGBoost,A+,depth6_slow,Fold 1,training,323.0082,460.4865,2.7176,0.2848
+XGBoost,A+,depth6_slow,Fold 1,validation,425.6983,636.7947,3.2815,1.8405
+XGBoost,A+,depth6_slow,Fold 2,training,327.3373,468.6700,2.7135,0.2921
+XGBoost,A+,depth6_slow,Fold 2,validation,538.9757,816.6479,4.4983,54.9087
+XGBoost,A+,depth6_slow,Fold 3,training,336.3926,484.3866,2.7873,0.6051
+XGBoost,A+,depth6_slow,Fold 3,validation,753.0793,1152.5721,7.8835,289.6543
+XGBoost,A+,depth6_slow,Fold 4,training,360.6600,526.0119,3.0767,0.4637
+XGBoost,A+,depth6_slow,Fold 4,validation,656.5604,908.5409,6.5965,147.7467
+XGBoost,A+,depth8_slow,Fold 1,training,318.5150,454.1782,2.6820,-0.2593
+XGBoost,A+,depth8_slow,Fold 1,validation,419.0719,630.4207,3.2246,-2.6578
+XGBoost,A+,depth8_slow,Fold 2,training,317.5255,454.0431,2.6353,0.1568
+XGBoost,A+,depth8_slow,Fold 2,validation,539.8263,819.1164,4.5225,71.4165
+XGBoost,A+,depth8_slow,Fold 3,training,324.2083,467.9423,2.6897,0.3087
+XGBoost,A+,depth8_slow,Fold 3,validation,746.7939,1144.1593,7.8244,284.8912
+XGBoost,A+,depth8_slow,Fold 4,training,348.0528,507.8243,2.9753,0.5539
+XGBoost,A+,depth8_slow,Fold 4,validation,660.4952,912.2927,6.6496,154.7361
+XGBoost,B+,sprint3_original,Fold 1,training,417.9426,606.1244,3.5185,-0.3425
+XGBoost,B+,sprint3_original,Fold 1,validation,458.3618,674.4529,3.5135,-25.2897
+XGBoost,B+,sprint3_original,Fold 2,training,416.2581,608.5393,3.4485,-0.1487
+XGBoost,B+,sprint3_original,Fold 2,validation,562.4981,840.8732,4.6912,38.2066
+XGBoost,B+,sprint3_original,Fold 3,training,429.9367,627.6732,3.5592,0.0063
+XGBoost,B+,sprint3_original,Fold 3,validation,764.9104,1161.8102,7.9977,285.5682
+XGBoost,B+,sprint3_original,Fold 4,training,462.0327,682.4834,3.9533,0.1055
+XGBoost,B+,sprint3_original,Fold 4,validation,667.1432,911.9624,6.7174,209.7989
+XGBoost,B+,depth2_reg20,Fold 1,training,475.2817,699.8092,4.0010,0.3897
+XGBoost,B+,depth2_reg20,Fold 1,validation,467.2170,680.9060,3.5808,-20.4895
+XGBoost,B+,depth2_reg20,Fold 2,training,469.7701,693.5589,3.8963,0.3927
+XGBoost,B+,depth2_reg20,Fold 2,validation,571.1581,854.4664,4.7820,30.8353
+XGBoost,B+,depth2_reg20,Fold 3,training,480.1605,709.6623,3.9784,0.4309
+XGBoost,B+,depth2_reg20,Fold 3,validation,749.7293,1154.6987,7.8413,255.5429
+XGBoost,B+,depth2_reg20,Fold 4,training,510.4614,763.3815,4.3790,0.4446
+XGBoost,B+,depth2_reg20,Fold 4,validation,661.1609,923.0277,6.6598,167.0733
+XGBoost,B+,depth2_slow,Fold 1,training,475.4919,701.4585,4.0019,0.8933
+XGBoost,B+,depth2_slow,Fold 1,validation,469.8500,683.3076,3.5975,-22.5688
+XGBoost,B+,depth2_slow,Fold 2,training,467.1909,690.9812,3.8737,0.8105
+XGBoost,B+,depth2_slow,Fold 2,validation,570.8905,852.5811,4.7777,28.6485
+XGBoost,B+,depth2_slow,Fold 3,training,480.7433,710.0507,3.9837,0.5965
+XGBoost,B+,depth2_slow,Fold 3,validation,749.4331,1152.0561,7.8308,245.0081
+XGBoost,B+,depth2_slow,Fold 4,training,509.7361,762.5237,4.3732,0.6697
+XGBoost,B+,depth2_slow,Fold 4,validation,660.3425,921.5835,6.6570,173.2358
+XGBoost,B+,depth2_strongreg,Fold 1,training,494.3932,732.9166,4.1625,0.5634
+XGBoost,B+,depth2_strongreg,Fold 1,validation,468.3082,683.5984,3.5783,-38.0279
+XGBoost,B+,depth2_strongreg,Fold 2,training,484.9494,718.5848,4.0205,0.5803
+XGBoost,B+,depth2_strongreg,Fold 2,validation,578.0628,869.7163,4.8673,61.4690
+XGBoost,B+,depth2_strongreg,Fold 3,training,495.8994,735.3265,4.1103,0.8077
+XGBoost,B+,depth2_strongreg,Fold 3,validation,757.3366,1168.4230,7.9548,262.5956
+XGBoost,B+,depth2_strongreg,Fold 4,training,523.7514,787.7087,4.5009,0.9225
+XGBoost,B+,depth2_strongreg,Fold 4,validation,662.6320,932.2252,6.7189,170.0832
+XGBoost,B+,depth3_reg30,Fold 1,training,446.6122,657.4380,3.7619,-0.0852
+XGBoost,B+,depth3_reg30,Fold 1,validation,464.8569,680.4237,3.5603,-30.6744
+XGBoost,B+,depth3_reg30,Fold 2,training,442.5254,653.1531,3.6680,-0.2632
+XGBoost,B+,depth3_reg30,Fold 2,validation,565.6069,851.8885,4.7327,53.0681
+XGBoost,B+,depth3_reg30,Fold 3,training,454.7273,671.1883,3.7682,0.5631
+XGBoost,B+,depth3_reg30,Fold 3,validation,760.6116,1161.8666,8.0013,298.1676
+XGBoost,B+,depth3_reg30,Fold 4,training,485.5195,726.4826,4.1602,0.2503
+XGBoost,B+,depth3_reg30,Fold 4,validation,674.8226,929.3370,6.8185,203.1365
+XGBoost,B+,depth2_short,Fold 1,training,489.6289,724.2336,4.1234,0.8023
+XGBoost,B+,depth2_short,Fold 1,validation,472.8471,687.5593,3.6110,-38.3111
+XGBoost,B+,depth2_short,Fold 2,training,480.2280,711.2386,3.9832,0.8674
+XGBoost,B+,depth2_short,Fold 2,validation,575.3725,865.8981,4.8348,54.0011
+XGBoost,B+,depth2_short,Fold 3,training,492.3293,729.1751,4.0801,0.8266
+XGBoost,B+,depth2_short,Fold 3,validation,751.0159,1160.1379,7.8897,256.4123
+XGBoost,B+,depth2_short,Fold 4,training,520.7773,781.0083,4.4726,0.5278
+XGBoost,B+,depth2_short,Fold 4,validation,655.7520,923.5325,6.6199,155.1842
+XGBoost,B+,depth3_sparse,Fold 1,training,427.9886,623.7626,3.6074,-0.1975
+XGBoost,B+,depth3_sparse,Fold 1,validation,465.2927,678.7431,3.5673,-19.4495
+XGBoost,B+,depth3_sparse,Fold 2,training,425.7281,624.1008,3.5314,0.1537
+XGBoost,B+,depth3_sparse,Fold 2,validation,560.0909,840.3895,4.6773,37.9849
+XGBoost,B+,depth3_sparse,Fold 3,training,437.7003,642.6919,3.6273,0.4189
+XGBoost,B+,depth3_sparse,Fold 3,validation,745.7558,1142.9251,7.8089,267.9147
+XGBoost,B+,depth3_sparse,Fold 4,training,468.9959,697.5065,4.0143,0.5403
+XGBoost,B+,depth3_sparse,Fold 4,validation,671.8000,922.3027,6.7875,207.4176
+XGBoost,B+,depth4_check,Fold 1,training,417.7466,608.9756,3.5214,0.1987
+XGBoost,B+,depth4_check,Fold 1,validation,467.8210,684.2500,3.5861,-28.4085
+XGBoost,B+,depth4_check,Fold 2,training,414.8104,606.3194,3.4396,0.3305
+XGBoost,B+,depth4_check,Fold 2,validation,566.1344,846.1331,4.7193,54.0889
+XGBoost,B+,depth4_check,Fold 3,training,429.0182,629.3062,3.5517,0.7738
+XGBoost,B+,depth4_check,Fold 3,validation,759.1444,1156.0142,7.9682,291.7136
+XGBoost,B+,depth4_check,Fold 4,training,460.1217,682.6403,3.9380,0.2963
+XGBoost,B+,depth4_check,Fold 4,validation,671.6216,923.6490,6.7888,210.2454
+XGBoost,B+,depth4_more,Fold 1,training,321.4988,445.5748,2.7028,-0.5067
+XGBoost,B+,depth4_more,Fold 1,validation,466.3933,680.2882,3.5795,-1.5700
+XGBoost,B+,depth4_more,Fold 2,training,328.3505,462.4066,2.7203,-0.1250
+XGBoost,B+,depth4_more,Fold 2,validation,567.1350,833.5834,4.7089,43.8197
+XGBoost,B+,depth4_more,Fold 3,training,344.8547,490.7189,2.8555,-0.1193
+XGBoost,B+,depth4_more,Fold 3,validation,781.4195,1181.5020,8.1552,289.9202
+XGBoost,B+,depth4_more,Fold 4,training,370.7924,531.9147,3.1570,-0.1042
+XGBoost,B+,depth4_more,Fold 4,validation,673.3956,911.0203,6.8052,247.9084
+XGBoost,B+,depth5_slow,Fold 1,training,292.2994,405.5946,2.4581,0.1515
+XGBoost,B+,depth5_slow,Fold 1,validation,458.3280,670.7885,3.5108,-10.5804
+XGBoost,B+,depth5_slow,Fold 2,training,299.8266,422.7686,2.4867,0.1545
+XGBoost,B+,depth5_slow,Fold 2,validation,567.6272,842.0631,4.7064,35.9730
+XGBoost,B+,depth5_slow,Fold 3,training,315.9971,449.5509,2.6154,-0.1110
+XGBoost,B+,depth5_slow,Fold 3,validation,770.5952,1176.7324,8.0570,292.2873
+XGBoost,B+,depth5_slow,Fold 4,training,340.8442,489.6499,2.9017,-0.2332
+XGBoost,B+,depth5_slow,Fold 4,validation,676.4059,917.1805,6.8334,241.2154
+XGBoost,B+,depth6_slow,Fold 1,training,308.4387,433.5519,2.5989,0.0643
+XGBoost,B+,depth6_slow,Fold 1,validation,455.3898,668.2685,3.4923,-9.6049
+XGBoost,B+,depth6_slow,Fold 2,training,310.9389,442.4239,2.5833,0.2022
+XGBoost,B+,depth6_slow,Fold 2,validation,560.4939,840.8255,4.6724,56.3052
+XGBoost,B+,depth6_slow,Fold 3,training,322.9576,462.3359,2.6758,0.3841
+XGBoost,B+,depth6_slow,Fold 3,validation,763.6811,1164.4917,7.9914,286.5858
+XGBoost,B+,depth6_slow,Fold 4,training,347.9449,503.6544,2.9651,0.1973
+XGBoost,B+,depth6_slow,Fold 4,validation,671.3481,913.8619,6.7848,231.1724
+XGBoost,B+,depth8_slow,Fold 1,training,301.7917,425.6543,2.5457,-0.2595
+XGBoost,B+,depth8_slow,Fold 1,validation,447.9982,663.2867,3.4366,-14.9113
+XGBoost,B+,depth8_slow,Fold 2,training,300.1295,426.6521,2.4947,-0.1169
+XGBoost,B+,depth8_slow,Fold 2,validation,554.0325,835.2225,4.6339,67.1439
+XGBoost,B+,depth8_slow,Fold 3,training,308.0932,441.5156,2.5579,0.4525
+XGBoost,B+,depth8_slow,Fold 3,validation,753.1770,1148.0512,7.8876,278.2199
+XGBoost,B+,depth8_slow,Fold 4,training,331.3449,479.4954,2.8316,0.2125
+XGBoost,B+,depth8_slow,Fold 4,validation,669.4438,914.6938,6.7884,238.1029
+XGBoost,C+,sprint3_original,Fold 1,training,419.6232,613.0301,3.5147,-0.2674
+XGBoost,C+,sprint3_original,Fold 1,validation,428.0526,644.8356,3.2994,-5.9412
+XGBoost,C+,sprint3_original,Fold 2,training,413.1044,607.7234,3.4155,-0.3863
+XGBoost,C+,sprint3_original,Fold 2,validation,538.7116,814.5964,4.5032,10.0134
+XGBoost,C+,sprint3_original,Fold 3,training,425.8601,629.6483,3.5192,0.0503
+XGBoost,C+,sprint3_original,Fold 3,validation,731.1354,1117.3338,7.6107,246.1776
+XGBoost,C+,sprint3_original,Fold 4,training,456.4817,678.4719,3.9016,0.1986
+XGBoost,C+,sprint3_original,Fold 4,validation,655.1375,899.7128,6.5087,108.9750
+XGBoost,C+,depth2_reg20,Fold 1,training,478.0907,707.0967,4.0145,0.4500
+XGBoost,C+,depth2_reg20,Fold 1,validation,442.9366,656.6348,3.4055,-15.4916
+XGBoost,C+,depth2_reg20,Fold 2,training,466.2835,692.2507,3.8605,0.4948
+XGBoost,C+,depth2_reg20,Fold 2,validation,543.5890,820.3838,4.5538,22.2844
+XGBoost,C+,depth2_reg20,Fold 3,training,473.9136,706.1140,3.9203,0.3911
+XGBoost,C+,depth2_reg20,Fold 3,validation,732.8807,1127.4096,7.6502,229.2004
+XGBoost,C+,depth2_reg20,Fold 4,training,505.3474,758.2676,4.3346,0.1940
+XGBoost,C+,depth2_reg20,Fold 4,validation,653.8091,917.3489,6.5427,89.2275
+XGBoost,C+,depth2_slow,Fold 1,training,479.4761,708.4776,4.0255,1.1754
+XGBoost,C+,depth2_slow,Fold 1,validation,442.3000,654.2927,3.4012,-10.7166
+XGBoost,C+,depth2_slow,Fold 2,training,465.9863,691.5888,3.8579,0.9464
+XGBoost,C+,depth2_slow,Fold 2,validation,547.6220,825.6078,4.5977,30.7616
+XGBoost,C+,depth2_slow,Fold 3,training,474.2445,707.6547,3.9251,0.6128
+XGBoost,C+,depth2_slow,Fold 3,validation,729.0727,1123.6700,7.6192,232.5315
+XGBoost,C+,depth2_slow,Fold 4,training,505.4031,758.9880,4.3342,0.7174
+XGBoost,C+,depth2_slow,Fold 4,validation,651.9966,913.1435,6.5138,84.9283
+XGBoost,C+,depth2_strongreg,Fold 1,training,499.1980,740.4985,4.1913,0.4871
+XGBoost,C+,depth2_strongreg,Fold 1,validation,447.5786,661.1685,3.4309,-23.2760
+XGBoost,C+,depth2_strongreg,Fold 2,training,484.8976,720.9522,4.0155,0.5137
+XGBoost,C+,depth2_strongreg,Fold 2,validation,561.7353,853.2836,4.7523,68.7780
+XGBoost,C+,depth2_strongreg,Fold 3,training,491.7506,733.2238,4.0754,0.5310
+XGBoost,C+,depth2_strongreg,Fold 3,validation,740.2163,1146.5973,7.7685,237.1363
+XGBoost,C+,depth2_strongreg,Fold 4,training,520.7944,785.0727,4.4764,0.9159
+XGBoost,C+,depth2_strongreg,Fold 4,validation,655.0892,925.8106,6.5938,86.8202
+XGBoost,C+,depth3_reg30,Fold 1,training,450.1699,665.2918,3.7751,-0.0181
+XGBoost,C+,depth3_reg30,Fold 1,validation,434.9244,648.8468,3.3472,-14.9433
+XGBoost,C+,depth3_reg30,Fold 2,training,439.8625,653.0739,3.6372,0.1567
+XGBoost,C+,depth3_reg30,Fold 2,validation,540.8353,823.6295,4.5432,39.8343
+XGBoost,C+,depth3_reg30,Fold 3,training,450.3270,670.9050,3.7253,0.2967
+XGBoost,C+,depth3_reg30,Fold 3,validation,723.6516,1113.5894,7.5314,219.1091
+XGBoost,C+,depth3_reg30,Fold 4,training,481.6775,721.3989,4.1251,0.4772
+XGBoost,C+,depth3_reg30,Fold 4,validation,658.1803,910.1717,6.5941,119.4986
+XGBoost,C+,depth2_short,Fold 1,training,492.5415,730.3007,4.1371,0.7336
+XGBoost,C+,depth2_short,Fold 1,validation,444.5126,655.4757,3.4110,-22.5595
+XGBoost,C+,depth2_short,Fold 2,training,478.8056,713.5579,3.9661,0.8933
+XGBoost,C+,depth2_short,Fold 2,validation,558.6608,845.9580,4.7164,54.9141
+XGBoost,C+,depth2_short,Fold 3,training,488.3628,727.4219,4.0468,0.6922
+XGBoost,C+,depth2_short,Fold 3,validation,740.2321,1145.8117,7.7745,256.5322
+XGBoost,C+,depth2_short,Fold 4,training,517.1243,778.0652,4.4429,0.6024
+XGBoost,C+,depth2_short,Fold 4,validation,656.4760,927.2348,6.5903,83.7054
+XGBoost,C+,depth3_sparse,Fold 1,training,430.1949,630.7845,3.6071,-0.1531
+XGBoost,C+,depth3_sparse,Fold 1,validation,426.9940,639.4761,3.2879,-14.6336
+XGBoost,C+,depth3_sparse,Fold 2,training,423.3120,625.6234,3.5005,-0.0891
+XGBoost,C+,depth3_sparse,Fold 2,validation,534.3913,811.1272,4.4740,21.8237
+XGBoost,C+,depth3_sparse,Fold 3,training,432.5051,642.7160,3.5764,0.3125
+XGBoost,C+,depth3_sparse,Fold 3,validation,728.5956,1110.2161,7.5589,219.5827
+XGBoost,C+,depth3_sparse,Fold 4,training,464.8643,693.1581,3.9786,0.3252
+XGBoost,C+,depth3_sparse,Fold 4,validation,652.4168,898.0774,6.5050,115.1287
+XGBoost,C+,depth4_check,Fold 1,training,415.7116,611.1070,3.4855,-0.0919
+XGBoost,C+,depth4_check,Fold 1,validation,431.9816,646.3700,3.3286,-10.8442
+XGBoost,C+,depth4_check,Fold 2,training,411.8231,609.3857,3.4074,0.4900
+XGBoost,C+,depth4_check,Fold 2,validation,540.2758,827.7044,4.5448,52.4837
+XGBoost,C+,depth4_check,Fold 3,training,422.8327,626.9440,3.4983,0.8985
+XGBoost,C+,depth4_check,Fold 3,validation,727.6971,1115.3651,7.5936,250.8866
+XGBoost,C+,depth4_check,Fold 4,training,455.2337,679.3465,3.8982,0.6750
+XGBoost,C+,depth4_check,Fold 4,validation,647.3429,892.1593,6.4747,117.8700
+XGBoost,C+,depth4_more,Fold 1,training,314.3557,445.5885,2.6261,-0.2961
+XGBoost,C+,depth4_more,Fold 1,validation,410.7787,624.0695,3.1705,1.0860
+XGBoost,C+,depth4_more,Fold 2,training,320.3131,459.9737,2.6430,-0.2345
+XGBoost,C+,depth4_more,Fold 2,validation,528.2584,797.7686,4.4001,-8.9236
+XGBoost,C+,depth4_more,Fold 3,training,336.5024,486.9159,2.7755,-0.2152
+XGBoost,C+,depth4_more,Fold 3,validation,743.5918,1108.5950,7.6245,178.6059
+XGBoost,C+,depth4_more,Fold 4,training,366.9058,534.7485,3.1179,-0.1291
+XGBoost,C+,depth4_more,Fold 4,validation,650.9511,879.1637,6.4992,149.3655
+XGBoost,C+,depth5_slow,Fold 1,training,286.1659,405.0740,2.3900,-0.0207
+XGBoost,C+,depth5_slow,Fold 1,validation,406.4752,616.2052,3.1330,8.5836
+XGBoost,C+,depth5_slow,Fold 2,training,293.0492,420.4191,2.4162,0.0578
+XGBoost,C+,depth5_slow,Fold 2,validation,530.0727,807.1908,4.4290,18.1964
+XGBoost,C+,depth5_slow,Fold 3,training,307.9094,445.7128,2.5371,-0.2361
+XGBoost,C+,depth5_slow,Fold 3,validation,734.0273,1115.0691,7.5867,212.0330
+XGBoost,C+,depth5_slow,Fold 4,training,333.9005,486.1609,2.8325,-0.0785
+XGBoost,C+,depth5_slow,Fold 4,validation,649.6858,886.9517,6.4854,128.3654
+XGBoost,C+,depth6_slow,Fold 1,training,304.7964,436.5969,2.5501,-0.1135
+XGBoost,C+,depth6_slow,Fold 1,validation,409.2322,622.8154,3.1520,5.9821
+XGBoost,C+,depth6_slow,Fold 2,training,307.7413,445.3036,2.5411,0.1217
+XGBoost,C+,depth6_slow,Fold 2,validation,530.7758,810.1847,4.4570,34.8644
+XGBoost,C+,depth6_slow,Fold 3,training,317.2491,463.3331,2.6182,0.1324
+XGBoost,C+,depth6_slow,Fold 3,validation,736.3411,1116.7385,7.6359,219.6375
+XGBoost,C+,depth6_slow,Fold 4,training,341.1444,501.9851,2.8997,-0.1196
+XGBoost,C+,depth6_slow,Fold 4,validation,642.9629,881.8092,6.4122,109.3363
+XGBoost,C+,depth8_slow,Fold 1,training,295.2018,423.3179,2.4741,-0.2917
+XGBoost,C+,depth8_slow,Fold 1,validation,408.5818,619.1934,3.1427,-5.5567
+XGBoost,C+,depth8_slow,Fold 2,training,294.5965,426.3937,2.4359,-0.2515
+XGBoost,C+,depth8_slow,Fold 2,validation,527.9558,811.4413,4.4631,69.0617
+XGBoost,C+,depth8_slow,Fold 3,training,301.8215,440.5837,2.4958,0.1450
+XGBoost,C+,depth8_slow,Fold 3,validation,732.8556,1106.8456,7.6146,227.1449
+XGBoost,C+,depth8_slow,Fold 4,training,324.7017,477.0043,2.7688,0.0084
+XGBoost,C+,depth8_slow,Fold 4,validation,638.7709,877.1104,6.3720,101.1323
+XGBoost,D+,sprint3_original,Fold 1,training,351.1314,511.9878,2.9255,-0.3290
+XGBoost,D+,sprint3_original,Fold 1,validation,362.9034,522.8767,2.7858,26.4870
+XGBoost,D+,sprint3_original,Fold 2,training,347.5969,504.4091,2.8562,-0.3083
+XGBoost,D+,sprint3_original,Fold 2,validation,426.7858,616.1782,3.5507,23.6309
+XGBoost,D+,sprint3_original,Fold 3,training,350.2051,507.4263,2.8755,-0.1638
+XGBoost,D+,sprint3_original,Fold 3,validation,617.4411,893.2658,6.3754,264.8475
+XGBoost,D+,sprint3_original,Fold 4,training,377.9642,552.1642,3.2118,0.2637
+XGBoost,D+,sprint3_original,Fold 4,validation,538.6866,727.6905,5.3970,197.8937
+XGBoost,D+,depth2_reg20,Fold 1,training,421.6493,611.6229,3.5170,-0.1004
+XGBoost,D+,depth2_reg20,Fold 1,validation,395.4628,570.4212,3.0251,22.8984
+XGBoost,D+,depth2_reg20,Fold 2,training,414.6557,601.4290,3.4125,-0.1335
+XGBoost,D+,depth2_reg20,Fold 2,validation,460.7970,668.2660,3.8164,20.7109
+XGBoost,D+,depth2_reg20,Fold 3,training,414.3047,599.9761,3.4084,0.0974
+XGBoost,D+,depth2_reg20,Fold 3,validation,650.8682,944.7094,6.7327,249.3442
+XGBoost,D+,depth2_reg20,Fold 4,training,437.9440,642.3157,3.7287,0.1363
+XGBoost,D+,depth2_reg20,Fold 4,validation,554.3629,751.2289,5.5724,166.8087
+XGBoost,D+,depth2_slow,Fold 1,training,425.1487,615.7301,3.5474,0.6160
+XGBoost,D+,depth2_slow,Fold 1,validation,399.6880,572.3311,3.0555,17.4610
+XGBoost,D+,depth2_slow,Fold 2,training,414.6184,601.2264,3.4115,0.6550
+XGBoost,D+,depth2_slow,Fold 2,validation,463.6551,670.9134,3.8420,23.2255
+XGBoost,D+,depth2_slow,Fold 3,training,414.4903,599.7320,3.4100,0.5285
+XGBoost,D+,depth2_slow,Fold 3,validation,652.3648,943.3001,6.7458,254.6503
+XGBoost,D+,depth2_slow,Fold 4,training,438.2883,643.0352,3.7341,0.5802
+XGBoost,D+,depth2_slow,Fold 4,validation,554.7751,750.1550,5.5753,162.2541
+XGBoost,D+,depth2_strongreg,Fold 1,training,448.9371,647.6890,3.7511,0.1100
+XGBoost,D+,depth2_strongreg,Fold 1,validation,411.0218,587.1705,3.1457,17.0571
+XGBoost,D+,depth2_strongreg,Fold 2,training,439.0532,633.9120,3.6164,0.7166
+XGBoost,D+,depth2_strongreg,Fold 2,validation,479.3252,696.4348,3.9985,51.7669
+XGBoost,D+,depth2_strongreg,Fold 3,training,436.5209,630.3482,3.5914,0.5319
+XGBoost,D+,depth2_strongreg,Fold 3,validation,680.7603,985.3686,7.0802,266.4855
+XGBoost,D+,depth2_strongreg,Fold 4,training,459.9031,673.4880,3.9219,0.5927
+XGBoost,D+,depth2_strongreg,Fold 4,validation,577.1553,782.0439,5.8052,152.4429
+XGBoost,D+,depth3_reg30,Fold 1,training,384.4754,562.0771,3.2032,-0.9504
+XGBoost,D+,depth3_reg30,Fold 1,validation,374.2348,539.5346,2.8643,26.7345
+XGBoost,D+,depth3_reg30,Fold 2,training,377.4934,551.4082,3.1009,-0.2923
+XGBoost,D+,depth3_reg30,Fold 2,validation,439.8743,637.8938,3.6588,28.3914
+XGBoost,D+,depth3_reg30,Fold 3,training,378.8495,550.7292,3.1099,0.1664
+XGBoost,D+,depth3_reg30,Fold 3,validation,627.9124,914.2441,6.4899,249.6982
+XGBoost,D+,depth3_reg30,Fold 4,training,405.4516,595.4339,3.4500,0.3876
+XGBoost,D+,depth3_reg30,Fold 4,validation,551.0644,744.7900,5.5304,185.9955
+XGBoost,D+,depth2_short,Fold 1,training,441.4479,637.9579,3.6871,0.3655
+XGBoost,D+,depth2_short,Fold 1,validation,402.5114,577.3202,3.0802,15.6717
+XGBoost,D+,depth2_short,Fold 2,training,432.4023,625.2767,3.5596,0.6151
+XGBoost,D+,depth2_short,Fold 2,validation,477.5645,690.9104,3.9733,38.7950
+XGBoost,D+,depth2_short,Fold 3,training,431.2702,622.6622,3.5479,0.4935
+XGBoost,D+,depth2_short,Fold 3,validation,674.1859,977.5534,6.9956,258.4397
+XGBoost,D+,depth2_short,Fold 4,training,455.6822,665.8779,3.8826,0.1945
+XGBoost,D+,depth2_short,Fold 4,validation,572.4705,774.1153,5.7642,160.1324
+XGBoost,D+,depth3_sparse,Fold 1,training,360.3562,528.0919,3.0049,-0.4577
+XGBoost,D+,depth3_sparse,Fold 1,validation,364.2910,524.9271,2.7923,32.1556
+XGBoost,D+,depth3_sparse,Fold 2,training,355.9006,519.4075,2.9252,-0.2871
+XGBoost,D+,depth3_sparse,Fold 2,validation,429.9340,622.7073,3.5734,15.5922
+XGBoost,D+,depth3_sparse,Fold 3,training,360.3002,522.2285,2.9580,-0.1907
+XGBoost,D+,depth3_sparse,Fold 3,validation,618.5599,893.4083,6.3654,246.6793
+XGBoost,D+,depth3_sparse,Fold 4,training,384.1648,565.0868,3.2666,0.0471
+XGBoost,D+,depth3_sparse,Fold 4,validation,537.7408,728.6331,5.3953,178.6133
+XGBoost,D+,depth4_check,Fold 1,training,354.7151,516.0376,2.9529,-0.1445
+XGBoost,D+,depth4_check,Fold 1,validation,372.9351,540.8558,2.8630,29.5375
+XGBoost,D+,depth4_check,Fold 2,training,350.1274,508.2595,2.8775,0.4965
+XGBoost,D+,depth4_check,Fold 2,validation,429.7778,625.3990,3.5785,23.0470
+XGBoost,D+,depth4_check,Fold 3,training,353.2436,510.6665,2.9001,0.4722
+XGBoost,D+,depth4_check,Fold 3,validation,621.5480,907.1858,6.4375,263.1553
+XGBoost,D+,depth4_check,Fold 4,training,375.8818,550.5802,3.1956,0.4272
+XGBoost,D+,depth4_check,Fold 4,validation,552.6588,740.8063,5.5523,212.9097
+XGBoost,D+,depth4_more,Fold 1,training,248.3147,353.6875,2.0702,-0.3589
+XGBoost,D+,depth4_more,Fold 1,validation,335.4509,489.3319,2.5889,53.4766
+XGBoost,D+,depth4_more,Fold 2,training,252.9318,359.7837,2.0789,-0.1422
+XGBoost,D+,depth4_more,Fold 2,validation,392.8461,568.9860,3.2739,-0.9950
+XGBoost,D+,depth4_more,Fold 3,training,260.0052,372.6050,2.1338,-0.2181
+XGBoost,D+,depth4_more,Fold 3,validation,575.7724,841.3072,5.9328,236.7966
+XGBoost,D+,depth4_more,Fold 4,training,284.4245,411.8595,2.4108,-0.0446
+XGBoost,D+,depth4_more,Fold 4,validation,532.0530,717.3679,5.3276,238.5372
+XGBoost,D+,depth5_slow,Fold 1,training,221.3249,315.8514,1.8443,-0.2950
+XGBoost,D+,depth5_slow,Fold 1,validation,336.5997,495.0154,2.5930,43.6334
+XGBoost,D+,depth5_slow,Fold 2,training,227.8583,325.1289,1.8693,-0.2267
+XGBoost,D+,depth5_slow,Fold 2,validation,393.9427,569.9680,3.2845,-0.5766
+XGBoost,D+,depth5_slow,Fold 3,training,236.0255,337.1708,1.9336,-0.3766
+XGBoost,D+,depth5_slow,Fold 3,validation,571.9204,851.8603,5.9380,235.5949
+XGBoost,D+,depth5_slow,Fold 4,training,260.5063,377.4823,2.2042,-0.2895
+XGBoost,D+,depth5_slow,Fold 4,validation,530.7375,713.7893,5.3047,244.2262
+XGBoost,D+,depth6_slow,Fold 1,training,240.9359,348.1464,2.0088,-0.0046
+XGBoost,D+,depth6_slow,Fold 1,validation,346.6740,507.0759,2.6695,40.1775
+XGBoost,D+,depth6_slow,Fold 2,training,242.8235,347.8576,1.9942,0.1016
+XGBoost,D+,depth6_slow,Fold 2,validation,393.9457,576.7304,3.2980,17.0228
+XGBoost,D+,depth6_slow,Fold 3,training,246.0205,354.5828,2.0175,0.2028
+XGBoost,D+,depth6_slow,Fold 3,validation,586.8451,870.3869,6.1349,275.7593
+XGBoost,D+,depth6_slow,Fold 4,training,268.9724,392.2835,2.2821,0.0357
+XGBoost,D+,depth6_slow,Fold 4,validation,536.0914,722.4400,5.3838,246.4747
+XGBoost,D+,depth8_slow,Fold 1,training,232.2185,337.2446,1.9421,-0.0714
+XGBoost,D+,depth8_slow,Fold 1,validation,337.4598,496.4875,2.5964,33.8661
+XGBoost,D+,depth8_slow,Fold 2,training,228.9435,330.3408,1.8867,-0.2265
+XGBoost,D+,depth8_slow,Fold 2,validation,389.8055,572.2146,3.2823,34.2133
+XGBoost,D+,depth8_slow,Fold 3,training,229.5992,332.6398,1.8875,0.1996
+XGBoost,D+,depth8_slow,Fold 3,validation,581.8371,868.4802,6.0984,273.4311
+XGBoost,D+,depth8_slow,Fold 4,training,252.6324,369.5068,2.1504,0.0622
+XGBoost,D+,depth8_slow,Fold 4,validation,523.3792,706.0712,5.2641,237.5150
+Random Forest,A,leaf5_feat33,Fold 1,training,351.0742,523.1851,2.9412,-0.7511
+Random Forest,A,leaf5_feat33,Fold 1,validation,428.5201,650.8365,3.2967,-9.8940
+Random Forest,A,leaf5_feat33,Fold 2,training,343.9915,514.0402,2.8419,-0.3531
+Random Forest,A,leaf5_feat33,Fold 2,validation,579.7183,878.6993,4.9554,113.4385
+Random Forest,A,leaf5_feat33,Fold 3,training,351.3747,529.6450,2.9114,0.2383
+Random Forest,A,leaf5_feat33,Fold 3,validation,760.2798,1148.1301,7.9956,309.4080
+Random Forest,A,leaf5_feat33,Fold 4,training,369.9848,565.1014,3.1827,-0.0533
+Random Forest,A,leaf5_feat33,Fold 4,validation,646.9895,906.3254,6.5841,186.4610
+Random Forest,A,leaf20_feat33,Fold 1,training,472.1949,701.6424,3.9571,-0.2762
+Random Forest,A,leaf20_feat33,Fold 1,validation,446.1437,662.3050,3.4192,-40.4091
+Random Forest,A,leaf20_feat33,Fold 2,training,455.8132,679.5666,3.7712,-0.6132
+Random Forest,A,leaf20_feat33,Fold 2,validation,588.3847,889.5500,5.0457,140.1011
+Random Forest,A,leaf20_feat33,Fold 3,training,461.5452,692.3792,3.8284,-0.4877
+Random Forest,A,leaf20_feat33,Fold 3,validation,765.8560,1166.4449,8.0856,325.8160
+Random Forest,A,leaf20_feat33,Fold 4,training,483.9380,734.4436,4.1739,-0.3912
+Random Forest,A,leaf20_feat33,Fold 4,validation,650.4211,914.0004,6.6299,164.4931
+Random Forest,A,leaf5_feat60,Fold 1,training,327.3630,494.2475,2.7392,-0.5656
+Random Forest,A,leaf5_feat60,Fold 1,validation,443.0814,678.5697,3.4078,-7.8077
+Random Forest,A,leaf5_feat60,Fold 2,training,322.7394,488.0320,2.6642,-0.4047
+Random Forest,A,leaf5_feat60,Fold 2,validation,591.3463,897.5662,5.0340,102.3876
+Random Forest,A,leaf5_feat60,Fold 3,training,330.2093,502.5999,2.7332,-0.7743
+Random Forest,A,leaf5_feat60,Fold 3,validation,759.5740,1149.1750,7.9345,274.1271
+Random Forest,A,leaf5_feat60,Fold 4,training,347.8481,535.8374,2.9865,-0.0259
+Random Forest,A,leaf5_feat60,Fold 4,validation,648.5131,915.5647,6.5506,153.0839
+Random Forest,A,leaf20_feat60,Fold 1,training,465.9723,695.4513,3.9010,-0.5236
+Random Forest,A,leaf20_feat60,Fold 1,validation,459.4023,686.1274,3.5203,-37.8360
+Random Forest,A,leaf20_feat60,Fold 2,training,451.0633,675.1829,3.7276,-0.6978
+Random Forest,A,leaf20_feat60,Fold 2,validation,597.9731,901.5671,5.1053,136.6194
+Random Forest,A,leaf20_feat60,Fold 3,training,457.5370,688.8912,3.7915,-0.5024
+Random Forest,A,leaf20_feat60,Fold 3,validation,750.3414,1152.6310,7.8553,275.2378
+Random Forest,A,leaf20_feat60,Fold 4,training,480.6279,729.6462,4.1370,-0.4007
+Random Forest,A,leaf20_feat60,Fold 4,validation,647.0351,911.4612,6.5383,128.1198
+Random Forest,A,leaf50_feat60,Fold 1,training,520.5672,773.5466,4.3516,-1.0980
+Random Forest,A,leaf50_feat60,Fold 1,validation,478.8101,706.2078,3.6541,-62.9042
+Random Forest,A,leaf50_feat60,Fold 2,training,501.2766,747.8652,4.1401,-0.3003
+Random Forest,A,leaf50_feat60,Fold 2,validation,611.2720,919.3708,5.2227,161.4480
+Random Forest,A,leaf50_feat60,Fold 3,training,505.7036,759.5215,4.1905,-0.5158
+Random Forest,A,leaf50_feat60,Fold 3,validation,763.5919,1177.0008,8.0175,293.1857
+Random Forest,A,leaf50_feat60,Fold 4,training,530.0203,802.3113,4.5624,-0.2762
+Random Forest,A,leaf50_feat60,Fold 4,validation,654.3908,921.3223,6.6347,123.5144
+Random Forest,A,depth12_leaf10_feat50,Fold 1,training,423.6199,626.3573,3.5495,-0.5683
+Random Forest,A,depth12_leaf10_feat50,Fold 1,validation,449.0506,675.6899,3.4518,-25.4306
+Random Forest,A,depth12_leaf10_feat50,Fold 2,training,414.6626,613.8714,3.4276,-0.5768
+Random Forest,A,depth12_leaf10_feat50,Fold 2,validation,592.6682,893.3100,5.0599,119.6459
+Random Forest,A,depth12_leaf10_feat50,Fold 3,training,425.2167,632.3401,3.5223,-0.7972
+Random Forest,A,depth12_leaf10_feat50,Fold 3,validation,754.1756,1147.9655,7.8946,280.6372
+Random Forest,A,depth12_leaf10_feat50,Fold 4,training,450.3746,675.8811,3.8712,-0.4250
+Random Forest,A,depth12_leaf10_feat50,Fold 4,validation,646.3424,908.7372,6.5351,138.8920
+Random Forest,B,leaf5_feat33,Fold 1,training,284.8079,424.4466,2.3922,-1.3557
+Random Forest,B,leaf5_feat33,Fold 1,validation,457.9648,678.0081,3.5036,-32.4632
+Random Forest,B,leaf5_feat33,Fold 2,training,282.5229,421.5447,2.3375,-0.7433
+Random Forest,B,leaf5_feat33,Fold 2,validation,600.4907,913.1060,5.1115,107.1679
+Random Forest,B,leaf5_feat33,Fold 3,training,292.4217,441.2653,2.4214,-1.0354
+Random Forest,B,leaf5_feat33,Fold 3,validation,758.6464,1147.0866,7.9642,281.0599
+Random Forest,B,leaf5_feat33,Fold 4,training,304.2284,465.0055,2.6057,-1.1453
+Random Forest,B,leaf5_feat33,Fold 4,validation,654.8726,913.6061,6.6689,233.0697
+Random Forest,B,leaf20_feat33,Fold 1,training,433.3744,642.4997,3.6386,-0.8266
+Random Forest,B,leaf20_feat33,Fold 1,validation,478.7415,696.1312,3.6447,-67.9215
+Random Forest,B,leaf20_feat33,Fold 2,training,422.8580,627.3164,3.5009,-0.9242
+Random Forest,B,leaf20_feat33,Fold 2,validation,602.4062,914.2480,5.1439,130.1264
+Random Forest,B,leaf20_feat33,Fold 3,training,430.4560,643.3023,3.5703,-0.3379
+Random Forest,B,leaf20_feat33,Fold 3,validation,763.6674,1165.9781,8.0518,300.4021
+Random Forest,B,leaf20_feat33,Fold 4,training,449.6707,680.0492,3.8722,-0.7205
+Random Forest,B,leaf20_feat33,Fold 4,validation,653.8390,919.5371,6.6870,215.9985
+Random Forest,B,leaf5_feat60,Fold 1,training,270.3399,412.6181,2.2664,-1.9604
+Random Forest,B,leaf5_feat60,Fold 1,validation,465.0661,698.1910,3.5622,-32.4663
+Random Forest,B,leaf5_feat60,Fold 2,training,269.7430,410.4440,2.2280,-1.4866
+Random Forest,B,leaf5_feat60,Fold 2,validation,615.3909,930.2194,5.2101,81.7011
+Random Forest,B,leaf5_feat60,Fold 3,training,277.2876,426.9808,2.2932,-1.0431
+Random Forest,B,leaf5_feat60,Fold 3,validation,747.6219,1141.9397,7.7702,232.8504
+Random Forest,B,leaf5_feat60,Fold 4,training,290.3185,452.2865,2.4813,-1.3299
+Random Forest,B,leaf5_feat60,Fold 4,validation,655.2775,919.7908,6.6419,215.5289
+Random Forest,B,leaf20_feat60,Fold 1,training,427.3842,638.3608,3.5854,-0.8694
+Random Forest,B,leaf20_feat60,Fold 1,validation,485.5394,714.8332,3.7042,-62.2333
+Random Forest,B,leaf20_feat60,Fold 2,training,418.4596,624.6072,3.4610,-0.9452
+Random Forest,B,leaf20_feat60,Fold 2,validation,615.0216,926.1685,5.2215,109.3815
+Random Forest,B,leaf20_feat60,Fold 3,training,428.3779,643.3918,3.5486,-0.7008
+Random Forest,B,leaf20_feat60,Fold 3,validation,748.5600,1154.5358,7.8178,250.8162
+Random Forest,B,leaf20_feat60,Fold 4,training,447.9903,679.0759,3.8457,-1.0488
+Random Forest,B,leaf20_feat60,Fold 4,validation,650.6858,913.8720,6.6023,191.0269
+Random Forest,B,leaf50_feat60,Fold 1,training,500.0088,740.8084,4.1872,-1.1296
+Random Forest,B,leaf50_feat60,Fold 1,validation,501.9194,729.0658,3.8051,-96.7114
+Random Forest,B,leaf50_feat60,Fold 2,training,484.8113,719.9540,4.0070,-0.5021
+Random Forest,B,leaf50_feat60,Fold 2,validation,616.8434,932.6505,5.2574,137.2624
+Random Forest,B,leaf50_feat60,Fold 3,training,492.6329,737.4485,4.0804,-0.8498
+Random Forest,B,leaf50_feat60,Fold 3,validation,766.7740,1180.5553,8.0536,294.2337
+Random Forest,B,leaf50_feat60,Fold 4,training,513.5107,775.8969,4.4164,-0.7075
+Random Forest,B,leaf50_feat60,Fold 4,validation,651.3987,919.9723,6.6194,164.3003
+Random Forest,B,depth12_leaf10_feat50,Fold 1,training,372.7996,551.0277,3.1356,-1.5471
+Random Forest,B,depth12_leaf10_feat50,Fold 1,validation,474.0718,700.8532,3.6222,-47.2071
+Random Forest,B,depth12_leaf10_feat50,Fold 2,training,370.8474,546.3640,3.0727,-0.8567
+Random Forest,B,depth12_leaf10_feat50,Fold 2,validation,610.5594,919.0898,5.1904,107.8854
+Random Forest,B,depth12_leaf10_feat50,Fold 3,training,384.7299,570.8449,3.1901,-0.6260
+Random Forest,B,depth12_leaf10_feat50,Fold 3,validation,752.0528,1148.0735,7.8534,255.1112
+Random Forest,B,depth12_leaf10_feat50,Fold 4,training,406.8425,607.9644,3.4882,-0.9307
+Random Forest,B,depth12_leaf10_feat50,Fold 4,validation,654.9853,916.8023,6.6623,211.0463
+Random Forest,C,leaf5_feat33,Fold 1,training,319.9078,482.5043,2.6851,-0.4964
+Random Forest,C,leaf5_feat33,Fold 1,validation,421.0663,644.9483,3.2406,-21.8887
+Random Forest,C,leaf5_feat33,Fold 2,training,314.0264,473.6342,2.5985,-0.6118
+Random Forest,C,leaf5_feat33,Fold 2,validation,571.8790,884.5938,4.9421,137.3044
+Random Forest,C,leaf5_feat33,Fold 3,training,321.6862,492.0310,2.6691,-0.0817
+Random Forest,C,leaf5_feat33,Fold 3,validation,737.9239,1118.6872,7.7481,271.3745
+Random Forest,C,leaf5_feat33,Fold 4,training,337.1448,521.5890,2.8992,-0.1439
+Random Forest,C,leaf5_feat33,Fold 4,validation,628.6446,885.8644,6.3289,121.8044
+Random Forest,C,leaf20_feat33,Fold 1,training,455.3706,677.3926,3.8176,-0.3125
+Random Forest,C,leaf20_feat33,Fold 1,validation,438.8589,656.7210,3.3591,-54.0793
+Random Forest,C,leaf20_feat33,Fold 2,training,438.1464,655.4159,3.6284,-0.6641
+Random Forest,C,leaf20_feat33,Fold 2,validation,579.1627,889.8849,5.0016,162.8852
+Random Forest,C,leaf20_feat33,Fold 3,training,444.3677,670.5922,3.6909,-0.3167
+Random Forest,C,leaf20_feat33,Fold 3,validation,749.7616,1147.1166,7.9059,301.4248
+Random Forest,C,leaf20_feat33,Fold 4,training,464.6940,706.9752,4.0082,-0.9117
+Random Forest,C,leaf20_feat33,Fold 4,validation,637.9149,897.8389,6.4400,108.8356
+Random Forest,C,leaf5_feat60,Fold 1,training,297.1137,455.9123,2.4907,-0.7663
+Random Forest,C,leaf5_feat60,Fold 1,validation,435.1986,673.3984,3.3494,-18.7550
+Random Forest,C,leaf5_feat60,Fold 2,training,292.7726,448.7012,2.4192,-0.7975
+Random Forest,C,leaf5_feat60,Fold 2,validation,585.8915,904.0564,5.0399,117.5707
+Random Forest,C,leaf5_feat60,Fold 3,training,300.3657,465.8755,2.4878,-0.6826
+Random Forest,C,leaf5_feat60,Fold 3,validation,728.0389,1113.3264,7.5487,213.7218
+Random Forest,C,leaf5_feat60,Fold 4,training,315.6607,494.6422,2.7091,-0.3884
+Random Forest,C,leaf5_feat60,Fold 4,validation,629.6193,895.4842,6.2768,88.6664
+Random Forest,C,leaf20_feat60,Fold 1,training,445.7670,667.6381,3.7329,-1.2516
+Random Forest,C,leaf20_feat60,Fold 1,validation,452.2573,683.1219,3.4655,-49.1221
+Random Forest,C,leaf20_feat60,Fold 2,training,431.3075,648.1925,3.5675,-0.4414
+Random Forest,C,leaf20_feat60,Fold 2,validation,591.9373,907.2781,5.0919,152.1655
+Random Forest,C,leaf20_feat60,Fold 3,training,438.3783,664.8668,3.6352,-0.6858
+Random Forest,C,leaf20_feat60,Fold 3,validation,735.0552,1136.7557,7.6785,251.2166
+Random Forest,C,leaf20_feat60,Fold 4,training,458.3529,700.0773,3.9432,-0.5235
+Random Forest,C,leaf20_feat60,Fold 4,validation,635.5761,899.9702,6.3525,75.8236
+Random Forest,C,leaf50_feat60,Fold 1,training,511.5148,759.1345,4.2769,-1.0401
+Random Forest,C,leaf50_feat60,Fold 1,validation,475.1541,705.0818,3.6205,-78.2365
+Random Forest,C,leaf50_feat60,Fold 2,training,490.4922,731.4832,4.0534,-0.7852
+Random Forest,C,leaf50_feat60,Fold 2,validation,602.4172,919.9519,5.1792,174.4016
+Random Forest,C,leaf50_feat60,Fold 3,training,496.7651,747.3872,4.1190,-0.6815
+Random Forest,C,leaf50_feat60,Fold 3,validation,756.6890,1168.6702,7.9376,282.7941
+Random Forest,C,leaf50_feat60,Fold 4,training,518.5529,786.7727,4.4642,-0.6570
+Random Forest,C,leaf50_feat60,Fold 4,validation,647.0040,914.0842,6.5155,86.3987
+Random Forest,C,depth12_leaf10_feat50,Fold 1,training,395.7465,588.3162,3.3215,-0.8626
+Random Forest,C,depth12_leaf10_feat50,Fold 1,validation,439.2108,668.8615,3.3760,-33.9850
+Random Forest,C,depth12_leaf10_feat50,Fold 2,training,389.4938,579.6935,3.2263,-0.5989
+Random Forest,C,depth12_leaf10_feat50,Fold 2,validation,587.2110,899.0191,5.0575,143.7530
+Random Forest,C,depth12_leaf10_feat50,Fold 3,training,400.5659,600.6124,3.3237,-0.2630
+Random Forest,C,depth12_leaf10_feat50,Fold 3,validation,732.8069,1122.3913,7.6498,249.0205
+Random Forest,C,depth12_leaf10_feat50,Fold 4,training,422.4804,637.0814,3.6307,-0.4094
+Random Forest,C,depth12_leaf10_feat50,Fold 4,validation,632.4399,894.3261,6.3217,82.8903
+Random Forest,D,leaf5_feat33,Fold 1,training,267.3583,396.7280,2.2314,-0.4600
+Random Forest,D,leaf5_feat33,Fold 1,validation,380.6913,572.1725,2.9299,5.0726
+Random Forest,D,leaf5_feat33,Fold 2,training,259.7832,384.2395,2.1400,-0.5277
+Random Forest,D,leaf5_feat33,Fold 2,validation,468.8266,690.7917,4.0431,134.0370
+Random Forest,D,leaf5_feat33,Fold 3,training,259.8896,385.9600,2.1444,0.0262
+Random Forest,D,leaf5_feat33,Fold 3,validation,619.6215,911.7000,6.4482,275.1492
+Random Forest,D,leaf5_feat33,Fold 4,training,271.9237,409.8456,2.3227,-0.6967
+Random Forest,D,leaf5_feat33,Fold 4,validation,542.1273,735.0989,5.4376,198.1589
+Random Forest,D,leaf20_feat33,Fold 1,training,399.7988,583.9341,3.3358,-0.9134
+Random Forest,D,leaf20_feat33,Fold 1,validation,404.5092,598.6456,3.1021,-16.3924
+Random Forest,D,leaf20_feat33,Fold 2,training,383.0163,561.3724,3.1593,-0.1010
+Random Forest,D,leaf20_feat33,Fold 2,validation,495.2462,729.2748,4.2719,154.5242
+Random Forest,D,leaf20_feat33,Fold 3,training,380.7532,558.7543,3.1495,-0.6033
+Random Forest,D,leaf20_feat33,Fold 3,validation,646.2538,955.5026,6.7583,288.2622
+Random Forest,D,leaf20_feat33,Fold 4,training,395.1518,585.8398,3.3836,-0.1741
+Random Forest,D,leaf20_feat33,Fold 4,validation,566.9616,765.9423,5.7143,176.9497
+Random Forest,D,leaf5_feat60,Fold 1,training,250.5032,378.6837,2.0881,-0.5136
+Random Forest,D,leaf5_feat60,Fold 1,validation,392.5380,590.7797,3.0221,9.2625
+Random Forest,D,leaf5_feat60,Fold 2,training,244.3220,366.4272,2.0107,-0.7187
+Random Forest,D,leaf5_feat60,Fold 2,validation,476.8426,702.4874,4.0900,121.1845
+Random Forest,D,leaf5_feat60,Fold 3,training,245.4078,369.7290,2.0225,-0.6099
+Random Forest,D,leaf5_feat60,Fold 3,validation,613.4006,908.0404,6.3364,249.1860
+Random Forest,D,leaf5_feat60,Fold 4,training,255.6055,389.7832,2.1786,-0.8355
+Random Forest,D,leaf5_feat60,Fold 4,validation,544.3365,741.6852,5.4434,204.3791
+Random Forest,D,leaf20_feat60,Fold 1,training,391.7105,575.2779,3.2684,-0.7240
+Random Forest,D,leaf20_feat60,Fold 1,validation,415.0518,617.1865,3.1876,-10.6831
+Random Forest,D,leaf20_feat60,Fold 2,training,376.5786,554.9948,3.1042,-0.2529
+Random Forest,D,leaf20_feat60,Fold 2,validation,501.1311,733.2014,4.3016,147.0230
+Random Forest,D,leaf20_feat60,Fold 3,training,378.1563,557.0776,3.1268,-0.4774
+Random Forest,D,leaf20_feat60,Fold 3,validation,640.2056,943.4360,6.6335,263.0500
+Random Forest,D,leaf20_feat60,Fold 4,training,388.9433,576.9135,3.3236,-0.5044
+Random Forest,D,leaf20_feat60,Fold 4,validation,558.0270,753.7364,5.5963,176.7176
+Random Forest,D,leaf50_feat60,Fold 1,training,457.3096,667.6657,3.8150,-0.7002
+Random Forest,D,leaf50_feat60,Fold 1,validation,434.9941,643.8080,3.3329,-25.9670
+Random Forest,D,leaf50_feat60,Fold 2,training,438.6849,642.9032,3.6175,-0.3399
+Random Forest,D,leaf50_feat60,Fold 2,validation,523.7881,765.0700,4.4991,165.8519
+Random Forest,D,leaf50_feat60,Fold 3,training,438.8425,642.7935,3.6311,-0.5374
+Random Forest,D,leaf50_feat60,Fold 3,validation,678.2721,1007.8571,7.0784,274.8459
+Random Forest,D,leaf50_feat60,Fold 4,training,451.1160,664.4078,3.8619,-0.0529
+Random Forest,D,leaf50_feat60,Fold 4,validation,584.0795,787.2936,5.8931,167.8890
+Random Forest,D,depth12_leaf10_feat50,Fold 1,training,342.6934,500.1748,2.8592,-0.6619
+Random Forest,D,depth12_leaf10_feat50,Fold 1,validation,400.2970,597.7176,3.0777,-2.9261
+Random Forest,D,depth12_leaf10_feat50,Fold 2,training,334.9649,488.3382,2.7610,-0.4417
+Random Forest,D,depth12_leaf10_feat50,Fold 2,validation,488.3609,715.8293,4.1985,138.6268
+Random Forest,D,depth12_leaf10_feat50,Fold 3,training,338.3645,492.6588,2.7933,-0.2549
+Random Forest,D,depth12_leaf10_feat50,Fold 3,validation,626.3742,921.8601,6.4772,262.9072
+Random Forest,D,depth12_leaf10_feat50,Fold 4,training,353.6800,518.1318,3.0171,-0.6590
+Random Forest,D,depth12_leaf10_feat50,Fold 4,validation,553.3392,746.8598,5.5388,185.1626
+Random Forest,A+,leaf5_feat33,Fold 1,training,279.2147,416.2333,2.3441,-0.7533
+Random Forest,A+,leaf5_feat33,Fold 1,validation,414.2476,631.0712,3.1916,-4.2558
+Random Forest,A+,leaf5_feat33,Fold 2,training,272.1241,408.6249,2.2525,-0.2370
+Random Forest,A+,leaf5_feat33,Fold 2,validation,549.5596,847.6243,4.6555,94.8782
+Random Forest,A+,leaf5_feat33,Fold 3,training,277.6856,419.6686,2.3003,-0.8269
+Random Forest,A+,leaf5_feat33,Fold 3,validation,730.0793,1132.8108,7.6968,291.7195
+Random Forest,A+,leaf5_feat33,Fold 4,training,288.7693,442.4076,2.4734,-0.4846
+Random Forest,A+,leaf5_feat33,Fold 4,validation,651.9714,905.5434,6.5977,166.6980
+Random Forest,A+,leaf20_feat33,Fold 1,training,423.6192,629.5841,3.5584,-0.3780
+Random Forest,A+,leaf20_feat33,Fold 1,validation,432.5644,644.7158,3.3180,-32.1295
+Random Forest,A+,leaf20_feat33,Fold 2,training,408.6569,610.6692,3.3882,-0.1548
+Random Forest,A+,leaf20_feat33,Fold 2,validation,556.2147,855.6293,4.7185,98.0701
+Random Forest,A+,leaf20_feat33,Fold 3,training,412.5065,619.0278,3.4229,-0.7364
+Random Forest,A+,leaf20_feat33,Fold 3,validation,746.1936,1152.8726,7.8828,296.5885
+Random Forest,A+,leaf20_feat33,Fold 4,training,430.5008,655.4177,3.7102,-0.5753
+Random Forest,A+,leaf20_feat33,Fold 4,validation,653.8321,910.6958,6.6400,148.5220
+Random Forest,A+,leaf5_feat60,Fold 1,training,263.3173,400.5503,2.2057,-1.3708
+Random Forest,A+,leaf5_feat60,Fold 1,validation,431.1560,658.1168,3.3208,-2.1508
+Random Forest,A+,leaf5_feat60,Fold 2,training,258.4166,394.4576,2.1348,-1.3624
+Random Forest,A+,leaf5_feat60,Fold 2,validation,550.2323,854.8584,4.6399,82.6342
+Random Forest,A+,leaf5_feat60,Fold 3,training,262.4872,402.2342,2.1691,-1.2834
+Random Forest,A+,leaf5_feat60,Fold 3,validation,724.5368,1136.5521,7.5474,246.2519
+Random Forest,A+,leaf5_feat60,Fold 4,training,272.4321,423.8303,2.3237,-1.3759
+Random Forest,A+,leaf5_feat60,Fold 4,validation,661.8357,922.3350,6.6574,149.0962
+Random Forest,A+,leaf20_feat60,Fold 1,training,418.2170,624.2286,3.5057,-0.5209
+Random Forest,A+,leaf20_feat60,Fold 1,validation,444.1094,668.0498,3.4096,-25.1248
+Random Forest,A+,leaf20_feat60,Fold 2,training,403.6823,605.2249,3.3398,-0.7897
+Random Forest,A+,leaf20_feat60,Fold 2,validation,559.4600,867.8684,4.7231,91.9019
+Random Forest,A+,leaf20_feat60,Fold 3,training,407.7797,614.1890,3.3774,-0.5460
+Random Forest,A+,leaf20_feat60,Fold 3,validation,740.1927,1154.4421,7.7366,249.9940
+Random Forest,A+,leaf20_feat60,Fold 4,training,424.5887,648.1834,3.6448,-0.6838
+Random Forest,A+,leaf20_feat60,Fold 4,validation,659.6326,916.4446,6.6485,137.2258
+Random Forest,A+,leaf50_feat60,Fold 1,training,485.2592,722.8300,4.0649,-0.6800
+Random Forest,A+,leaf50_feat60,Fold 1,validation,463.7616,686.0148,3.5434,-46.1110
+Random Forest,A+,leaf50_feat60,Fold 2,training,466.1213,697.2954,3.8560,-0.3967
+Random Forest,A+,leaf50_feat60,Fold 2,validation,568.5095,878.6953,4.8104,108.4442
+Random Forest,A+,leaf50_feat60,Fold 3,training,470.0916,706.1522,3.8939,-0.3970
+Random Forest,A+,leaf50_feat60,Fold 3,validation,757.7418,1171.4254,7.9489,268.5201
+Random Forest,A+,leaf50_feat60,Fold 4,training,491.7836,750.3836,4.2345,-0.4904
+Random Forest,A+,leaf50_feat60,Fold 4,validation,666.1716,929.0020,6.7527,136.0108
+Random Forest,A+,depth12_leaf10_feat50,Fold 1,training,360.7487,534.9165,3.0283,-0.8740
+Random Forest,A+,depth12_leaf10_feat50,Fold 1,validation,430.8190,654.0500,3.3156,-12.3924
+Random Forest,A+,depth12_leaf10_feat50,Fold 2,training,352.8609,524.7929,2.9224,-0.7541
+Random Forest,A+,depth12_leaf10_feat50,Fold 2,validation,556.2577,858.9823,4.7008,90.0579
+Random Forest,A+,depth12_leaf10_feat50,Fold 3,training,358.4698,535.0046,2.9689,-0.1301
+Random Forest,A+,depth12_leaf10_feat50,Fold 3,validation,730.2048,1138.3241,7.6403,259.8373
+Random Forest,A+,depth12_leaf10_feat50,Fold 4,training,376.5229,567.6483,3.2251,-0.7890
+Random Forest,A+,depth12_leaf10_feat50,Fold 4,validation,657.9275,916.7304,6.6297,140.0664
+Random Forest,B+,leaf5_feat33,Fold 1,training,258.2518,384.0083,2.1677,-1.4890
+Random Forest,B+,leaf5_feat33,Fold 1,validation,435.7671,652.8968,3.3367,-31.7745
+Random Forest,B+,leaf5_feat33,Fold 2,training,253.1419,378.1257,2.0964,-0.6597
+Random Forest,B+,leaf5_feat33,Fold 2,validation,555.8006,860.2616,4.7042,83.8978
+Random Forest,B+,leaf5_feat33,Fold 3,training,257.5630,388.1726,2.1327,-0.9085
+Random Forest,B+,leaf5_feat33,Fold 3,validation,744.3168,1149.1216,7.8491,300.0101
+Random Forest,B+,leaf5_feat33,Fold 4,training,267.1904,408.8382,2.2848,-1.2524
+Random Forest,B+,leaf5_feat33,Fold 4,validation,656.5214,908.2316,6.6662,212.6444
+Random Forest,B+,leaf20_feat33,Fold 1,training,407.0261,604.2654,3.4181,-0.6616
+Random Forest,B+,leaf20_feat33,Fold 1,validation,454.6834,666.6340,3.4661,-54.4594
+Random Forest,B+,leaf20_feat33,Fold 2,training,393.9318,586.4952,3.2655,-0.7429
+Random Forest,B+,leaf20_feat33,Fold 2,validation,560.3182,866.3952,4.7502,94.0341
+Random Forest,B+,leaf20_feat33,Fold 3,training,398.3065,596.6120,3.3033,-0.6721
+Random Forest,B+,leaf20_feat33,Fold 3,validation,752.5629,1160.7671,7.9557,302.3747
+Random Forest,B+,leaf20_feat33,Fold 4,training,416.8776,633.6173,3.5878,-0.9880
+Random Forest,B+,leaf20_feat33,Fold 4,validation,656.5905,917.3624,6.6911,190.2071
+Random Forest,B+,leaf5_feat60,Fold 1,training,245.3199,375.1277,2.0549,-1.7792
+Random Forest,B+,leaf5_feat60,Fold 1,validation,446.0335,673.7579,3.4221,-26.2926
+Random Forest,B+,leaf5_feat60,Fold 2,training,241.7243,370.5076,1.9966,-1.1481
+Random Forest,B+,leaf5_feat60,Fold 2,validation,560.0632,865.8523,4.7108,71.7360
+Random Forest,B+,leaf5_feat60,Fold 3,training,246.5754,379.1389,2.0349,-0.9395
+Random Forest,B+,leaf5_feat60,Fold 3,validation,734.4432,1148.0213,7.6505,244.7403
+Random Forest,B+,leaf5_feat60,Fold 4,training,255.7557,399.9131,2.1794,-1.4529
+Random Forest,B+,leaf5_feat60,Fold 4,validation,657.7704,913.7059,6.6379,189.8536
+Random Forest,B+,leaf20_feat60,Fold 1,training,401.1307,600.0560,3.3653,-1.1098
+Random Forest,B+,leaf20_feat60,Fold 1,validation,461.8798,685.6232,3.5305,-44.6928
+Random Forest,B+,leaf20_feat60,Fold 2,training,390.1168,585.5914,3.2292,-0.7904
+Random Forest,B+,leaf20_feat60,Fold 2,validation,560.0309,868.0131,4.7227,81.1244
+Random Forest,B+,leaf20_feat60,Fold 3,training,394.0580,593.6992,3.2619,-1.0003
+Random Forest,B+,leaf20_feat60,Fold 3,validation,743.5313,1155.2750,7.7716,256.4653
+Random Forest,B+,leaf20_feat60,Fold 4,training,411.5086,629.2327,3.5281,-0.9916
+Random Forest,B+,leaf20_feat60,Fold 4,validation,659.5071,918.0358,6.6724,171.7551
+Random Forest,B+,leaf50_feat60,Fold 1,training,475.8012,708.4952,3.9869,-0.5326
+Random Forest,B+,leaf50_feat60,Fold 1,validation,478.1455,701.9053,3.6357,-66.8770
+Random Forest,B+,leaf50_feat60,Fold 2,training,460.6176,688.0985,3.8110,-0.7103
+Random Forest,B+,leaf50_feat60,Fold 2,validation,569.3313,882.5775,4.8173,100.4010
+Random Forest,B+,leaf50_feat60,Fold 3,training,464.3073,696.5372,3.8441,-0.7882
+Random Forest,B+,leaf50_feat60,Fold 3,validation,760.6189,1176.0633,7.9815,278.2272
+Random Forest,B+,leaf50_feat60,Fold 4,training,484.0956,738.5767,4.1653,-0.7952
+Random Forest,B+,leaf50_feat60,Fold 4,validation,663.4356,929.5126,6.7424,159.2847
+Random Forest,B+,depth12_leaf10_feat50,Fold 1,training,341.6485,506.8796,2.8715,-1.0124
+Random Forest,B+,depth12_leaf10_feat50,Fold 1,validation,447.3454,668.7306,3.4253,-38.3101
+Random Forest,B+,depth12_leaf10_feat50,Fold 2,training,337.0663,499.9502,2.7930,-0.8733
+Random Forest,B+,depth12_leaf10_feat50,Fold 2,validation,558.6649,861.4702,4.7148,85.3210
+Random Forest,B+,depth12_leaf10_feat50,Fold 3,training,342.8128,510.6946,2.8385,-1.2694
+Random Forest,B+,depth12_leaf10_feat50,Fold 3,validation,739.8266,1147.5929,7.7446,263.6291
+Random Forest,B+,depth12_leaf10_feat50,Fold 4,training,361.4855,544.2276,3.0937,-1.4098
+Random Forest,B+,depth12_leaf10_feat50,Fold 4,validation,658.0346,915.0200,6.6610,188.1734
+Random Forest,C+,leaf5_feat33,Fold 1,training,266.4057,400.8861,2.2350,-0.0464
+Random Forest,C+,leaf5_feat33,Fold 1,validation,408.5130,626.8447,3.1447,-16.6337
+Random Forest,C+,leaf5_feat33,Fold 2,training,260.2966,394.7277,2.1537,-0.2911
+Random Forest,C+,leaf5_feat33,Fold 2,validation,538.5051,843.0877,4.5910,101.1714
+Random Forest,C+,leaf5_feat33,Fold 3,training,264.3044,404.2919,2.1896,-0.3352
+Random Forest,C+,leaf5_feat33,Fold 3,validation,718.3887,1116.2198,7.5549,271.5738
+Random Forest,C+,leaf5_feat33,Fold 4,training,275.4779,426.9371,2.3596,-0.6339
+Random Forest,C+,leaf5_feat33,Fold 4,validation,636.1725,885.7579,6.4050,138.4705
+Random Forest,C+,leaf20_feat33,Fold 1,training,415.6981,618.0009,3.4904,-1.4071
+Random Forest,C+,leaf20_feat33,Fold 1,validation,429.9796,642.9841,3.2930,-45.1905
+Random Forest,C+,leaf20_feat33,Fold 2,training,399.8204,599.5347,3.3156,-0.1030
+Random Forest,C+,leaf20_feat33,Fold 2,validation,549.5096,856.4218,4.6933,118.7965
+Random Forest,C+,leaf20_feat33,Fold 3,training,403.9005,609.3492,3.3525,-0.5939
+Random Forest,C+,leaf20_feat33,Fold 3,validation,734.8655,1139.6859,7.7592,286.9674
+Random Forest,C+,leaf20_feat33,Fold 4,training,421.3242,643.5682,3.6296,-0.6805
+Random Forest,C+,leaf20_feat33,Fold 4,validation,644.5558,898.1459,6.5155,126.4469
+Random Forest,C+,leaf5_feat60,Fold 1,training,252.2101,387.4518,2.1110,-0.0740
+Random Forest,C+,leaf5_feat60,Fold 1,validation,423.6099,654.1699,3.2598,-15.6579
+Random Forest,C+,leaf5_feat60,Fold 2,training,246.6037,380.6929,2.0365,-0.6348
+Random Forest,C+,leaf5_feat60,Fold 2,validation,545.7102,858.6273,4.6340,92.4064
+Random Forest,C+,leaf5_feat60,Fold 3,training,250.2646,389.3258,2.0667,-1.2326
+Random Forest,C+,leaf5_feat60,Fold 3,validation,721.5027,1130.6341,7.5163,237.3263
+Random Forest,C+,leaf5_feat60,Fold 4,training,260.0037,409.0581,2.2179,-1.1938
+Random Forest,C+,leaf5_feat60,Fold 4,validation,644.4383,901.4257,6.4457,118.3418
+Random Forest,C+,leaf20_feat60,Fold 1,training,408.1210,612.4610,3.4204,-0.3018
+Random Forest,C+,leaf20_feat60,Fold 1,validation,438.8150,663.6707,3.3654,-33.5479
+Random Forest,C+,leaf20_feat60,Fold 2,training,392.7582,593.0268,3.2493,-0.5510
+Random Forest,C+,leaf20_feat60,Fold 2,validation,552.9888,867.9308,4.6959,106.9695
+Random Forest,C+,leaf20_feat60,Fold 3,training,398.3733,603.6512,3.2986,-0.5909
+Random Forest,C+,leaf20_feat60,Fold 3,validation,738.5014,1150.1667,7.7117,246.1672
+Random Forest,C+,leaf20_feat60,Fold 4,training,415.7793,637.8658,3.5689,-0.8968
+Random Forest,C+,leaf20_feat60,Fold 4,validation,648.4751,902.7090,6.5022,111.6762
+Random Forest,C+,leaf50_feat60,Fold 1,training,480.1712,715.9756,4.0219,-0.9429
+Random Forest,C+,leaf50_feat60,Fold 1,validation,458.4789,681.9754,3.5019,-52.0819
+Random Forest,C+,leaf50_feat60,Fold 2,training,460.5236,689.8115,3.8106,-0.5724
+Random Forest,C+,leaf50_feat60,Fold 2,validation,562.2187,877.3199,4.7785,119.5830
+Random Forest,C+,leaf50_feat60,Fold 3,training,465.8283,700.7258,3.8602,-0.7109
+Random Forest,C+,leaf50_feat60,Fold 3,validation,756.3958,1169.3247,7.9211,260.3299
+Random Forest,C+,leaf50_feat60,Fold 4,training,486.0829,742.8476,4.1864,-0.7249
+Random Forest,C+,leaf50_feat60,Fold 4,validation,659.3010,921.6933,6.6601,117.5482
+Random Forest,C+,depth12_leaf10_feat50,Fold 1,training,348.9607,519.5892,2.9289,-0.8494
+Random Forest,C+,depth12_leaf10_feat50,Fold 1,validation,426.7892,650.2748,3.2824,-23.2239
+Random Forest,C+,depth12_leaf10_feat50,Fold 2,training,341.7833,510.7078,2.8314,-0.5800
+Random Forest,C+,depth12_leaf10_feat50,Fold 2,validation,544.9755,853.7138,4.6308,100.4677
+Random Forest,C+,depth12_leaf10_feat50,Fold 3,training,347.0216,521.9440,2.8748,-0.7415
+Random Forest,C+,depth12_leaf10_feat50,Fold 3,validation,724.0787,1131.1791,7.5716,247.3108
+Random Forest,C+,depth12_leaf10_feat50,Fold 4,training,366.5444,555.0778,3.1399,-0.6426
+Random Forest,C+,depth12_leaf10_feat50,Fold 4,validation,643.2512,896.7864,6.4466,112.8420
+Random Forest,D+,leaf5_feat33,Fold 1,training,229.7978,342.0558,1.9196,0.0850
+Random Forest,D+,leaf5_feat33,Fold 1,validation,367.8927,549.4894,2.8354,5.5682
+Random Forest,D+,leaf5_feat33,Fold 2,training,224.6558,334.7829,1.8526,-0.7638
+Random Forest,D+,leaf5_feat33,Fold 2,validation,447.2987,668.0069,3.8133,86.1176
+Random Forest,D+,leaf5_feat33,Fold 3,training,221.6972,331.9936,1.8280,-0.0843
+Random Forest,D+,leaf5_feat33,Fold 3,validation,610.8733,914.6276,6.3703,264.1019
+Random Forest,D+,leaf5_feat33,Fold 4,training,231.8660,353.4467,1.9799,0.0989
+Random Forest,D+,leaf5_feat33,Fold 4,validation,555.8050,745.6365,5.5806,203.6489
+Random Forest,D+,leaf20_feat33,Fold 1,training,368.8639,541.8379,3.0843,-0.5142
+Random Forest,D+,leaf20_feat33,Fold 1,validation,391.7476,577.9611,3.0089,-7.7803
+Random Forest,D+,leaf20_feat33,Fold 2,training,352.8041,519.8808,2.9146,-0.1665
+Random Forest,D+,leaf20_feat33,Fold 2,validation,464.6602,696.9261,3.9714,104.7022
+Random Forest,D+,leaf20_feat33,Fold 3,training,349.1723,515.4003,2.8879,-0.2812
+Random Forest,D+,leaf20_feat33,Fold 3,validation,637.3492,958.0225,6.6782,269.4229
+Random Forest,D+,leaf20_feat33,Fold 4,training,362.3766,542.3026,3.1043,-0.2953
+Random Forest,D+,leaf20_feat33,Fold 4,validation,574.4214,772.5891,5.7918,186.7373
+Random Forest,D+,leaf5_feat60,Fold 1,training,219.6556,333.0770,1.8311,-0.7330
+Random Forest,D+,leaf5_feat60,Fold 1,validation,384.1109,573.8313,2.9605,11.9623
+Random Forest,D+,leaf5_feat60,Fold 2,training,213.8871,324.4119,1.7608,-0.6553
+Random Forest,D+,leaf5_feat60,Fold 2,validation,438.8530,660.0355,3.7301,83.6194
+Random Forest,D+,leaf5_feat60,Fold 3,training,212.9793,323.6801,1.7516,-0.7140
+Random Forest,D+,leaf5_feat60,Fold 3,validation,607.9334,916.7805,6.2903,233.9919
+Random Forest,D+,leaf5_feat60,Fold 4,training,221.4369,342.3891,1.8830,-0.5950
+Random Forest,D+,leaf5_feat60,Fold 4,validation,562.0055,751.7070,5.6103,211.3596
+Random Forest,D+,leaf20_feat60,Fold 1,training,362.0431,534.8227,3.0246,-0.5848
+Random Forest,D+,leaf20_feat60,Fold 1,validation,400.4378,590.5986,3.0818,3.6417
+Random Forest,D+,leaf20_feat60,Fold 2,training,349.1296,517.0242,2.8810,-0.6895
+Random Forest,D+,leaf20_feat60,Fold 2,validation,462.1586,693.4376,3.9268,95.7159
+Random Forest,D+,leaf20_feat60,Fold 3,training,345.0097,511.7519,2.8495,-0.7485
+Random Forest,D+,leaf20_feat60,Fold 3,validation,632.4388,954.0086,6.5636,238.4878
+Random Forest,D+,leaf20_feat60,Fold 4,training,357.0171,534.5631,3.0493,-0.5044
+Random Forest,D+,leaf20_feat60,Fold 4,validation,575.1890,766.8623,5.7623,190.3610
+Random Forest,D+,leaf50_feat60,Fold 1,training,430.7928,634.3782,3.6001,-0.8297
+Random Forest,D+,leaf50_feat60,Fold 1,validation,421.7269,618.6108,3.2362,-5.4659
+Random Forest,D+,leaf50_feat60,Fold 2,training,414.7135,612.1943,3.4233,-0.7272
+Random Forest,D+,leaf50_feat60,Fold 2,validation,489.1350,733.3346,4.1707,118.8756
+Random Forest,D+,leaf50_feat60,Fold 3,training,409.3653,605.3584,3.3846,-0.8822
+Random Forest,D+,leaf50_feat60,Fold 3,validation,664.3103,1008.7311,6.9264,242.5697
+Random Forest,D+,leaf50_feat60,Fold 4,training,424.0796,633.2062,3.6352,-0.3504
+Random Forest,D+,leaf50_feat60,Fold 4,validation,597.6444,802.3619,6.0260,176.8968
+Random Forest,D+,depth12_leaf10_feat50,Fold 1,training,307.6724,451.6513,2.5712,-0.2648
+Random Forest,D+,depth12_leaf10_feat50,Fold 1,validation,388.7625,575.3027,2.9965,4.9838
+Random Forest,D+,depth12_leaf10_feat50,Fold 2,training,300.8810,440.4895,2.4821,-0.6379
+Random Forest,D+,depth12_leaf10_feat50,Fold 2,validation,452.7360,674.9500,3.8505,90.6873
+Random Forest,D+,depth12_leaf10_feat50,Fold 3,training,298.5660,437.5963,2.4625,-0.3590
+Random Forest,D+,depth12_leaf10_feat50,Fold 3,validation,619.1122,927.0576,6.4242,248.4362
+Random Forest,D+,depth12_leaf10_feat50,Fold 4,training,313.0436,463.2169,2.6687,-0.8868
+Random Forest,D+,depth12_leaf10_feat50,Fold 4,validation,567.7713,756.7163,5.6846,199.4577

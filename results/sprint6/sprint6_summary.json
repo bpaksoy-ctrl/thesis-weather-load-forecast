@@ -1,0 +1,523 @@
+{
+  "settings": {
+    "repeats": 20,
+    "seeds": "all",
+    "folds": "all",
+    "heldout": true,
+    "permutation_seed": 2026,
+    "ale_bins": 20,
+    "models": [
+      "XGBoost D",
+      "SARIMAX D",
+      "Polynomial LR D",
+      "Random Forest D"
+    ],
+    "information_set": "D"
+  },
+  "checks": {
+    "largest relative residual of raw = mu + sd * z": 1.46395e-07,
+    "largest |closed form - full recursion| for permuted regressors (MW)": 1.30632e-05,
+    "largest |pred_contribs - shap.TreeExplainer| on 300 rows (MW)": 0.0,
+    "largest |refitted - stored forecast| (MW)": 0.0005,
+    "largest |sum of SHAP values - forecast| (MW)": 0.0301737
+  },
+  "models": {
+    "XGBoost D": {
+      "marginal": {
+        "ranking": [
+          {
+            "input": "Demand 7 days before",
+            "mean_mw": 509.1,
+            "pct_of_mae": 124.7,
+            "folds_in_top3": 4,
+            "min_fold_mw": 202.3,
+            "max_fold_mw": 849.3
+          },
+          {
+            "input": "Radiation forecast",
+            "mean_mw": 285.1,
+            "pct_of_mae": 59.2,
+            "folds_in_top3": 3,
+            "min_fold_mw": 148.3,
+            "max_fold_mw": 376.9
+          },
+          {
+            "input": "Day of week",
+            "mean_mw": 166.9,
+            "pct_of_mae": 35.8,
+            "folds_in_top3": 2,
+            "min_fold_mw": 137.6,
+            "max_fold_mw": 203.3
+          },
+          {
+            "input": "Demand 2 days before",
+            "mean_mw": 163.1,
+            "pct_of_mae": 38.6,
+            "folds_in_top3": 2,
+            "min_fold_mw": 70.9,
+            "max_fold_mw": 243.6
+          },
+          {
+            "input": "Demand 14 days before",
+            "mean_mw": 133.7,
+            "pct_of_mae": 30.8,
+            "folds_in_top3": 1,
+            "min_fold_mw": 87.9,
+            "max_fold_mw": 169.6
+          },
+          {
+            "input": "Humidity forecast",
+            "mean_mw": 80.5,
+            "pct_of_mae": 16.2,
+            "folds_in_top3": 0,
+            "min_fold_mw": 17.6,
+            "max_fold_mw": 116.4
+          },
+          {
+            "input": "Temperature forecast",
+            "mean_mw": 71.3,
+            "pct_of_mae": 15.3,
+            "folds_in_top3": 0,
+            "min_fold_mw": 40.8,
+            "max_fold_mw": 107.5
+          },
+          {
+            "input": "Hour of day",
+            "mean_mw": 71.3,
+            "pct_of_mae": 15.7,
+            "folds_in_top3": 0,
+            "min_fold_mw": 65.5,
+            "max_fold_mw": 77.9
+          },
+          {
+            "input": "Month",
+            "mean_mw": 11.2,
+            "pct_of_mae": 3.4,
+            "folds_in_top3": 0,
+            "min_fold_mw": -6.8,
+            "max_fold_mw": 54.5
+          }
+        ],
+        "groups": {
+          "Demand history": 965.1,
+          "Calendar": 232.5,
+          "Weather forecast": 388.0
+        }
+      },
+      "conditional": {
+        "ranking": [
+          {
+            "input": "Radiation forecast",
+            "mean_mw": 87.8,
+            "pct_of_mae": 18.5,
+            "folds_in_top3": 4,
+            "min_fold_mw": 49.3,
+            "max_fold_mw": 111.0
+          },
+          {
+            "input": "Humidity forecast",
+            "mean_mw": 47.3,
+            "pct_of_mae": 9.6,
+            "folds_in_top3": 3,
+            "min_fold_mw": 15.1,
+            "max_fold_mw": 69.9
+          },
+          {
+            "input": "Temperature forecast",
+            "mean_mw": 41.8,
+            "pct_of_mae": 9.0,
+            "folds_in_top3": 4,
+            "min_fold_mw": 30.9,
+            "max_fold_mw": 68.0
+          },
+          {
+            "input": "Demand 2 days before",
+            "mean_mw": 13.4,
+            "pct_of_mae": 2.9,
+            "folds_in_top3": 1,
+            "min_fold_mw": 9.3,
+            "max_fold_mw": 18.8
+          },
+          {
+            "input": "Demand 7 days before",
+            "mean_mw": -3.8,
+            "pct_of_mae": -0.5,
+            "folds_in_top3": 0,
+            "min_fold_mw": -20.5,
+            "max_fold_mw": 22.6
+          },
+          {
+            "input": "Demand 14 days before",
+            "mean_mw": -5.1,
+            "pct_of_mae": -0.9,
+            "folds_in_top3": 0,
+            "min_fold_mw": -10.7,
+            "max_fold_mw": 6.7
+          }
+        ],
+        "groups": {
+          "Demand history": 22.1,
+          "Weather forecast": 182.6
+        }
+      },
+      "kendall_w_over_folds": {
+        "marginal": 0.796,
+        "conditional": 0.864
+      }
+    },
+    "SARIMAX D": {
+      "marginal": {
+        "ranking": [
+          {
+            "input": "Temperature forecast",
+            "mean_mw": 18.8,
+            "pct_of_mae": 4.4,
+            "folds_in_top3": 4,
+            "min_fold_mw": -4.3,
+            "max_fold_mw": 27.9
+          },
+          {
+            "input": "Radiation forecast",
+            "mean_mw": 14.8,
+            "pct_of_mae": 2.7,
+            "folds_in_top3": 4,
+            "min_fold_mw": 2.9,
+            "max_fold_mw": 32.4
+          },
+          {
+            "input": "Humidity forecast",
+            "mean_mw": 3.7,
+            "pct_of_mae": 0.8,
+            "folds_in_top3": 4,
+            "min_fold_mw": -0.1,
+            "max_fold_mw": 7.3
+          }
+        ],
+        "groups": {
+          "Weather forecast": 50.6
+        }
+      },
+      "conditional": {
+        "ranking": [
+          {
+            "input": "Temperature forecast",
+            "mean_mw": 10.6,
+            "pct_of_mae": 3.0,
+            "folds_in_top3": 4,
+            "min_fold_mw": -18.6,
+            "max_fold_mw": 31.9
+          },
+          {
+            "input": "Radiation forecast",
+            "mean_mw": 10.1,
+            "pct_of_mae": 1.9,
+            "folds_in_top3": 4,
+            "min_fold_mw": 4.2,
+            "max_fold_mw": 18.4
+          },
+          {
+            "input": "Humidity forecast",
+            "mean_mw": 3.3,
+            "pct_of_mae": 0.7,
+            "folds_in_top3": 4,
+            "min_fold_mw": -1.1,
+            "max_fold_mw": 6.7
+          }
+        ],
+        "groups": {
+          "Weather forecast": 26.1
+        }
+      },
+      "kendall_w_over_folds": {
+        "marginal": 0.438,
+        "conditional": 0.438
+      }
+    },
+    "Polynomial LR D": {
+      "marginal": {
+        "ranking": [
+          {
+            "input": "Hour of day",
+            "mean_mw": 529.8,
+            "pct_of_mae": 112.3,
+            "folds_in_top3": 4,
+            "min_fold_mw": 448.5,
+            "max_fold_mw": 598.6
+          },
+          {
+            "input": "Radiation forecast",
+            "mean_mw": 438.3,
+            "pct_of_mae": 83.1,
+            "folds_in_top3": 3,
+            "min_fold_mw": 104.0,
+            "max_fold_mw": 678.9
+          },
+          {
+            "input": "Demand 7 days before",
+            "mean_mw": 305.3,
+            "pct_of_mae": 67.4,
+            "folds_in_top3": 4,
+            "min_fold_mw": 185.7,
+            "max_fold_mw": 420.9
+          },
+          {
+            "input": "Day of week",
+            "mean_mw": 163.5,
+            "pct_of_mae": 35.0,
+            "folds_in_top3": 1,
+            "min_fold_mw": 127.3,
+            "max_fold_mw": 194.6
+          },
+          {
+            "input": "Demand 14 days before",
+            "mean_mw": 114.1,
+            "pct_of_mae": 25.3,
+            "folds_in_top3": 0,
+            "min_fold_mw": 68.4,
+            "max_fold_mw": 165.2
+          },
+          {
+            "input": "Demand 2 days before",
+            "mean_mw": 81.6,
+            "pct_of_mae": 18.2,
+            "folds_in_top3": 0,
+            "min_fold_mw": 44.6,
+            "max_fold_mw": 120.9
+          },
+          {
+            "input": "Temperature forecast",
+            "mean_mw": 64.7,
+            "pct_of_mae": 14.1,
+            "folds_in_top3": 0,
+            "min_fold_mw": 30.1,
+            "max_fold_mw": 91.7
+          },
+          {
+            "input": "Humidity forecast",
+            "mean_mw": 60.8,
+            "pct_of_mae": 12.3,
+            "folds_in_top3": 0,
+            "min_fold_mw": 23.4,
+            "max_fold_mw": 82.0
+          },
+          {
+            "input": "Month",
+            "mean_mw": 22.2,
+            "pct_of_mae": 5.1,
+            "folds_in_top3": 0,
+            "min_fold_mw": -10.9,
+            "max_fold_mw": 45.7
+          }
+        ],
+        "groups": {
+          "Demand history": 692.4,
+          "Calendar": 628.8,
+          "Weather forecast": 571.3
+        }
+      },
+      "conditional": {
+        "ranking": [
+          {
+            "input": "Radiation forecast",
+            "mean_mw": 128.3,
+            "pct_of_mae": 24.9,
+            "folds_in_top3": 4,
+            "min_fold_mw": 60.2,
+            "max_fold_mw": 192.3
+          },
+          {
+            "input": "Temperature forecast",
+            "mean_mw": 50.1,
+            "pct_of_mae": 10.6,
+            "folds_in_top3": 4,
+            "min_fold_mw": 28.8,
+            "max_fold_mw": 71.0
+          },
+          {
+            "input": "Humidity forecast",
+            "mean_mw": 33.2,
+            "pct_of_mae": 6.7,
+            "folds_in_top3": 4,
+            "min_fold_mw": 19.9,
+            "max_fold_mw": 42.4
+          },
+          {
+            "input": "Demand 2 days before",
+            "mean_mw": 11.7,
+            "pct_of_mae": 2.5,
+            "folds_in_top3": 0,
+            "min_fold_mw": 10.4,
+            "max_fold_mw": 14.4
+          },
+          {
+            "input": "Demand 14 days before",
+            "mean_mw": -2.3,
+            "pct_of_mae": -0.4,
+            "folds_in_top3": 0,
+            "min_fold_mw": -6.8,
+            "max_fold_mw": 4.1
+          },
+          {
+            "input": "Demand 7 days before",
+            "mean_mw": -6.6,
+            "pct_of_mae": -1.0,
+            "folds_in_top3": 0,
+            "min_fold_mw": -24.7,
+            "max_fold_mw": 5.7
+          }
+        ],
+        "groups": {
+          "Demand history": 8.5,
+          "Weather forecast": 210.7
+        }
+      },
+      "kendall_w_over_folds": {
+        "marginal": 0.812,
+        "conditional": 0.929
+      }
+    },
+    "Random Forest D": {
+      "marginal": {
+        "ranking": [
+          {
+            "input": "Demand 7 days before",
+            "mean_mw": 525.6,
+            "pct_of_mae": 117.3,
+            "folds_in_top3": 4,
+            "min_fold_mw": 240.6,
+            "max_fold_mw": 824.6
+          },
+          {
+            "input": "Demand 14 days before",
+            "mean_mw": 203.0,
+            "pct_of_mae": 43.7,
+            "folds_in_top3": 4,
+            "min_fold_mw": 146.3,
+            "max_fold_mw": 266.0
+          },
+          {
+            "input": "Radiation forecast",
+            "mean_mw": 202.9,
+            "pct_of_mae": 38.6,
+            "folds_in_top3": 2,
+            "min_fold_mw": 80.2,
+            "max_fold_mw": 299.7
+          },
+          {
+            "input": "Demand 2 days before",
+            "mean_mw": 135.5,
+            "pct_of_mae": 29.9,
+            "folds_in_top3": 2,
+            "min_fold_mw": 53.5,
+            "max_fold_mw": 203.3
+          },
+          {
+            "input": "Day of week",
+            "mean_mw": 84.3,
+            "pct_of_mae": 16.7,
+            "folds_in_top3": 0,
+            "min_fold_mw": 60.7,
+            "max_fold_mw": 107.8
+          },
+          {
+            "input": "Humidity forecast",
+            "mean_mw": 44.2,
+            "pct_of_mae": 8.2,
+            "folds_in_top3": 0,
+            "min_fold_mw": 2.5,
+            "max_fold_mw": 64.6
+          },
+          {
+            "input": "Temperature forecast",
+            "mean_mw": 24.1,
+            "pct_of_mae": 4.9,
+            "folds_in_top3": 0,
+            "min_fold_mw": 17.0,
+            "max_fold_mw": 34.2
+          },
+          {
+            "input": "Hour of day",
+            "mean_mw": 12.5,
+            "pct_of_mae": 2.5,
+            "folds_in_top3": 0,
+            "min_fold_mw": 11.4,
+            "max_fold_mw": 13.8
+          },
+          {
+            "input": "Month",
+            "mean_mw": 6.6,
+            "pct_of_mae": 1.6,
+            "folds_in_top3": 0,
+            "min_fold_mw": 1.8,
+            "max_fold_mw": 18.5
+          }
+        ],
+        "groups": {
+          "Demand history": 1048.9,
+          "Calendar": 102.3,
+          "Weather forecast": 258.5
+        }
+      },
+      "conditional": {
+        "ranking": [
+          {
+            "input": "Radiation forecast",
+            "mean_mw": 72.6,
+            "pct_of_mae": 14.0,
+            "folds_in_top3": 4,
+            "min_fold_mw": 38.6,
+            "max_fold_mw": 103.7
+          },
+          {
+            "input": "Humidity forecast",
+            "mean_mw": 29.2,
+            "pct_of_mae": 5.4,
+            "folds_in_top3": 3,
+            "min_fold_mw": 5.2,
+            "max_fold_mw": 45.3
+          },
+          {
+            "input": "Temperature forecast",
+            "mean_mw": 15.8,
+            "pct_of_mae": 3.4,
+            "folds_in_top3": 3,
+            "min_fold_mw": 7.8,
+            "max_fold_mw": 20.2
+          },
+          {
+            "input": "Demand 2 days before",
+            "mean_mw": 11.8,
+            "pct_of_mae": 2.4,
+            "folds_in_top3": 2,
+            "min_fold_mw": 3.5,
+            "max_fold_mw": 20.2
+          },
+          {
+            "input": "Demand 14 days before",
+            "mean_mw": -7.2,
+            "pct_of_mae": -1.1,
+            "folds_in_top3": 0,
+            "min_fold_mw": -16.8,
+            "max_fold_mw": 10.4
+          },
+          {
+            "input": "Demand 7 days before",
+            "mean_mw": -11.6,
+            "pct_of_mae": -2.3,
+            "folds_in_top3": 0,
+            "min_fold_mw": -30.9,
+            "max_fold_mw": 13.1
+          }
+        ],
+        "groups": {
+          "Demand history": 6.8,
+          "Weather forecast": 125.8
+        }
+      },
+      "kendall_w_over_folds": {
+        "marginal": 0.856,
+        "conditional": 0.757
+      }
+    }
+  }
+}

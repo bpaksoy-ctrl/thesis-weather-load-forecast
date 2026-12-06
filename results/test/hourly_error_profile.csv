@@ -1,0 +1,865 @@
+model,period,hour,mae_mw,bias_mw
+Weekly naive,all,0,338.21,2.24
+Weekly naive,all,1,312.68,1.92
+Weekly naive,all,2,305.78,1.26
+Weekly naive,all,3,305.52,-0.60
+Weekly naive,all,4,303.39,-2.43
+Weekly naive,all,5,304.91,-5.42
+Weekly naive,all,6,374.18,-11.93
+Weekly naive,all,7,500.89,-7.22
+Weekly naive,all,8,607.52,-14.53
+Weekly naive,all,9,753.31,-36.29
+Weekly naive,all,10,930.40,-52.73
+Weekly naive,all,11,1095.93,-65.74
+Weekly naive,all,12,1190.88,-75.83
+Weekly naive,all,13,1221.72,-72.75
+Weekly naive,all,14,1142.39,-62.99
+Weekly naive,all,15,1005.76,-47.60
+Weekly naive,all,16,846.64,-33.37
+Weekly naive,all,17,697.10,-21.03
+Weekly naive,all,18,560.13,-15.03
+Weekly naive,all,19,502.57,-16.14
+Weekly naive,all,20,467.00,-14.60
+Weekly naive,all,21,429.61,-11.38
+Weekly naive,all,22,393.09,-4.09
+Weekly naive,all,23,364.96,-2.64
+Weekly naive,pre-break,0,324.46,13.59
+Weekly naive,pre-break,1,296.32,14.30
+Weekly naive,pre-break,2,295.01,15.70
+Weekly naive,pre-break,3,304.69,14.85
+Weekly naive,pre-break,4,317.15,12.16
+Weekly naive,pre-break,5,319.28,9.26
+Weekly naive,pre-break,6,374.38,7.28
+Weekly naive,pre-break,7,510.76,11.03
+Weekly naive,pre-break,8,635.92,-1.39
+Weekly naive,pre-break,9,917.03,-14.56
+Weekly naive,pre-break,10,1261.47,-16.43
+Weekly naive,pre-break,11,1586.73,-15.50
+Weekly naive,pre-break,12,1782.26,-10.58
+Weekly naive,pre-break,13,1819.75,4.63
+Weekly naive,pre-break,14,1681.54,15.66
+Weekly naive,pre-break,15,1383.07,29.67
+Weekly naive,pre-break,16,1053.95,29.09
+Weekly naive,pre-break,17,762.50,21.75
+Weekly naive,pre-break,18,555.09,12.52
+Weekly naive,pre-break,19,484.39,7.59
+Weekly naive,pre-break,20,443.58,4.88
+Weekly naive,pre-break,21,427.20,4.93
+Weekly naive,pre-break,22,390.66,7.29
+Weekly naive,pre-break,23,351.26,8.45
+Weekly naive,post-break,0,351.58,-8.80
+Weekly naive,post-break,1,328.60,-10.12
+Weekly naive,post-break,2,316.25,-12.77
+Weekly naive,post-break,3,306.32,-15.62
+Weekly naive,post-break,4,290.01,-16.61
+Weekly naive,post-break,5,290.93,-19.70
+Weekly naive,post-break,6,373.98,-30.61
+Weekly naive,post-break,7,491.29,-24.97
+Weekly naive,post-break,8,579.91,-27.31
+Weekly naive,post-break,9,594.12,-57.42
+Weekly naive,post-break,10,608.48,-88.02
+Weekly naive,post-break,11,618.69,-114.59
+Weekly naive,post-break,12,615.85,-139.28
+Weekly naive,post-break,13,640.21,-148.00
+Weekly naive,post-break,14,618.13,-139.48
+Weekly naive,post-break,15,638.87,-122.74
+Weekly naive,post-break,16,645.05,-94.10
+Weekly naive,post-break,17,633.49,-62.62
+Weekly naive,post-break,18,565.02,-41.81
+Weekly naive,post-break,19,520.25,-39.21
+Weekly naive,post-break,20,489.77,-33.54
+Weekly naive,post-break,21,431.95,-27.24
+Weekly naive,post-break,22,395.45,-15.16
+Weekly naive,post-break,23,378.29,-13.43
+Linear Regression C,all,0,433.64,-15.90
+Linear Regression C,all,1,416.00,-11.16
+Linear Regression C,all,2,401.49,-9.41
+Linear Regression C,all,3,391.72,-5.56
+Linear Regression C,all,4,373.11,-3.33
+Linear Regression C,all,5,324.27,-6.08
+Linear Regression C,all,6,307.98,-17.48
+Linear Regression C,all,7,465.78,-33.66
+Linear Regression C,all,8,587.16,-69.73
+Linear Regression C,all,9,661.25,-119.63
+Linear Regression C,all,10,772.90,-167.28
+Linear Regression C,all,11,913.51,-208.25
+Linear Regression C,all,12,977.50,-231.79
+Linear Regression C,all,13,979.57,-243.53
+Linear Regression C,all,14,902.41,-238.33
+Linear Regression C,all,15,791.56,-218.12
+Linear Regression C,all,16,663.47,-185.18
+Linear Regression C,all,17,523.82,-131.78
+Linear Regression C,all,18,408.40,-83.47
+Linear Regression C,all,19,373.63,-48.29
+Linear Regression C,all,20,377.02,-36.66
+Linear Regression C,all,21,379.50,-35.45
+Linear Regression C,all,22,380.28,-27.52
+Linear Regression C,all,23,379.71,-21.72
+Linear Regression C,pre-break,0,390.86,158.40
+Linear Regression C,pre-break,1,377.08,154.44
+Linear Regression C,pre-break,2,369.09,149.44
+Linear Regression C,pre-break,3,362.55,143.48
+Linear Regression C,pre-break,4,347.81,134.84
+Linear Regression C,pre-break,5,289.25,116.87
+Linear Regression C,pre-break,6,242.74,78.22
+Linear Regression C,pre-break,7,401.15,27.85
+Linear Regression C,pre-break,8,555.06,-3.74
+Linear Regression C,pre-break,9,710.26,4.60
+Linear Regression C,pre-break,10,933.74,36.31
+Linear Regression C,pre-break,11,1179.52,61.28
+Linear Regression C,pre-break,12,1293.18,74.83
+Linear Regression C,pre-break,13,1278.25,75.26
+Linear Regression C,pre-break,14,1148.37,61.43
+Linear Regression C,pre-break,15,933.20,38.77
+Linear Regression C,pre-break,16,708.60,-1.41
+Linear Regression C,pre-break,17,495.58,-26.68
+Linear Regression C,pre-break,18,323.66,2.45
+Linear Regression C,pre-break,19,280.69,65.56
+Linear Regression C,pre-break,20,288.52,124.87
+Linear Regression C,pre-break,21,304.81,158.04
+Linear Regression C,pre-break,22,312.99,171.94
+Linear Regression C,pre-break,23,313.45,168.22
+Linear Regression C,post-break,0,475.24,-185.39
+Linear Regression C,post-break,1,453.84,-172.19
+Linear Regression C,post-break,2,433.00,-163.87
+Linear Regression C,post-break,3,420.07,-150.48
+Linear Regression C,post-break,4,397.71,-137.68
+Linear Regression C,post-break,5,358.32,-125.63
+Linear Regression C,post-break,6,371.43,-110.55
+Linear Regression C,post-break,7,528.62,-93.48
+Linear Regression C,post-break,8,618.38,-133.88
+Linear Regression C,post-break,9,613.59,-240.42
+Linear Regression C,post-break,10,616.50,-365.25
+Linear Regression C,post-break,11,654.85,-470.33
+Linear Regression C,post-break,12,670.55,-529.95
+Linear Regression C,post-break,13,689.13,-553.51
+Linear Regression C,post-break,14,663.23,-529.82
+Linear Regression C,post-break,15,653.83,-467.92
+Linear Regression C,post-break,16,619.60,-363.87
+Linear Regression C,post-break,17,551.27,-233.98
+Linear Regression C,post-break,18,490.80,-167.01
+Linear Regression C,post-break,19,464.00,-159.00
+Linear Regression C,post-break,20,463.07,-193.73
+Linear Regression C,post-break,21,452.12,-223.58
+Linear Regression C,post-break,22,445.72,-221.47
+Linear Regression C,post-break,23,444.13,-206.40
+Linear Regression D,all,0,460.52,37.88
+Linear Regression D,all,1,443.17,52.03
+Linear Regression D,all,2,427.53,64.06
+Linear Regression D,all,3,416.78,77.83
+Linear Regression D,all,4,395.66,86.58
+Linear Regression D,all,5,338.02,86.74
+Linear Regression D,all,6,317.52,61.59
+Linear Regression D,all,7,484.03,11.67
+Linear Regression D,all,8,627.73,-58.98
+Linear Regression D,all,9,760.64,-146.46
+Linear Regression D,all,10,940.98,-236.86
+Linear Regression D,all,11,1162.00,-317.84
+Linear Regression D,all,12,1283.65,-396.60
+Linear Regression D,all,13,1350.97,-473.43
+Linear Regression D,all,14,1294.28,-457.76
+Linear Regression D,all,15,1138.76,-378.15
+Linear Regression D,all,16,934.05,-301.98
+Linear Regression D,all,17,681.16,-185.72
+Linear Regression D,all,18,515.13,-119.36
+Linear Regression D,all,19,428.22,-34.79
+Linear Regression D,all,20,400.87,-5.63
+Linear Regression D,all,21,403.22,-4.26
+Linear Regression D,all,22,408.07,11.12
+Linear Regression D,all,23,404.43,26.43
+Linear Regression D,pre-break,0,470.75,259.75
+Linear Regression D,pre-break,1,457.38,261.25
+Linear Regression D,pre-break,2,446.91,264.89
+Linear Regression D,pre-break,3,440.19,263.97
+Linear Regression D,pre-break,4,422.17,256.51
+Linear Regression D,pre-break,5,353.33,229.97
+Linear Regression D,pre-break,6,300.37,181.80
+Linear Regression D,pre-break,7,455.79,142.31
+Linear Regression D,pre-break,8,590.89,186.12
+Linear Regression D,pre-break,9,697.37,311.63
+Linear Regression D,pre-break,10,838.75,451.36
+Linear Regression D,pre-break,11,1015.92,568.34
+Linear Regression D,pre-break,12,1087.18,611.20
+Linear Regression D,pre-break,13,1068.16,596.82
+Linear Regression D,pre-break,14,995.39,608.26
+Linear Regression D,pre-break,15,872.97,551.00
+Linear Regression D,pre-break,16,710.18,414.57
+Linear Regression D,pre-break,17,543.24,262.05
+Linear Regression D,pre-break,18,404.60,163.09
+Linear Regression D,pre-break,19,371.64,144.57
+Linear Regression D,pre-break,20,364.61,166.92
+Linear Regression D,pre-break,21,380.40,202.96
+Linear Regression D,pre-break,22,402.07,257.47
+Linear Regression D,pre-break,23,400.65,270.62
+Linear Regression D,post-break,0,450.58,-177.86
+Linear Regression D,post-break,1,429.35,-151.42
+Linear Regression D,post-break,2,408.69,-131.22
+Linear Regression D,post-break,3,394.02,-103.17
+Linear Regression D,post-break,4,369.88,-78.65
+Linear Regression D,post-break,5,323.13,-52.53
+Linear Regression D,post-break,6,334.19,-55.30
+Linear Regression D,post-break,7,511.49,-115.36
+Linear Regression D,post-break,8,663.55,-297.31
+Linear Regression D,post-break,9,822.17,-591.88
+Linear Regression D,post-break,10,1040.38,-906.06
+Linear Regression D,post-break,11,1304.05,-1179.55
+Linear Regression D,post-break,12,1474.70,-1376.57
+Linear Regression D,post-break,13,1625.95,-1514.12
+Linear Regression D,post-break,14,1584.91,-1494.33
+Linear Regression D,post-break,15,1397.21,-1281.63
+Linear Regression D,post-break,16,1151.73,-998.73
+Linear Regression D,post-break,17,815.27,-621.12
+Linear Regression D,post-break,18,622.61,-394.01
+Linear Regression D,post-break,19,483.24,-209.21
+Linear Regression D,post-break,20,436.13,-173.41
+Linear Regression D,post-break,21,425.42,-205.76
+Linear Regression D,post-break,22,413.90,-228.43
+Linear Regression D,post-break,23,408.10,-211.02
+Polynomial LR D,all,0,427.32,48.83
+Polynomial LR D,all,1,417.01,62.27
+Polynomial LR D,all,2,404.01,71.21
+Polynomial LR D,all,3,393.12,82.06
+Polynomial LR D,all,4,375.62,87.85
+Polynomial LR D,all,5,326.28,84.28
+Polynomial LR D,all,6,311.30,58.99
+Polynomial LR D,all,7,465.73,13.03
+Polynomial LR D,all,8,612.79,-46.64
+Polynomial LR D,all,9,759.85,-121.34
+Polynomial LR D,all,10,924.15,-199.40
+Polynomial LR D,all,11,1116.34,-271.77
+Polynomial LR D,all,12,1222.56,-346.81
+Polynomial LR D,all,13,1260.49,-420.77
+Polynomial LR D,all,14,1180.33,-401.61
+Polynomial LR D,all,15,1022.02,-317.74
+Polynomial LR D,all,16,818.14,-246.69
+Polynomial LR D,all,17,592.35,-136.95
+Polynomial LR D,all,18,431.41,-78.76
+Polynomial LR D,all,19,338.82,3.16
+Polynomial LR D,all,20,315.02,25.80
+Polynomial LR D,all,21,333.26,25.39
+Polynomial LR D,all,22,348.57,36.65
+Polynomial LR D,all,23,354.07,46.36
+Polynomial LR D,pre-break,0,450.67,275.55
+Polynomial LR D,pre-break,1,445.62,282.41
+Polynomial LR D,pre-break,2,437.58,288.42
+Polynomial LR D,pre-break,3,429.38,288.38
+Polynomial LR D,pre-break,4,411.90,284.03
+Polynomial LR D,pre-break,5,350.35,257.98
+Polynomial LR D,pre-break,6,294.89,219.25
+Polynomial LR D,pre-break,7,426.83,196.80
+Polynomial LR D,pre-break,8,558.80,256.85
+Polynomial LR D,pre-break,9,681.00,380.09
+Polynomial LR D,pre-break,10,822.72,494.38
+Polynomial LR D,pre-break,11,991.31,577.16
+Polynomial LR D,pre-break,12,1052.38,585.60
+Polynomial LR D,pre-break,13,1019.35,543.41
+Polynomial LR D,pre-break,14,929.79,540.44
+Polynomial LR D,pre-break,15,807.32,480.09
+Polynomial LR D,pre-break,16,635.50,350.91
+Polynomial LR D,pre-break,17,481.29,214.00
+Polynomial LR D,pre-break,18,347.62,122.78
+Polynomial LR D,pre-break,19,310.54,113.04
+Polynomial LR D,pre-break,20,298.76,144.58
+Polynomial LR D,pre-break,21,321.76,197.56
+Polynomial LR D,pre-break,22,351.36,266.53
+Polynomial LR D,pre-break,23,361.93,283.82
+Polynomial LR D,post-break,0,404.62,-171.64
+Polynomial LR D,post-break,1,389.19,-151.78
+Polynomial LR D,post-break,2,371.37,-139.99
+Polynomial LR D,post-break,3,357.86,-118.55
+Polynomial LR D,post-break,4,340.35,-102.91
+Polynomial LR D,post-break,5,302.87,-84.61
+Polynomial LR D,post-break,6,327.25,-96.84
+Polynomial LR D,post-break,7,503.56,-165.67
+Polynomial LR D,post-break,8,665.28,-341.75
+Polynomial LR D,post-break,9,836.51,-608.91
+Polynomial LR D,post-break,10,1022.77,-874.01
+Polynomial LR D,post-break,11,1237.93,-1097.25
+Polynomial LR D,post-break,12,1388.03,-1253.46
+Polynomial LR D,post-break,13,1494.98,-1358.32
+Polynomial LR D,post-break,14,1423.96,-1317.64
+Polynomial LR D,post-break,15,1230.78,-1093.53
+Polynomial LR D,post-break,16,995.73,-827.79
+Polynomial LR D,post-break,17,700.34,-478.21
+Polynomial LR D,post-break,18,512.89,-274.73
+Polynomial LR D,post-break,19,366.33,-103.69
+Polynomial LR D,post-break,20,330.83,-89.70
+Polynomial LR D,post-break,21,344.44,-142.02
+Polynomial LR D,post-break,22,345.86,-186.87
+Polynomial LR D,post-break,23,346.43,-184.55
+Random Forest C,all,0,260.86,25.21
+Random Forest C,all,1,252.28,57.02
+Random Forest C,all,2,273.64,89.27
+Random Forest C,all,3,281.17,113.63
+Random Forest C,all,4,281.11,115.18
+Random Forest C,all,5,256.14,67.31
+Random Forest C,all,6,322.89,29.70
+Random Forest C,all,7,447.82,-44.66
+Random Forest C,all,8,577.23,-137.86
+Random Forest C,all,9,707.05,-187.40
+Random Forest C,all,10,835.66,-188.83
+Random Forest C,all,11,928.65,-184.27
+Random Forest C,all,12,969.47,-175.33
+Random Forest C,all,13,965.06,-179.53
+Random Forest C,all,14,898.80,-164.61
+Random Forest C,all,15,794.12,-167.60
+Random Forest C,all,16,669.70,-165.58
+Random Forest C,all,17,583.00,-210.11
+Random Forest C,all,18,442.22,-173.93
+Random Forest C,all,19,391.38,-124.45
+Random Forest C,all,20,376.16,-104.41
+Random Forest C,all,21,352.50,-64.96
+Random Forest C,all,22,300.56,-28.55
+Random Forest C,all,23,279.20,-0.97
+Random Forest C,pre-break,0,249.99,35.25
+Random Forest C,pre-break,1,258.21,87.63
+Random Forest C,pre-break,2,303.61,155.39
+Random Forest C,pre-break,3,334.54,197.10
+Random Forest C,pre-break,4,336.03,199.00
+Random Forest C,pre-break,5,271.65,103.11
+Random Forest C,pre-break,6,328.13,58.34
+Random Forest C,pre-break,7,412.82,34.96
+Random Forest C,pre-break,8,523.67,5.98
+Random Forest C,pre-break,9,749.60,-22.26
+Random Forest C,pre-break,10,1039.09,-4.00
+Random Forest C,pre-break,11,1254.58,8.06
+Random Forest C,pre-break,12,1369.59,23.46
+Random Forest C,pre-break,13,1342.52,33.90
+Random Forest C,pre-break,14,1229.54,33.49
+Random Forest C,pre-break,15,1013.97,-10.01
+Random Forest C,pre-break,16,762.86,-52.64
+Random Forest C,pre-break,17,567.78,-91.42
+Random Forest C,pre-break,18,385.97,-93.54
+Random Forest C,pre-break,19,338.40,-31.81
+Random Forest C,pre-break,20,337.36,-3.55
+Random Forest C,pre-break,21,345.46,35.95
+Random Forest C,pre-break,22,300.44,49.65
+Random Forest C,pre-break,23,277.60,28.79
+Random Forest C,post-break,0,271.44,15.44
+Random Forest C,post-break,1,246.50,27.25
+Random Forest C,post-break,2,244.49,24.97
+Random Forest C,post-break,3,229.27,32.47
+Random Forest C,post-break,4,227.71,33.68
+Random Forest C,post-break,5,241.07,32.49
+Random Forest C,post-break,6,317.80,1.85
+Random Forest C,post-break,7,481.86,-122.09
+Random Forest C,post-break,8,629.31,-277.73
+Random Forest C,post-break,9,665.67,-347.97
+Random Forest C,post-break,10,637.85,-368.56
+Random Forest C,post-break,11,611.72,-371.29
+Random Forest C,post-break,12,580.40,-368.62
+Random Forest C,post-break,13,598.03,-387.06
+Random Forest C,post-break,14,577.19,-357.23
+Random Forest C,post-break,15,580.35,-320.84
+Random Forest C,post-break,16,579.11,-275.40
+Random Forest C,post-break,17,597.80,-325.53
+Random Forest C,post-break,18,496.92,-252.09
+Random Forest C,post-break,19,442.89,-214.54
+Random Forest C,post-break,20,413.89,-202.49
+Random Forest C,post-break,21,359.35,-163.08
+Random Forest C,post-break,22,300.67,-104.59
+Random Forest C,post-break,23,280.75,-29.91
+Random Forest D,all,0,260.61,19.91
+Random Forest D,all,1,249.91,46.60
+Random Forest D,all,2,252.84,82.56
+Random Forest D,all,3,260.16,113.40
+Random Forest D,all,4,265.73,115.16
+Random Forest D,all,5,261.91,79.77
+Random Forest D,all,6,337.16,79.92
+Random Forest D,all,7,426.55,119.72
+Random Forest D,all,8,572.03,34.22
+Random Forest D,all,9,789.95,-226.89
+Random Forest D,all,10,1002.89,-403.54
+Random Forest D,all,11,1203.68,-515.07
+Random Forest D,all,12,1284.11,-580.66
+Random Forest D,all,13,1325.27,-639.87
+Random Forest D,all,14,1258.13,-605.65
+Random Forest D,all,15,1146.00,-552.25
+Random Forest D,all,16,962.52,-510.52
+Random Forest D,all,17,779.26,-490.44
+Random Forest D,all,18,542.11,-289.16
+Random Forest D,all,19,394.90,-90.69
+Random Forest D,all,20,359.71,-16.24
+Random Forest D,all,21,345.68,2.63
+Random Forest D,all,22,304.17,4.49
+Random Forest D,all,23,282.28,8.23
+Random Forest D,pre-break,0,253.71,27.73
+Random Forest D,pre-break,1,255.62,76.67
+Random Forest D,pre-break,2,286.00,135.53
+Random Forest D,pre-break,3,319.38,183.31
+Random Forest D,pre-break,4,328.12,186.49
+Random Forest D,pre-break,5,285.81,103.22
+Random Forest D,pre-break,6,346.58,79.69
+Random Forest D,pre-break,7,447.84,174.27
+Random Forest D,pre-break,8,558.23,304.84
+Random Forest D,pre-break,9,685.42,280.25
+Random Forest D,pre-break,10,880.17,259.39
+Random Forest D,pre-break,11,1043.63,299.23
+Random Forest D,pre-break,12,1112.09,288.30
+Random Forest D,pre-break,13,1088.28,273.02
+Random Forest D,pre-break,14,1001.31,293.73
+Random Forest D,pre-break,15,892.31,260.83
+Random Forest D,pre-break,16,685.64,160.57
+Random Forest D,pre-break,17,495.89,40.96
+Random Forest D,pre-break,18,377.80,24.03
+Random Forest D,pre-break,19,355.13,63.53
+Random Forest D,pre-break,20,346.96,79.05
+Random Forest D,pre-break,21,356.43,76.76
+Random Forest D,pre-break,22,313.98,58.47
+Random Forest D,pre-break,23,283.85,33.84
+Random Forest D,post-break,0,267.32,12.31
+Random Forest D,post-break,1,244.36,17.36
+Random Forest D,post-break,2,220.60,31.06
+Random Forest D,post-break,3,202.58,45.43
+Random Forest D,post-break,4,205.06,45.80
+Random Forest D,post-break,5,238.67,56.97
+Random Forest D,post-break,6,328.00,80.14
+Random Forest D,post-break,7,405.85,66.68
+Random Forest D,post-break,8,585.46,-228.93
+Random Forest D,post-break,9,891.60,-720.01
+Random Forest D,post-break,10,1122.22,-1048.16
+Random Forest D,post-break,11,1359.31,-1306.88
+Random Forest D,post-break,12,1451.37,-1425.61
+Random Forest D,post-break,13,1555.71,-1527.53
+Random Forest D,post-break,14,1507.85,-1480.20
+Random Forest D,post-break,15,1392.69,-1342.87
+Random Forest D,post-break,16,1231.76,-1163.08
+Random Forest D,post-break,17,1054.80,-1007.16
+Random Forest D,post-break,18,701.88,-593.70
+Random Forest D,post-break,19,433.57,-240.65
+Random Forest D,post-break,20,372.11,-108.89
+Random Forest D,post-break,21,335.22,-69.45
+Random Forest D,post-break,22,294.63,-48.01
+Random Forest D,post-break,23,280.75,-16.67
+XGBoost A,all,0,311.84,20.88
+XGBoost A,all,1,298.61,30.16
+XGBoost A,all,2,302.47,57.72
+XGBoost A,all,3,305.57,71.62
+XGBoost A,all,4,300.50,72.02
+XGBoost A,all,5,276.70,33.09
+XGBoost A,all,6,336.04,-1.47
+XGBoost A,all,7,461.21,-70.63
+XGBoost A,all,8,555.13,-140.61
+XGBoost A,all,9,676.46,-193.95
+XGBoost A,all,10,808.51,-228.92
+XGBoost A,all,11,904.96,-249.04
+XGBoost A,all,12,951.64,-269.24
+XGBoost A,all,13,955.36,-293.24
+XGBoost A,all,14,889.40,-268.29
+XGBoost A,all,15,794.27,-223.84
+XGBoost A,all,16,669.36,-141.18
+XGBoost A,all,17,566.89,-118.48
+XGBoost A,all,18,459.61,-103.05
+XGBoost A,all,19,409.08,-76.67
+XGBoost A,all,20,408.11,-78.16
+XGBoost A,all,21,390.48,-75.45
+XGBoost A,all,22,338.12,-8.67
+XGBoost A,all,23,310.92,6.15
+XGBoost A,pre-break,0,301.19,26.61
+XGBoost A,pre-break,1,299.88,49.98
+XGBoost A,pre-break,2,329.84,101.59
+XGBoost A,pre-break,3,348.47,114.37
+XGBoost A,pre-break,4,344.61,115.17
+XGBoost A,pre-break,5,298.77,58.63
+XGBoost A,pre-break,6,331.18,11.47
+XGBoost A,pre-break,7,436.49,-63.46
+XGBoost A,pre-break,8,521.04,-60.54
+XGBoost A,pre-break,9,731.64,-86.08
+XGBoost A,pre-break,10,1000.19,-134.93
+XGBoost A,pre-break,11,1223.85,-177.85
+XGBoost A,pre-break,12,1351.11,-197.26
+XGBoost A,pre-break,13,1331.43,-211.59
+XGBoost A,pre-break,14,1226.96,-193.04
+XGBoost A,pre-break,15,1021.48,-152.83
+XGBoost A,pre-break,16,767.35,-61.00
+XGBoost A,pre-break,17,541.54,-41.06
+XGBoost A,pre-break,18,409.93,-48.56
+XGBoost A,pre-break,19,377.99,-29.21
+XGBoost A,pre-break,20,377.44,-27.16
+XGBoost A,pre-break,21,361.94,-0.99
+XGBoost A,pre-break,22,327.07,37.46
+XGBoost A,pre-break,23,297.61,25.94
+XGBoost A,post-break,0,322.20,15.31
+XGBoost A,post-break,1,297.37,10.89
+XGBoost A,post-break,2,275.86,15.07
+XGBoost A,post-break,3,263.85,30.05
+XGBoost A,post-break,4,257.62,30.06
+XGBoost A,post-break,5,255.24,8.27
+XGBoost A,post-break,6,340.77,-14.05
+XGBoost A,post-break,7,485.25,-77.60
+XGBoost A,post-break,8,588.29,-218.46
+XGBoost A,post-break,9,622.80,-298.84
+XGBoost A,post-break,10,622.13,-320.32
+XGBoost A,post-break,11,594.88,-318.27
+XGBoost A,post-break,12,563.20,-339.22
+XGBoost A,post-break,13,589.67,-372.63
+XGBoost A,post-break,14,561.17,-341.47
+XGBoost A,post-break,15,573.33,-292.90
+XGBoost A,post-break,16,574.07,-219.15
+XGBoost A,post-break,17,591.54,-193.77
+XGBoost A,post-break,18,507.92,-156.02
+XGBoost A,post-break,19,439.32,-122.80
+XGBoost A,post-break,20,437.94,-127.75
+XGBoost A,post-break,21,418.23,-147.86
+XGBoost A,post-break,22,348.87,-53.52
+XGBoost A,post-break,23,323.85,-13.09
+XGBoost C,all,0,292.17,26.46
+XGBoost C,all,1,290.70,43.32
+XGBoost C,all,2,302.33,84.65
+XGBoost C,all,3,305.77,110.87
+XGBoost C,all,4,288.11,108.22
+XGBoost C,all,5,247.42,58.79
+XGBoost C,all,6,308.14,-3.91
+XGBoost C,all,7,447.86,-95.98
+XGBoost C,all,8,554.84,-168.53
+XGBoost C,all,9,691.66,-216.01
+XGBoost C,all,10,818.47,-244.66
+XGBoost C,all,11,923.48,-238.07
+XGBoost C,all,12,964.27,-211.32
+XGBoost C,all,13,959.94,-209.54
+XGBoost C,all,14,881.03,-184.93
+XGBoost C,all,15,773.49,-175.03
+XGBoost C,all,16,650.90,-152.56
+XGBoost C,all,17,544.45,-155.57
+XGBoost C,all,18,412.00,-107.57
+XGBoost C,all,19,367.92,-68.58
+XGBoost C,all,20,382.67,-97.16
+XGBoost C,all,21,375.37,-101.01
+XGBoost C,all,22,319.03,-41.14
+XGBoost C,all,23,293.94,-6.47
+XGBoost C,pre-break,0,267.81,43.66
+XGBoost C,pre-break,1,286.16,84.49
+XGBoost C,pre-break,2,330.42,166.18
+XGBoost C,pre-break,3,347.63,192.61
+XGBoost C,pre-break,4,330.22,191.44
+XGBoost C,pre-break,5,261.58,104.16
+XGBoost C,pre-break,6,296.11,7.08
+XGBoost C,pre-break,7,399.58,-58.74
+XGBoost C,pre-break,8,497.50,-59.49
+XGBoost C,pre-break,9,739.43,-64.73
+XGBoost C,pre-break,10,1005.49,-77.83
+XGBoost C,pre-break,11,1231.39,-45.86
+XGBoost C,pre-break,12,1337.01,20.03
+XGBoost C,pre-break,13,1318.92,30.16
+XGBoost C,pre-break,14,1199.28,26.04
+XGBoost C,pre-break,15,975.40,9.29
+XGBoost C,pre-break,16,715.53,28.44
+XGBoost C,pre-break,17,499.13,35.62
+XGBoost C,pre-break,18,347.02,-8.91
+XGBoost C,pre-break,19,323.62,15.04
+XGBoost C,pre-break,20,340.91,-1.92
+XGBoost C,pre-break,21,327.55,15.96
+XGBoost C,pre-break,22,286.32,27.65
+XGBoost C,pre-break,23,258.68,27.67
+XGBoost C,post-break,0,315.86,9.73
+XGBoost C,post-break,1,295.12,3.29
+XGBoost C,post-break,2,275.02,5.37
+XGBoost C,post-break,3,265.07,31.39
+XGBoost C,post-break,4,247.16,27.29
+XGBoost C,post-break,5,233.66,14.67
+XGBoost C,post-break,6,319.83,-14.60
+XGBoost C,post-break,7,494.81,-132.20
+XGBoost C,post-break,8,610.61,-274.56
+XGBoost C,post-break,9,645.20,-363.10
+XGBoost C,post-break,10,636.63,-406.88
+XGBoost C,post-break,11,624.07,-424.97
+XGBoost C,post-break,12,601.82,-436.27
+XGBoost C,post-break,13,610.87,-442.62
+XGBoost C,post-break,14,571.57,-390.07
+XGBoost C,post-break,15,577.17,-354.26
+XGBoost C,post-break,16,588.06,-328.57
+XGBoost C,post-break,17,588.51,-341.48
+XGBoost C,post-break,18,475.18,-203.51
+XGBoost C,post-break,19,411.00,-149.88
+XGBoost C,post-break,20,423.27,-189.77
+XGBoost C,post-break,21,421.86,-214.75
+XGBoost C,post-break,22,350.84,-108.03
+XGBoost C,post-break,23,328.24,-39.68
+XGBoost D,all,0,259.02,19.08
+XGBoost D,all,1,250.28,47.49
+XGBoost D,all,2,260.36,88.43
+XGBoost D,all,3,262.37,117.56
+XGBoost D,all,4,255.08,117.08
+XGBoost D,all,5,249.77,55.42
+XGBoost D,all,6,307.83,10.46
+XGBoost D,all,7,431.32,-57.64
+XGBoost D,all,8,606.01,-118.39
+XGBoost D,all,9,845.91,-293.16
+XGBoost D,all,10,1044.09,-413.57
+XGBoost D,all,11,1238.18,-482.46
+XGBoost D,all,12,1316.31,-551.16
+XGBoost D,all,13,1354.27,-592.79
+XGBoost D,all,14,1291.19,-597.02
+XGBoost D,all,15,1164.32,-554.77
+XGBoost D,all,16,961.64,-484.43
+XGBoost D,all,17,729.83,-359.73
+XGBoost D,all,18,524.62,-250.27
+XGBoost D,all,19,367.75,-104.43
+XGBoost D,all,20,322.35,-37.69
+XGBoost D,all,21,328.88,-27.64
+XGBoost D,all,22,292.54,-34.35
+XGBoost D,all,23,266.73,-1.43
+XGBoost D,pre-break,0,253.74,26.79
+XGBoost D,pre-break,1,253.99,68.17
+XGBoost D,pre-break,2,292.46,150.35
+XGBoost D,pre-break,3,314.78,193.28
+XGBoost D,pre-break,4,307.36,194.19
+XGBoost D,pre-break,5,248.45,72.78
+XGBoost D,pre-break,6,308.95,38.26
+XGBoost D,pre-break,7,418.88,35.85
+XGBoost D,pre-break,8,517.48,222.49
+XGBoost D,pre-break,9,676.48,294.33
+XGBoost D,pre-break,10,835.82,352.46
+XGBoost D,pre-break,11,997.24,456.97
+XGBoost D,pre-break,12,1023.78,454.18
+XGBoost D,pre-break,13,1011.02,455.13
+XGBoost D,pre-break,14,937.29,423.63
+XGBoost D,pre-break,15,828.17,330.79
+XGBoost D,pre-break,16,627.51,254.94
+XGBoost D,pre-break,17,452.50,211.17
+XGBoost D,pre-break,18,358.64,78.87
+XGBoost D,pre-break,19,332.39,20.22
+XGBoost D,pre-break,20,326.99,-10.88
+XGBoost D,pre-break,21,324.65,0.18
+XGBoost D,pre-break,22,289.43,5.71
+XGBoost D,pre-break,23,257.96,16.30
+XGBoost D,post-break,0,264.16,11.57
+XGBoost D,post-break,1,246.68,27.37
+XGBoost D,post-break,2,229.13,28.21
+XGBoost D,post-break,3,211.40,43.92
+XGBoost D,post-break,4,204.24,42.10
+XGBoost D,post-break,5,251.04,38.55
+XGBoost D,post-break,6,306.74,-16.58
+XGBoost D,post-break,7,443.41,-148.55
+XGBoost D,post-break,8,692.10,-449.85
+XGBoost D,post-break,9,1010.66,-864.43
+XGBoost D,post-break,10,1246.61,-1158.43
+XGBoost D,post-break,11,1472.46,-1395.94
+XGBoost D,post-break,12,1600.75,-1528.72
+XGBoost D,post-break,13,1688.03,-1611.76
+XGBoost D,post-break,14,1635.32,-1589.47
+XGBoost D,post-break,15,1491.18,-1415.86
+XGBoost D,post-break,16,1286.53,-1203.37
+XGBoost D,post-break,17,999.51,-914.86
+XGBoost D,post-break,18,686.02,-570.31
+XGBoost D,post-break,19,402.13,-225.63
+XGBoost D,post-break,20,317.85,-63.76
+XGBoost D,post-break,21,333.00,-54.70
+XGBoost D,post-break,22,295.55,-73.30
+XGBoost D,post-break,23,275.26,-18.66
+SARIMA A,all,0,202.70,6.09
+SARIMA A,all,1,189.82,5.97
+SARIMA A,all,2,185.39,5.01
+SARIMA A,all,3,185.58,4.25
+SARIMA A,all,4,190.01,4.25
+SARIMA A,all,5,206.55,5.16
+SARIMA A,all,6,272.40,6.20
+SARIMA A,all,7,361.41,19.03
+SARIMA A,all,8,439.60,19.93
+SARIMA A,all,9,545.69,12.09
+SARIMA A,all,10,694.50,7.92
+SARIMA A,all,11,839.09,0.48
+SARIMA A,all,12,922.97,-0.63
+SARIMA A,all,13,930.96,3.09
+SARIMA A,all,14,863.69,9.20
+SARIMA A,all,15,755.92,16.26
+SARIMA A,all,16,610.95,12.53
+SARIMA A,all,17,503.94,9.60
+SARIMA A,all,18,412.84,-3.17
+SARIMA A,all,19,366.95,-10.45
+SARIMA A,all,20,339.49,-3.46
+SARIMA A,all,21,309.67,2.07
+SARIMA A,all,22,284.28,5.13
+SARIMA A,all,23,267.83,4.50
+SARIMA A,pre-break,0,193.16,15.86
+SARIMA A,pre-break,1,177.16,13.52
+SARIMA A,pre-break,2,174.01,10.34
+SARIMA A,pre-break,3,181.02,9.19
+SARIMA A,pre-break,4,192.82,8.49
+SARIMA A,pre-break,5,210.30,9.81
+SARIMA A,pre-break,6,254.88,15.48
+SARIMA A,pre-break,7,317.93,42.72
+SARIMA A,pre-break,8,420.66,55.57
+SARIMA A,pre-break,9,626.03,61.59
+SARIMA A,pre-break,10,918.99,65.20
+SARIMA A,pre-break,11,1199.04,52.49
+SARIMA A,pre-break,12,1368.76,53.46
+SARIMA A,pre-break,13,1368.51,58.78
+SARIMA A,pre-break,14,1245.61,69.23
+SARIMA A,pre-break,15,1010.18,83.50
+SARIMA A,pre-break,16,718.25,75.59
+SARIMA A,pre-break,17,504.23,68.41
+SARIMA A,pre-break,18,367.72,59.32
+SARIMA A,pre-break,19,333.47,45.05
+SARIMA A,pre-break,20,319.14,36.41
+SARIMA A,pre-break,21,307.51,29.94
+SARIMA A,pre-break,22,284.67,23.56
+SARIMA A,pre-break,23,262.38,16.45
+SARIMA A,post-break,0,211.98,-3.41
+SARIMA A,post-break,1,202.13,-1.38
+SARIMA A,post-break,2,196.47,-0.18
+SARIMA A,post-break,3,190.03,-0.56
+SARIMA A,post-break,4,187.28,0.13
+SARIMA A,post-break,5,202.91,0.64
+SARIMA A,post-break,6,289.44,-2.82
+SARIMA A,post-break,7,403.68,-4.00
+SARIMA A,post-break,8,458.02,-14.72
+SARIMA A,post-break,9,467.58,-36.05
+SARIMA A,post-break,10,476.20,-47.78
+SARIMA A,post-break,11,489.08,-50.09
+SARIMA A,post-break,12,489.50,-53.22
+SARIMA A,post-break,13,505.50,-51.06
+SARIMA A,post-break,14,492.33,-49.17
+SARIMA A,post-break,15,508.68,-49.12
+SARIMA A,post-break,16,506.62,-48.78
+SARIMA A,post-break,17,503.66,-47.59
+SARIMA A,post-break,18,456.71,-63.93
+SARIMA A,post-break,19,399.50,-64.41
+SARIMA A,post-break,20,359.27,-42.23
+SARIMA A,post-break,21,311.77,-25.03
+SARIMA A,post-break,22,283.90,-12.80
+SARIMA A,post-break,23,273.13,-7.12
+SARIMAX C,all,0,204.84,4.90
+SARIMAX C,all,1,193.05,4.68
+SARIMAX C,all,2,189.75,3.59
+SARIMAX C,all,3,187.67,2.69
+SARIMAX C,all,4,190.64,2.63
+SARIMAX C,all,5,206.46,3.64
+SARIMAX C,all,6,267.78,4.71
+SARIMAX C,all,7,356.37,17.43
+SARIMAX C,all,8,442.12,18.14
+SARIMAX C,all,9,549.88,10.31
+SARIMAX C,all,10,699.43,6.40
+SARIMAX C,all,11,841.75,-1.01
+SARIMAX C,all,12,922.55,-1.89
+SARIMAX C,all,13,929.77,2.14
+SARIMAX C,all,14,860.49,8.26
+SARIMAX C,all,15,751.29,15.44
+SARIMAX C,all,16,605.78,11.37
+SARIMAX C,all,17,495.42,8.32
+SARIMAX C,all,18,402.75,-4.48
+SARIMAX C,all,19,358.64,-11.71
+SARIMAX C,all,20,335.06,-4.69
+SARIMAX C,all,21,307.24,0.72
+SARIMAX C,all,22,283.58,3.77
+SARIMAX C,all,23,268.57,3.14
+SARIMAX C,pre-break,0,174.48,11.82
+SARIMAX C,pre-break,1,158.78,9.53
+SARIMAX C,pre-break,2,157.51,6.27
+SARIMAX C,pre-break,3,160.05,4.89
+SARIMAX C,pre-break,4,169.06,4.13
+SARIMAX C,pre-break,5,187.64,5.56
+SARIMAX C,pre-break,6,225.66,11.25
+SARIMAX C,pre-break,7,289.46,38.17
+SARIMAX C,pre-break,8,411.08,50.29
+SARIMAX C,pre-break,9,625.08,56.20
+SARIMAX C,pre-break,10,923.71,60.54
+SARIMAX C,pre-break,11,1198.80,48.11
+SARIMAX C,pre-break,12,1362.57,49.62
+SARIMAX C,pre-break,13,1359.61,55.26
+SARIMAX C,pre-break,14,1231.15,65.55
+SARIMAX C,pre-break,15,990.41,79.90
+SARIMAX C,pre-break,16,695.91,71.32
+SARIMAX C,pre-break,17,480.38,63.68
+SARIMAX C,pre-break,18,339.57,54.47
+SARIMAX C,pre-break,19,304.00,39.87
+SARIMAX C,pre-break,20,291.54,30.87
+SARIMAX C,pre-break,21,278.54,24.23
+SARIMAX C,pre-break,22,255.43,17.93
+SARIMAX C,pre-break,23,235.47,10.87
+SARIMAX C,post-break,0,234.35,-1.82
+SARIMAX C,post-break,1,226.37,-0.02
+SARIMAX C,post-break,2,221.11,0.99
+SARIMAX C,post-break,3,214.52,0.54
+SARIMAX C,post-break,4,211.63,1.17
+SARIMAX C,post-break,5,224.76,1.77
+SARIMAX C,post-break,6,308.73,-1.65
+SARIMAX C,post-break,7,421.44,-2.74
+SARIMAX C,post-break,8,472.30,-13.13
+SARIMAX C,post-break,9,476.77,-34.31
+SARIMAX C,post-break,10,481.35,-46.24
+SARIMAX C,post-break,11,494.57,-48.78
+SARIMAX C,post-break,12,494.68,-51.97
+SARIMAX C,post-break,13,511.81,-49.51
+SARIMAX C,post-break,14,500.07,-47.44
+SARIMAX C,post-break,15,518.78,-47.23
+SARIMAX C,post-break,16,518.14,-46.91
+SARIMAX C,post-break,17,510.05,-45.51
+SARIMAX C,post-break,18,464.19,-61.79
+SARIMAX C,post-break,19,411.77,-61.87
+SARIMAX C,post-break,20,377.38,-39.26
+SARIMAX C,post-break,21,335.16,-22.15
+SARIMAX C,post-break,22,310.96,-10.00
+SARIMAX C,post-break,23,300.75,-4.37
+SARIMAX D,all,0,208.47,4.38
+SARIMAX D,all,1,197.26,4.13
+SARIMAX D,all,2,194.94,2.98
+SARIMAX D,all,3,192.07,2.00
+SARIMAX D,all,4,194.73,1.93
+SARIMAX D,all,5,209.69,3.02
+SARIMAX D,all,6,268.92,4.03
+SARIMAX D,all,7,354.69,16.60
+SARIMAX D,all,8,436.41,17.33
+SARIMAX D,all,9,537.37,9.72
+SARIMAX D,all,10,681.07,5.84
+SARIMAX D,all,11,819.29,-1.04
+SARIMAX D,all,12,896.79,-1.76
+SARIMAX D,all,13,907.21,2.48
+SARIMAX D,all,14,837.63,8.93
+SARIMAX D,all,15,730.15,15.78
+SARIMAX D,all,16,586.71,11.47
+SARIMAX D,all,17,477.23,8.51
+SARIMAX D,all,18,391.38,-4.38
+SARIMAX D,all,19,353.46,-11.92
+SARIMAX D,all,20,334.29,-5.03
+SARIMAX D,all,21,309.64,0.31
+SARIMAX D,all,22,286.90,3.29
+SARIMAX D,all,23,272.53,2.73
+SARIMAX D,pre-break,0,171.89,10.34
+SARIMAX D,pre-break,1,156.45,8.11
+SARIMAX D,pre-break,2,156.15,4.85
+SARIMAX D,pre-break,3,157.60,3.36
+SARIMAX D,pre-break,4,166.22,2.58
+SARIMAX D,pre-break,5,183.80,4.09
+SARIMAX D,pre-break,6,221.61,9.53
+SARIMAX D,pre-break,7,284.51,35.67
+SARIMAX D,pre-break,8,407.57,47.23
+SARIMAX D,pre-break,9,617.01,53.17
+SARIMAX D,pre-break,10,906.58,57.54
+SARIMAX D,pre-break,11,1172.71,45.80
+SARIMAX D,pre-break,12,1327.46,46.91
+SARIMAX D,pre-break,13,1322.02,52.18
+SARIMAX D,pre-break,14,1193.83,63.45
+SARIMAX D,pre-break,15,960.93,77.33
+SARIMAX D,pre-break,16,674.01,68.73
+SARIMAX D,pre-break,17,466.07,61.36
+SARIMAX D,pre-break,18,330.59,52.27
+SARIMAX D,pre-break,19,296.52,37.60
+SARIMAX D,pre-break,20,284.74,28.82
+SARIMAX D,pre-break,21,272.39,22.27
+SARIMAX D,pre-break,22,249.63,15.93
+SARIMAX D,pre-break,23,230.17,8.98
+SARIMAX D,post-break,0,244.05,-1.41
+SARIMAX D,post-break,1,236.94,0.26
+SARIMAX D,post-break,2,232.65,1.17
+SARIMAX D,post-break,3,225.58,0.68
+SARIMAX D,post-break,4,222.46,1.29
+SARIMAX D,post-break,5,234.86,1.98
+SARIMAX D,post-break,6,314.93,-1.33
+SARIMAX D,post-break,7,422.93,-1.94
+SARIMAX D,post-break,8,464.47,-11.75
+SARIMAX D,post-break,9,459.94,-32.54
+SARIMAX D,post-break,10,461.80,-44.43
+SARIMAX D,post-break,11,475.64,-46.60
+SARIMAX D,post-break,12,478.02,-49.10
+SARIMAX D,post-break,13,503.86,-45.85
+SARIMAX D,post-break,14,491.26,-44.08
+SARIMAX D,post-break,15,505.73,-44.07
+SARIMAX D,post-break,16,501.83,-44.20
+SARIMAX D,post-break,17,488.09,-42.88
+SARIMAX D,post-break,18,450.50,-59.47
+SARIMAX D,post-break,19,408.82,-60.07
+SARIMAX D,post-break,20,382.46,-37.95
+SARIMAX D,post-break,21,345.86,-21.05
+SARIMAX D,post-break,22,323.13,-9.00
+SARIMAX D,post-break,23,313.72,-3.35

@@ -1,0 +1,7 @@
+source,variable,hours,mae,bias,mean_forecast,mean_observed
+"reforecast, Feb-Jun 2021-2023",temperature (C),10728,1.0987,-0.1866,10.2330,10.4196
+"reforecast, Feb-Jun 2021-2023",relative humidity (%),10728,7.4404,2.9909,76.7994,73.8084
+"reforecast, Feb-Jun 2021-2023",radiation (W/m2),10728,40.7232,-6.0975,159.8771,165.9746
+"operational, Feb-Jun 2026",temperature (C),3576,1.1663,-0.0632,11.6437,11.7070
+"operational, Feb-Jun 2026",relative humidity (%),3576,7.5271,1.2851,76.0409,74.7559
+"operational, Feb-Jun 2026",radiation (W/m2),3576,41.8304,-14.2952,159.2624,173.5575

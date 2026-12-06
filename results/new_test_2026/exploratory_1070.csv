@@ -1,0 +1,3 @@
+reference,candidate,gain_mw,ci_low_mw,ci_high_mw,dm_stat,dm_p,n_days,contrast,status
+XGBoost D~,SARIMAX D,26.8091,-11.6358,77.8083,1.1147,0.2668,146,SARIMAX D against the anchored XGBoost D~,"not pre-registered, descriptive"
+XGBoost D~,XGBoost C~,-1.4393,-48.3625,37.3533,-0.0660,0.9475,146,anchored XGBoost without humidity and radiation (C~) against D~,"not pre-registered, descriptive"

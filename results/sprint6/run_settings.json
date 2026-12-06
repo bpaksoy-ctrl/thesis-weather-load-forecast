@@ -1,0 +1,15 @@
+{
+  "repeats": 20,
+  "seeds": "all",
+  "folds": "all",
+  "heldout": true,
+  "permutation_seed": 2026,
+  "ale_bins": 20,
+  "models": [
+    "XGBoost D",
+    "SARIMAX D",
+    "Polynomial LR D",
+    "Random Forest D"
+  ],
+  "information_set": "D"
+}

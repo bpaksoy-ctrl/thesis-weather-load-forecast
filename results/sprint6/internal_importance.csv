@@ -1,0 +1,516 @@
+context,model,seed,measure,feature,value
+Fold 1,XGBoost D,42,total gain share,demand_lag_2d,0.031651
+Fold 1,XGBoost D,42,total gain share,demand_lag_7d,0.619682
+Fold 1,XGBoost D,42,total gain share,demand_lag_14d,0.184576
+Fold 1,XGBoost D,42,total gain share,hour,0.008402
+Fold 1,XGBoost D,42,total gain share,day_of_week,0.027524
+Fold 1,XGBoost D,42,total gain share,month,0.014306
+Fold 1,XGBoost D,42,total gain share,temperature_fcst_c,0.018320
+Fold 1,XGBoost D,42,total gain share,relative_humidity_fcst_pct,0.012867
+Fold 1,XGBoost D,42,total gain share,solar_radiation_fcst_j_m2,0.082674
+Fold 1,XGBoost D,1,total gain share,demand_lag_2d,0.031625
+Fold 1,XGBoost D,1,total gain share,demand_lag_7d,0.630564
+Fold 1,XGBoost D,1,total gain share,demand_lag_14d,0.175471
+Fold 1,XGBoost D,1,total gain share,hour,0.007938
+Fold 1,XGBoost D,1,total gain share,day_of_week,0.027924
+Fold 1,XGBoost D,1,total gain share,month,0.014286
+Fold 1,XGBoost D,1,total gain share,temperature_fcst_c,0.017775
+Fold 1,XGBoost D,1,total gain share,relative_humidity_fcst_pct,0.012951
+Fold 1,XGBoost D,1,total gain share,solar_radiation_fcst_j_m2,0.081466
+Fold 1,XGBoost D,2,total gain share,demand_lag_2d,0.032095
+Fold 1,XGBoost D,2,total gain share,demand_lag_7d,0.652025
+Fold 1,XGBoost D,2,total gain share,demand_lag_14d,0.155664
+Fold 1,XGBoost D,2,total gain share,hour,0.008241
+Fold 1,XGBoost D,2,total gain share,day_of_week,0.027703
+Fold 1,XGBoost D,2,total gain share,month,0.013672
+Fold 1,XGBoost D,2,total gain share,temperature_fcst_c,0.017471
+Fold 1,XGBoost D,2,total gain share,relative_humidity_fcst_pct,0.014600
+Fold 1,XGBoost D,2,total gain share,solar_radiation_fcst_j_m2,0.078530
+Fold 1,XGBoost D,3,total gain share,demand_lag_2d,0.032147
+Fold 1,XGBoost D,3,total gain share,demand_lag_7d,0.688816
+Fold 1,XGBoost D,3,total gain share,demand_lag_14d,0.118476
+Fold 1,XGBoost D,3,total gain share,hour,0.008436
+Fold 1,XGBoost D,3,total gain share,day_of_week,0.027321
+Fold 1,XGBoost D,3,total gain share,month,0.014799
+Fold 1,XGBoost D,3,total gain share,temperature_fcst_c,0.017054
+Fold 1,XGBoost D,3,total gain share,relative_humidity_fcst_pct,0.012399
+Fold 1,XGBoost D,3,total gain share,solar_radiation_fcst_j_m2,0.080552
+Fold 1,XGBoost D,4,total gain share,demand_lag_2d,0.032315
+Fold 1,XGBoost D,4,total gain share,demand_lag_7d,0.622876
+Fold 1,XGBoost D,4,total gain share,demand_lag_14d,0.176595
+Fold 1,XGBoost D,4,total gain share,hour,0.010722
+Fold 1,XGBoost D,4,total gain share,day_of_week,0.029186
+Fold 1,XGBoost D,4,total gain share,month,0.014489
+Fold 1,XGBoost D,4,total gain share,temperature_fcst_c,0.019221
+Fold 1,XGBoost D,4,total gain share,relative_humidity_fcst_pct,0.013642
+Fold 1,XGBoost D,4,total gain share,solar_radiation_fcst_j_m2,0.080954
+Fold 1,SARIMAX D,-,coefficient (MW per SD),temperature_fcst_c,-162.428480
+Fold 1,SARIMAX D,-,coefficient (MW per unit),temperature_fcst_c,-24.975715
+Fold 1,SARIMAX D,-,coefficient (MW per SD),relative_humidity_fcst_pct,20.648240
+Fold 1,SARIMAX D,-,coefficient (MW per unit),relative_humidity_fcst_pct,1.628000
+Fold 1,SARIMAX D,-,coefficient (MW per SD),solar_radiation_fcst_j_m2,-48.161323
+Fold 1,SARIMAX D,-,coefficient (MW per unit),solar_radiation_fcst_j_m2,-0.000071
+Fold 1,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_2d,254.603240
+Fold 1,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_7d,590.992560
+Fold 1,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_14d,293.117343
+Fold 1,Polynomial LR D,-,standardised coefficient (MW per SD),temperature_fcst_c,-762.258427
+Fold 1,Polynomial LR D,-,standardised coefficient (MW per SD),relative_humidity_fcst_pct,191.896225
+Fold 1,Polynomial LR D,-,standardised coefficient (MW per SD),solar_radiation_fcst_j_m2,-658.034063
+Fold 1,Polynomial LR D,-,standardised coefficient (MW per SD),temperature_fcst_c_squared,606.399517
+Fold 1,Random Forest D,42,impurity decrease share,demand_lag_2d,0.136123
+Fold 1,Random Forest D,42,impurity decrease share,demand_lag_7d,0.404152
+Fold 1,Random Forest D,42,impurity decrease share,demand_lag_14d,0.271458
+Fold 1,Random Forest D,42,impurity decrease share,hour,0.010520
+Fold 1,Random Forest D,42,impurity decrease share,day_of_week,0.033838
+Fold 1,Random Forest D,42,impurity decrease share,month,0.017718
+Fold 1,Random Forest D,42,impurity decrease share,temperature_fcst_c,0.029632
+Fold 1,Random Forest D,42,impurity decrease share,relative_humidity_fcst_pct,0.019102
+Fold 1,Random Forest D,42,impurity decrease share,solar_radiation_fcst_j_m2,0.077455
+Fold 1,Random Forest D,1,impurity decrease share,demand_lag_2d,0.133354
+Fold 1,Random Forest D,1,impurity decrease share,demand_lag_7d,0.397699
+Fold 1,Random Forest D,1,impurity decrease share,demand_lag_14d,0.275161
+Fold 1,Random Forest D,1,impurity decrease share,hour,0.011320
+Fold 1,Random Forest D,1,impurity decrease share,day_of_week,0.036289
+Fold 1,Random Forest D,1,impurity decrease share,month,0.018932
+Fold 1,Random Forest D,1,impurity decrease share,temperature_fcst_c,0.029791
+Fold 1,Random Forest D,1,impurity decrease share,relative_humidity_fcst_pct,0.019009
+Fold 1,Random Forest D,1,impurity decrease share,solar_radiation_fcst_j_m2,0.078444
+Fold 1,Random Forest D,2,impurity decrease share,demand_lag_2d,0.135371
+Fold 1,Random Forest D,2,impurity decrease share,demand_lag_7d,0.384687
+Fold 1,Random Forest D,2,impurity decrease share,demand_lag_14d,0.284034
+Fold 1,Random Forest D,2,impurity decrease share,hour,0.011335
+Fold 1,Random Forest D,2,impurity decrease share,day_of_week,0.038172
+Fold 1,Random Forest D,2,impurity decrease share,month,0.019085
+Fold 1,Random Forest D,2,impurity decrease share,temperature_fcst_c,0.029454
+Fold 1,Random Forest D,2,impurity decrease share,relative_humidity_fcst_pct,0.019232
+Fold 1,Random Forest D,2,impurity decrease share,solar_radiation_fcst_j_m2,0.078630
+Fold 1,Random Forest D,3,impurity decrease share,demand_lag_2d,0.129585
+Fold 1,Random Forest D,3,impurity decrease share,demand_lag_7d,0.419777
+Fold 1,Random Forest D,3,impurity decrease share,demand_lag_14d,0.259182
+Fold 1,Random Forest D,3,impurity decrease share,hour,0.010912
+Fold 1,Random Forest D,3,impurity decrease share,day_of_week,0.036231
+Fold 1,Random Forest D,3,impurity decrease share,month,0.019019
+Fold 1,Random Forest D,3,impurity decrease share,temperature_fcst_c,0.028090
+Fold 1,Random Forest D,3,impurity decrease share,relative_humidity_fcst_pct,0.019447
+Fold 1,Random Forest D,3,impurity decrease share,solar_radiation_fcst_j_m2,0.077757
+Fold 1,Random Forest D,4,impurity decrease share,demand_lag_2d,0.133095
+Fold 1,Random Forest D,4,impurity decrease share,demand_lag_7d,0.422936
+Fold 1,Random Forest D,4,impurity decrease share,demand_lag_14d,0.247863
+Fold 1,Random Forest D,4,impurity decrease share,hour,0.011030
+Fold 1,Random Forest D,4,impurity decrease share,day_of_week,0.035336
+Fold 1,Random Forest D,4,impurity decrease share,month,0.020150
+Fold 1,Random Forest D,4,impurity decrease share,temperature_fcst_c,0.032707
+Fold 1,Random Forest D,4,impurity decrease share,relative_humidity_fcst_pct,0.019219
+Fold 1,Random Forest D,4,impurity decrease share,solar_radiation_fcst_j_m2,0.077665
+Fold 2,XGBoost D,42,total gain share,demand_lag_2d,0.028019
+Fold 2,XGBoost D,42,total gain share,demand_lag_7d,0.641467
+Fold 2,XGBoost D,42,total gain share,demand_lag_14d,0.182826
+Fold 2,XGBoost D,42,total gain share,hour,0.007709
+Fold 2,XGBoost D,42,total gain share,day_of_week,0.024152
+Fold 2,XGBoost D,42,total gain share,month,0.014168
+Fold 2,XGBoost D,42,total gain share,temperature_fcst_c,0.015435
+Fold 2,XGBoost D,42,total gain share,relative_humidity_fcst_pct,0.011242
+Fold 2,XGBoost D,42,total gain share,solar_radiation_fcst_j_m2,0.074982
+Fold 2,XGBoost D,1,total gain share,demand_lag_2d,0.028981
+Fold 2,XGBoost D,1,total gain share,demand_lag_7d,0.644025
+Fold 2,XGBoost D,1,total gain share,demand_lag_14d,0.179349
+Fold 2,XGBoost D,1,total gain share,hour,0.007802
+Fold 2,XGBoost D,1,total gain share,day_of_week,0.024432
+Fold 2,XGBoost D,1,total gain share,month,0.014003
+Fold 2,XGBoost D,1,total gain share,temperature_fcst_c,0.015376
+Fold 2,XGBoost D,1,total gain share,relative_humidity_fcst_pct,0.011786
+Fold 2,XGBoost D,1,total gain share,solar_radiation_fcst_j_m2,0.074245
+Fold 2,XGBoost D,2,total gain share,demand_lag_2d,0.027975
+Fold 2,XGBoost D,2,total gain share,demand_lag_7d,0.671829
+Fold 2,XGBoost D,2,total gain share,demand_lag_14d,0.154923
+Fold 2,XGBoost D,2,total gain share,hour,0.008137
+Fold 2,XGBoost D,2,total gain share,day_of_week,0.024036
+Fold 2,XGBoost D,2,total gain share,month,0.013747
+Fold 2,XGBoost D,2,total gain share,temperature_fcst_c,0.015550
+Fold 2,XGBoost D,2,total gain share,relative_humidity_fcst_pct,0.012359
+Fold 2,XGBoost D,2,total gain share,solar_radiation_fcst_j_m2,0.071444
+Fold 2,XGBoost D,3,total gain share,demand_lag_2d,0.028954
+Fold 2,XGBoost D,3,total gain share,demand_lag_7d,0.693723
+Fold 2,XGBoost D,3,total gain share,demand_lag_14d,0.130372
+Fold 2,XGBoost D,3,total gain share,hour,0.007909
+Fold 2,XGBoost D,3,total gain share,day_of_week,0.025362
+Fold 2,XGBoost D,3,total gain share,month,0.013987
+Fold 2,XGBoost D,3,total gain share,temperature_fcst_c,0.015371
+Fold 2,XGBoost D,3,total gain share,relative_humidity_fcst_pct,0.011036
+Fold 2,XGBoost D,3,total gain share,solar_radiation_fcst_j_m2,0.073285
+Fold 2,XGBoost D,4,total gain share,demand_lag_2d,0.028987
+Fold 2,XGBoost D,4,total gain share,demand_lag_7d,0.634329
+Fold 2,XGBoost D,4,total gain share,demand_lag_14d,0.184547
+Fold 2,XGBoost D,4,total gain share,hour,0.010368
+Fold 2,XGBoost D,4,total gain share,day_of_week,0.025304
+Fold 2,XGBoost D,4,total gain share,month,0.013401
+Fold 2,XGBoost D,4,total gain share,temperature_fcst_c,0.017067
+Fold 2,XGBoost D,4,total gain share,relative_humidity_fcst_pct,0.012370
+Fold 2,XGBoost D,4,total gain share,solar_radiation_fcst_j_m2,0.073627
+Fold 2,SARIMAX D,-,coefficient (MW per SD),temperature_fcst_c,-154.752822
+Fold 2,SARIMAX D,-,coefficient (MW per unit),temperature_fcst_c,-23.795472
+Fold 2,SARIMAX D,-,coefficient (MW per SD),relative_humidity_fcst_pct,26.476489
+Fold 2,SARIMAX D,-,coefficient (MW per unit),relative_humidity_fcst_pct,2.087526
+Fold 2,SARIMAX D,-,coefficient (MW per SD),solar_radiation_fcst_j_m2,-58.082974
+Fold 2,SARIMAX D,-,coefficient (MW per unit),solar_radiation_fcst_j_m2,-0.000085
+Fold 2,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_2d,244.430781
+Fold 2,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_7d,590.114291
+Fold 2,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_14d,316.350140
+Fold 2,Polynomial LR D,-,standardised coefficient (MW per SD),temperature_fcst_c,-701.286559
+Fold 2,Polynomial LR D,-,standardised coefficient (MW per SD),relative_humidity_fcst_pct,186.703008
+Fold 2,Polynomial LR D,-,standardised coefficient (MW per SD),solar_radiation_fcst_j_m2,-623.680587
+Fold 2,Polynomial LR D,-,standardised coefficient (MW per SD),temperature_fcst_c_squared,549.660434
+Fold 2,Random Forest D,42,impurity decrease share,demand_lag_2d,0.137705
+Fold 2,Random Forest D,42,impurity decrease share,demand_lag_7d,0.406079
+Fold 2,Random Forest D,42,impurity decrease share,demand_lag_14d,0.275443
+Fold 2,Random Forest D,42,impurity decrease share,hour,0.012416
+Fold 2,Random Forest D,42,impurity decrease share,day_of_week,0.031321
+Fold 2,Random Forest D,42,impurity decrease share,month,0.018852
+Fold 2,Random Forest D,42,impurity decrease share,temperature_fcst_c,0.026769
+Fold 2,Random Forest D,42,impurity decrease share,relative_humidity_fcst_pct,0.017457
+Fold 2,Random Forest D,42,impurity decrease share,solar_radiation_fcst_j_m2,0.073959
+Fold 2,Random Forest D,1,impurity decrease share,demand_lag_2d,0.134070
+Fold 2,Random Forest D,1,impurity decrease share,demand_lag_7d,0.402741
+Fold 2,Random Forest D,1,impurity decrease share,demand_lag_14d,0.281208
+Fold 2,Random Forest D,1,impurity decrease share,hour,0.013250
+Fold 2,Random Forest D,1,impurity decrease share,day_of_week,0.033932
+Fold 2,Random Forest D,1,impurity decrease share,month,0.018106
+Fold 2,Random Forest D,1,impurity decrease share,temperature_fcst_c,0.026300
+Fold 2,Random Forest D,1,impurity decrease share,relative_humidity_fcst_pct,0.017330
+Fold 2,Random Forest D,1,impurity decrease share,solar_radiation_fcst_j_m2,0.073064
+Fold 2,Random Forest D,2,impurity decrease share,demand_lag_2d,0.132509
+Fold 2,Random Forest D,2,impurity decrease share,demand_lag_7d,0.394773
+Fold 2,Random Forest D,2,impurity decrease share,demand_lag_14d,0.287517
+Fold 2,Random Forest D,2,impurity decrease share,hour,0.014382
+Fold 2,Random Forest D,2,impurity decrease share,day_of_week,0.035588
+Fold 2,Random Forest D,2,impurity decrease share,month,0.019929
+Fold 2,Random Forest D,2,impurity decrease share,temperature_fcst_c,0.026276
+Fold 2,Random Forest D,2,impurity decrease share,relative_humidity_fcst_pct,0.017294
+Fold 2,Random Forest D,2,impurity decrease share,solar_radiation_fcst_j_m2,0.071733
+Fold 2,Random Forest D,3,impurity decrease share,demand_lag_2d,0.124175
+Fold 2,Random Forest D,3,impurity decrease share,demand_lag_7d,0.430667
+Fold 2,Random Forest D,3,impurity decrease share,demand_lag_14d,0.268495
+Fold 2,Random Forest D,3,impurity decrease share,hour,0.011789
+Fold 2,Random Forest D,3,impurity decrease share,day_of_week,0.031653
+Fold 2,Random Forest D,3,impurity decrease share,month,0.019600
+Fold 2,Random Forest D,3,impurity decrease share,temperature_fcst_c,0.024931
+Fold 2,Random Forest D,3,impurity decrease share,relative_humidity_fcst_pct,0.018087
+Fold 2,Random Forest D,3,impurity decrease share,solar_radiation_fcst_j_m2,0.070602
+Fold 2,Random Forest D,4,impurity decrease share,demand_lag_2d,0.130204
+Fold 2,Random Forest D,4,impurity decrease share,demand_lag_7d,0.433665
+Fold 2,Random Forest D,4,impurity decrease share,demand_lag_14d,0.249737
+Fold 2,Random Forest D,4,impurity decrease share,hour,0.012667
+Fold 2,Random Forest D,4,impurity decrease share,day_of_week,0.033173
+Fold 2,Random Forest D,4,impurity decrease share,month,0.020521
+Fold 2,Random Forest D,4,impurity decrease share,temperature_fcst_c,0.028724
+Fold 2,Random Forest D,4,impurity decrease share,relative_humidity_fcst_pct,0.016874
+Fold 2,Random Forest D,4,impurity decrease share,solar_radiation_fcst_j_m2,0.074436
+Fold 3,XGBoost D,42,total gain share,demand_lag_2d,0.029835
+Fold 3,XGBoost D,42,total gain share,demand_lag_7d,0.643134
+Fold 3,XGBoost D,42,total gain share,demand_lag_14d,0.170931
+Fold 3,XGBoost D,42,total gain share,hour,0.007992
+Fold 3,XGBoost D,42,total gain share,day_of_week,0.023361
+Fold 3,XGBoost D,42,total gain share,month,0.013400
+Fold 3,XGBoost D,42,total gain share,temperature_fcst_c,0.014085
+Fold 3,XGBoost D,42,total gain share,relative_humidity_fcst_pct,0.014594
+Fold 3,XGBoost D,42,total gain share,solar_radiation_fcst_j_m2,0.082667
+Fold 3,XGBoost D,1,total gain share,demand_lag_2d,0.032793
+Fold 3,XGBoost D,1,total gain share,demand_lag_7d,0.639669
+Fold 3,XGBoost D,1,total gain share,demand_lag_14d,0.172865
+Fold 3,XGBoost D,1,total gain share,hour,0.008336
+Fold 3,XGBoost D,1,total gain share,day_of_week,0.024185
+Fold 3,XGBoost D,1,total gain share,month,0.012336
+Fold 3,XGBoost D,1,total gain share,temperature_fcst_c,0.013833
+Fold 3,XGBoost D,1,total gain share,relative_humidity_fcst_pct,0.014825
+Fold 3,XGBoost D,1,total gain share,solar_radiation_fcst_j_m2,0.081159
+Fold 3,XGBoost D,2,total gain share,demand_lag_2d,0.029715
+Fold 3,XGBoost D,2,total gain share,demand_lag_7d,0.663620
+Fold 3,XGBoost D,2,total gain share,demand_lag_14d,0.150613
+Fold 3,XGBoost D,2,total gain share,hour,0.007896
+Fold 3,XGBoost D,2,total gain share,day_of_week,0.023475
+Fold 3,XGBoost D,2,total gain share,month,0.012913
+Fold 3,XGBoost D,2,total gain share,temperature_fcst_c,0.014130
+Fold 3,XGBoost D,2,total gain share,relative_humidity_fcst_pct,0.016363
+Fold 3,XGBoost D,2,total gain share,solar_radiation_fcst_j_m2,0.081274
+Fold 3,XGBoost D,3,total gain share,demand_lag_2d,0.029305
+Fold 3,XGBoost D,3,total gain share,demand_lag_7d,0.700351
+Fold 3,XGBoost D,3,total gain share,demand_lag_14d,0.114457
+Fold 3,XGBoost D,3,total gain share,hour,0.008378
+Fold 3,XGBoost D,3,total gain share,day_of_week,0.023711
+Fold 3,XGBoost D,3,total gain share,month,0.012328
+Fold 3,XGBoost D,3,total gain share,temperature_fcst_c,0.014078
+Fold 3,XGBoost D,3,total gain share,relative_humidity_fcst_pct,0.014997
+Fold 3,XGBoost D,3,total gain share,solar_radiation_fcst_j_m2,0.082395
+Fold 3,XGBoost D,4,total gain share,demand_lag_2d,0.030858
+Fold 3,XGBoost D,4,total gain share,demand_lag_7d,0.636825
+Fold 3,XGBoost D,4,total gain share,demand_lag_14d,0.170613
+Fold 3,XGBoost D,4,total gain share,hour,0.010815
+Fold 3,XGBoost D,4,total gain share,day_of_week,0.025655
+Fold 3,XGBoost D,4,total gain share,month,0.012433
+Fold 3,XGBoost D,4,total gain share,temperature_fcst_c,0.014426
+Fold 3,XGBoost D,4,total gain share,relative_humidity_fcst_pct,0.016118
+Fold 3,XGBoost D,4,total gain share,solar_radiation_fcst_j_m2,0.082257
+Fold 3,SARIMAX D,-,coefficient (MW per SD),temperature_fcst_c,-153.245679
+Fold 3,SARIMAX D,-,coefficient (MW per unit),temperature_fcst_c,-23.563727
+Fold 3,SARIMAX D,-,coefficient (MW per SD),relative_humidity_fcst_pct,25.623604
+Fold 3,SARIMAX D,-,coefficient (MW per unit),relative_humidity_fcst_pct,2.020280
+Fold 3,SARIMAX D,-,coefficient (MW per SD),solar_radiation_fcst_j_m2,-65.683920
+Fold 3,SARIMAX D,-,coefficient (MW per unit),solar_radiation_fcst_j_m2,-0.000096
+Fold 3,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_2d,234.592920
+Fold 3,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_7d,576.528202
+Fold 3,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_14d,303.055146
+Fold 3,Polynomial LR D,-,standardised coefficient (MW per SD),temperature_fcst_c,-673.570226
+Fold 3,Polynomial LR D,-,standardised coefficient (MW per SD),relative_humidity_fcst_pct,201.142870
+Fold 3,Polynomial LR D,-,standardised coefficient (MW per SD),solar_radiation_fcst_j_m2,-646.884135
+Fold 3,Polynomial LR D,-,standardised coefficient (MW per SD),temperature_fcst_c_squared,528.948904
+Fold 3,Random Forest D,42,impurity decrease share,demand_lag_2d,0.138811
+Fold 3,Random Forest D,42,impurity decrease share,demand_lag_7d,0.399424
+Fold 3,Random Forest D,42,impurity decrease share,demand_lag_14d,0.277083
+Fold 3,Random Forest D,42,impurity decrease share,hour,0.013653
+Fold 3,Random Forest D,42,impurity decrease share,day_of_week,0.029861
+Fold 3,Random Forest D,42,impurity decrease share,month,0.014080
+Fold 3,Random Forest D,42,impurity decrease share,temperature_fcst_c,0.023973
+Fold 3,Random Forest D,42,impurity decrease share,relative_humidity_fcst_pct,0.021823
+Fold 3,Random Forest D,42,impurity decrease share,solar_radiation_fcst_j_m2,0.081292
+Fold 3,Random Forest D,1,impurity decrease share,demand_lag_2d,0.136246
+Fold 3,Random Forest D,1,impurity decrease share,demand_lag_7d,0.405766
+Fold 3,Random Forest D,1,impurity decrease share,demand_lag_14d,0.270518
+Fold 3,Random Forest D,1,impurity decrease share,hour,0.015755
+Fold 3,Random Forest D,1,impurity decrease share,day_of_week,0.032407
+Fold 3,Random Forest D,1,impurity decrease share,month,0.013805
+Fold 3,Random Forest D,1,impurity decrease share,temperature_fcst_c,0.024061
+Fold 3,Random Forest D,1,impurity decrease share,relative_humidity_fcst_pct,0.021824
+Fold 3,Random Forest D,1,impurity decrease share,solar_radiation_fcst_j_m2,0.079619
+Fold 3,Random Forest D,2,impurity decrease share,demand_lag_2d,0.133780
+Fold 3,Random Forest D,2,impurity decrease share,demand_lag_7d,0.392709
+Fold 3,Random Forest D,2,impurity decrease share,demand_lag_14d,0.286092
+Fold 3,Random Forest D,2,impurity decrease share,hour,0.015418
+Fold 3,Random Forest D,2,impurity decrease share,day_of_week,0.033421
+Fold 3,Random Forest D,2,impurity decrease share,month,0.014898
+Fold 3,Random Forest D,2,impurity decrease share,temperature_fcst_c,0.023056
+Fold 3,Random Forest D,2,impurity decrease share,relative_humidity_fcst_pct,0.020320
+Fold 3,Random Forest D,2,impurity decrease share,solar_radiation_fcst_j_m2,0.080306
+Fold 3,Random Forest D,3,impurity decrease share,demand_lag_2d,0.124483
+Fold 3,Random Forest D,3,impurity decrease share,demand_lag_7d,0.432026
+Fold 3,Random Forest D,3,impurity decrease share,demand_lag_14d,0.261039
+Fold 3,Random Forest D,3,impurity decrease share,hour,0.013861
+Fold 3,Random Forest D,3,impurity decrease share,day_of_week,0.030261
+Fold 3,Random Forest D,3,impurity decrease share,month,0.014503
+Fold 3,Random Forest D,3,impurity decrease share,temperature_fcst_c,0.022784
+Fold 3,Random Forest D,3,impurity decrease share,relative_humidity_fcst_pct,0.022222
+Fold 3,Random Forest D,3,impurity decrease share,solar_radiation_fcst_j_m2,0.078821
+Fold 3,Random Forest D,4,impurity decrease share,demand_lag_2d,0.133332
+Fold 3,Random Forest D,4,impurity decrease share,demand_lag_7d,0.435114
+Fold 3,Random Forest D,4,impurity decrease share,demand_lag_14d,0.245002
+Fold 3,Random Forest D,4,impurity decrease share,hour,0.015182
+Fold 3,Random Forest D,4,impurity decrease share,day_of_week,0.031066
+Fold 3,Random Forest D,4,impurity decrease share,month,0.014532
+Fold 3,Random Forest D,4,impurity decrease share,temperature_fcst_c,0.025456
+Fold 3,Random Forest D,4,impurity decrease share,relative_humidity_fcst_pct,0.021424
+Fold 3,Random Forest D,4,impurity decrease share,solar_radiation_fcst_j_m2,0.078892
+Fold 4,XGBoost D,42,total gain share,demand_lag_2d,0.034418
+Fold 4,XGBoost D,42,total gain share,demand_lag_7d,0.622088
+Fold 4,XGBoost D,42,total gain share,demand_lag_14d,0.170216
+Fold 4,XGBoost D,42,total gain share,hour,0.009207
+Fold 4,XGBoost D,42,total gain share,day_of_week,0.025601
+Fold 4,XGBoost D,42,total gain share,month,0.009904
+Fold 4,XGBoost D,42,total gain share,temperature_fcst_c,0.014992
+Fold 4,XGBoost D,42,total gain share,relative_humidity_fcst_pct,0.018770
+Fold 4,XGBoost D,42,total gain share,solar_radiation_fcst_j_m2,0.094804
+Fold 4,XGBoost D,1,total gain share,demand_lag_2d,0.033458
+Fold 4,XGBoost D,1,total gain share,demand_lag_7d,0.639919
+Fold 4,XGBoost D,1,total gain share,demand_lag_14d,0.153044
+Fold 4,XGBoost D,1,total gain share,hour,0.009598
+Fold 4,XGBoost D,1,total gain share,day_of_week,0.024949
+Fold 4,XGBoost D,1,total gain share,month,0.009749
+Fold 4,XGBoost D,1,total gain share,temperature_fcst_c,0.014758
+Fold 4,XGBoost D,1,total gain share,relative_humidity_fcst_pct,0.019029
+Fold 4,XGBoost D,1,total gain share,solar_radiation_fcst_j_m2,0.095495
+Fold 4,XGBoost D,2,total gain share,demand_lag_2d,0.033738
+Fold 4,XGBoost D,2,total gain share,demand_lag_7d,0.665435
+Fold 4,XGBoost D,2,total gain share,demand_lag_14d,0.129370
+Fold 4,XGBoost D,2,total gain share,hour,0.009189
+Fold 4,XGBoost D,2,total gain share,day_of_week,0.024563
+Fold 4,XGBoost D,2,total gain share,month,0.009718
+Fold 4,XGBoost D,2,total gain share,temperature_fcst_c,0.015238
+Fold 4,XGBoost D,2,total gain share,relative_humidity_fcst_pct,0.019673
+Fold 4,XGBoost D,2,total gain share,solar_radiation_fcst_j_m2,0.093076
+Fold 4,XGBoost D,3,total gain share,demand_lag_2d,0.033892
+Fold 4,XGBoost D,3,total gain share,demand_lag_7d,0.693359
+Fold 4,XGBoost D,3,total gain share,demand_lag_14d,0.099220
+Fold 4,XGBoost D,3,total gain share,hour,0.009357
+Fold 4,XGBoost D,3,total gain share,day_of_week,0.024237
+Fold 4,XGBoost D,3,total gain share,month,0.009706
+Fold 4,XGBoost D,3,total gain share,temperature_fcst_c,0.015727
+Fold 4,XGBoost D,3,total gain share,relative_humidity_fcst_pct,0.017908
+Fold 4,XGBoost D,3,total gain share,solar_radiation_fcst_j_m2,0.096594
+Fold 4,XGBoost D,4,total gain share,demand_lag_2d,0.034568
+Fold 4,XGBoost D,4,total gain share,demand_lag_7d,0.634394
+Fold 4,XGBoost D,4,total gain share,demand_lag_14d,0.153326
+Fold 4,XGBoost D,4,total gain share,hour,0.011396
+Fold 4,XGBoost D,4,total gain share,day_of_week,0.025589
+Fold 4,XGBoost D,4,total gain share,month,0.009887
+Fold 4,XGBoost D,4,total gain share,temperature_fcst_c,0.016307
+Fold 4,XGBoost D,4,total gain share,relative_humidity_fcst_pct,0.020904
+Fold 4,XGBoost D,4,total gain share,solar_radiation_fcst_j_m2,0.093629
+Fold 4,SARIMAX D,-,coefficient (MW per SD),temperature_fcst_c,-163.454221
+Fold 4,SARIMAX D,-,coefficient (MW per unit),temperature_fcst_c,-25.133437
+Fold 4,SARIMAX D,-,coefficient (MW per SD),relative_humidity_fcst_pct,18.140430
+Fold 4,SARIMAX D,-,coefficient (MW per unit),relative_humidity_fcst_pct,1.430273
+Fold 4,SARIMAX D,-,coefficient (MW per SD),solar_radiation_fcst_j_m2,-62.382047
+Fold 4,SARIMAX D,-,coefficient (MW per unit),solar_radiation_fcst_j_m2,-0.000092
+Fold 4,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_2d,265.281329
+Fold 4,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_7d,556.909652
+Fold 4,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_14d,319.385676
+Fold 4,Polynomial LR D,-,standardised coefficient (MW per SD),temperature_fcst_c,-706.553613
+Fold 4,Polynomial LR D,-,standardised coefficient (MW per SD),relative_humidity_fcst_pct,208.740437
+Fold 4,Polynomial LR D,-,standardised coefficient (MW per SD),solar_radiation_fcst_j_m2,-743.050199
+Fold 4,Polynomial LR D,-,standardised coefficient (MW per SD),temperature_fcst_c_squared,603.610107
+Fold 4,Random Forest D,42,impurity decrease share,demand_lag_2d,0.133114
+Fold 4,Random Forest D,42,impurity decrease share,demand_lag_7d,0.399879
+Fold 4,Random Forest D,42,impurity decrease share,demand_lag_14d,0.259390
+Fold 4,Random Forest D,42,impurity decrease share,hour,0.011941
+Fold 4,Random Forest D,42,impurity decrease share,day_of_week,0.028609
+Fold 4,Random Forest D,42,impurity decrease share,month,0.016250
+Fold 4,Random Forest D,42,impurity decrease share,temperature_fcst_c,0.027424
+Fold 4,Random Forest D,42,impurity decrease share,relative_humidity_fcst_pct,0.028815
+Fold 4,Random Forest D,42,impurity decrease share,solar_radiation_fcst_j_m2,0.094576
+Fold 4,Random Forest D,1,impurity decrease share,demand_lag_2d,0.132645
+Fold 4,Random Forest D,1,impurity decrease share,demand_lag_7d,0.393849
+Fold 4,Random Forest D,1,impurity decrease share,demand_lag_14d,0.263405
+Fold 4,Random Forest D,1,impurity decrease share,hour,0.011891
+Fold 4,Random Forest D,1,impurity decrease share,day_of_week,0.029809
+Fold 4,Random Forest D,1,impurity decrease share,month,0.016179
+Fold 4,Random Forest D,1,impurity decrease share,temperature_fcst_c,0.026921
+Fold 4,Random Forest D,1,impurity decrease share,relative_humidity_fcst_pct,0.028317
+Fold 4,Random Forest D,1,impurity decrease share,solar_radiation_fcst_j_m2,0.096983
+Fold 4,Random Forest D,2,impurity decrease share,demand_lag_2d,0.133754
+Fold 4,Random Forest D,2,impurity decrease share,demand_lag_7d,0.388752
+Fold 4,Random Forest D,2,impurity decrease share,demand_lag_14d,0.269181
+Fold 4,Random Forest D,2,impurity decrease share,hour,0.012178
+Fold 4,Random Forest D,2,impurity decrease share,day_of_week,0.029961
+Fold 4,Random Forest D,2,impurity decrease share,month,0.017257
+Fold 4,Random Forest D,2,impurity decrease share,temperature_fcst_c,0.025564
+Fold 4,Random Forest D,2,impurity decrease share,relative_humidity_fcst_pct,0.027963
+Fold 4,Random Forest D,2,impurity decrease share,solar_radiation_fcst_j_m2,0.095390
+Fold 4,Random Forest D,3,impurity decrease share,demand_lag_2d,0.124564
+Fold 4,Random Forest D,3,impurity decrease share,demand_lag_7d,0.415548
+Fold 4,Random Forest D,3,impurity decrease share,demand_lag_14d,0.254576
+Fold 4,Random Forest D,3,impurity decrease share,hour,0.011255
+Fold 4,Random Forest D,3,impurity decrease share,day_of_week,0.028842
+Fold 4,Random Forest D,3,impurity decrease share,month,0.017277
+Fold 4,Random Forest D,3,impurity decrease share,temperature_fcst_c,0.026013
+Fold 4,Random Forest D,3,impurity decrease share,relative_humidity_fcst_pct,0.029419
+Fold 4,Random Forest D,3,impurity decrease share,solar_radiation_fcst_j_m2,0.092507
+Fold 4,Random Forest D,4,impurity decrease share,demand_lag_2d,0.135914
+Fold 4,Random Forest D,4,impurity decrease share,demand_lag_7d,0.417262
+Fold 4,Random Forest D,4,impurity decrease share,demand_lag_14d,0.238245
+Fold 4,Random Forest D,4,impurity decrease share,hour,0.012541
+Fold 4,Random Forest D,4,impurity decrease share,day_of_week,0.028551
+Fold 4,Random Forest D,4,impurity decrease share,month,0.017433
+Fold 4,Random Forest D,4,impurity decrease share,temperature_fcst_c,0.029858
+Fold 4,Random Forest D,4,impurity decrease share,relative_humidity_fcst_pct,0.028712
+Fold 4,Random Forest D,4,impurity decrease share,solar_radiation_fcst_j_m2,0.091482
+Final model,XGBoost D,42,total gain share,demand_lag_2d,0.033619
+Final model,XGBoost D,42,total gain share,demand_lag_7d,0.596492
+Final model,XGBoost D,42,total gain share,demand_lag_14d,0.193375
+Final model,XGBoost D,42,total gain share,hour,0.009973
+Final model,XGBoost D,42,total gain share,day_of_week,0.027332
+Final model,XGBoost D,42,total gain share,month,0.010214
+Final model,XGBoost D,42,total gain share,temperature_fcst_c,0.014618
+Final model,XGBoost D,42,total gain share,relative_humidity_fcst_pct,0.016982
+Final model,XGBoost D,42,total gain share,solar_radiation_fcst_j_m2,0.097395
+Final model,XGBoost D,1,total gain share,demand_lag_2d,0.034512
+Final model,XGBoost D,1,total gain share,demand_lag_7d,0.612458
+Final model,XGBoost D,1,total gain share,demand_lag_14d,0.176427
+Final model,XGBoost D,1,total gain share,hour,0.009496
+Final model,XGBoost D,1,total gain share,day_of_week,0.026872
+Final model,XGBoost D,1,total gain share,month,0.009973
+Final model,XGBoost D,1,total gain share,temperature_fcst_c,0.014484
+Final model,XGBoost D,1,total gain share,relative_humidity_fcst_pct,0.017514
+Final model,XGBoost D,1,total gain share,solar_radiation_fcst_j_m2,0.098265
+Final model,XGBoost D,2,total gain share,demand_lag_2d,0.034644
+Final model,XGBoost D,2,total gain share,demand_lag_7d,0.633815
+Final model,XGBoost D,2,total gain share,demand_lag_14d,0.153953
+Final model,XGBoost D,2,total gain share,hour,0.009947
+Final model,XGBoost D,2,total gain share,day_of_week,0.027324
+Final model,XGBoost D,2,total gain share,month,0.010051
+Final model,XGBoost D,2,total gain share,temperature_fcst_c,0.015041
+Final model,XGBoost D,2,total gain share,relative_humidity_fcst_pct,0.018850
+Final model,XGBoost D,2,total gain share,solar_radiation_fcst_j_m2,0.096374
+Final model,XGBoost D,3,total gain share,demand_lag_2d,0.033756
+Final model,XGBoost D,3,total gain share,demand_lag_7d,0.659846
+Final model,XGBoost D,3,total gain share,demand_lag_14d,0.130405
+Final model,XGBoost D,3,total gain share,hour,0.009706
+Final model,XGBoost D,3,total gain share,day_of_week,0.026653
+Final model,XGBoost D,3,total gain share,month,0.009683
+Final model,XGBoost D,3,total gain share,temperature_fcst_c,0.014653
+Final model,XGBoost D,3,total gain share,relative_humidity_fcst_pct,0.017046
+Final model,XGBoost D,3,total gain share,solar_radiation_fcst_j_m2,0.098252
+Final model,XGBoost D,4,total gain share,demand_lag_2d,0.033062
+Final model,XGBoost D,4,total gain share,demand_lag_7d,0.610886
+Final model,XGBoost D,4,total gain share,demand_lag_14d,0.174201
+Final model,XGBoost D,4,total gain share,hour,0.010988
+Final model,XGBoost D,4,total gain share,day_of_week,0.028001
+Final model,XGBoost D,4,total gain share,month,0.009535
+Final model,XGBoost D,4,total gain share,temperature_fcst_c,0.015849
+Final model,XGBoost D,4,total gain share,relative_humidity_fcst_pct,0.018638
+Final model,XGBoost D,4,total gain share,solar_radiation_fcst_j_m2,0.098841
+Final model,SARIMAX D,-,coefficient (MW per SD),temperature_fcst_c,-166.855497
+Final model,SARIMAX D,-,coefficient (MW per unit),temperature_fcst_c,-25.656433
+Final model,SARIMAX D,-,coefficient (MW per SD),relative_humidity_fcst_pct,14.259578
+Final model,SARIMAX D,-,coefficient (MW per unit),relative_humidity_fcst_pct,1.124289
+Final model,SARIMAX D,-,coefficient (MW per SD),solar_radiation_fcst_j_m2,-60.629257
+Final model,SARIMAX D,-,coefficient (MW per unit),solar_radiation_fcst_j_m2,-0.000089
+Final model,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_2d,284.336119
+Final model,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_7d,557.209526
+Final model,Polynomial LR D,-,standardised coefficient (MW per SD),demand_lag_14d,357.856120
+Final model,Polynomial LR D,-,standardised coefficient (MW per SD),temperature_fcst_c,-734.266358
+Final model,Polynomial LR D,-,standardised coefficient (MW per SD),relative_humidity_fcst_pct,218.604631
+Final model,Polynomial LR D,-,standardised coefficient (MW per SD),solar_radiation_fcst_j_m2,-792.237259
+Final model,Polynomial LR D,-,standardised coefficient (MW per SD),temperature_fcst_c_squared,725.024394
+Final model,Random Forest D,42,impurity decrease share,demand_lag_2d,0.132750
+Final model,Random Forest D,42,impurity decrease share,demand_lag_7d,0.385243
+Final model,Random Forest D,42,impurity decrease share,demand_lag_14d,0.262866
+Final model,Random Forest D,42,impurity decrease share,hour,0.011858
+Final model,Random Forest D,42,impurity decrease share,day_of_week,0.031358
+Final model,Random Forest D,42,impurity decrease share,month,0.014805
+Final model,Random Forest D,42,impurity decrease share,temperature_fcst_c,0.031403
+Final model,Random Forest D,42,impurity decrease share,relative_humidity_fcst_pct,0.029901
+Final model,Random Forest D,42,impurity decrease share,solar_radiation_fcst_j_m2,0.099816
+Final model,Random Forest D,1,impurity decrease share,demand_lag_2d,0.126373
+Final model,Random Forest D,1,impurity decrease share,demand_lag_7d,0.391702
+Final model,Random Forest D,1,impurity decrease share,demand_lag_14d,0.261348
+Final model,Random Forest D,1,impurity decrease share,hour,0.011797
+Final model,Random Forest D,1,impurity decrease share,day_of_week,0.031400
+Final model,Random Forest D,1,impurity decrease share,month,0.013908
+Final model,Random Forest D,1,impurity decrease share,temperature_fcst_c,0.031655
+Final model,Random Forest D,1,impurity decrease share,relative_humidity_fcst_pct,0.029405
+Final model,Random Forest D,1,impurity decrease share,solar_radiation_fcst_j_m2,0.102410
+Final model,Random Forest D,2,impurity decrease share,demand_lag_2d,0.131753
+Final model,Random Forest D,2,impurity decrease share,demand_lag_7d,0.375028
+Final model,Random Forest D,2,impurity decrease share,demand_lag_14d,0.272627
+Final model,Random Forest D,2,impurity decrease share,hour,0.011489
+Final model,Random Forest D,2,impurity decrease share,day_of_week,0.032172
+Final model,Random Forest D,2,impurity decrease share,month,0.015905
+Final model,Random Forest D,2,impurity decrease share,temperature_fcst_c,0.030161
+Final model,Random Forest D,2,impurity decrease share,relative_humidity_fcst_pct,0.028939
+Final model,Random Forest D,2,impurity decrease share,solar_radiation_fcst_j_m2,0.101925
+Final model,Random Forest D,3,impurity decrease share,demand_lag_2d,0.121806
+Final model,Random Forest D,3,impurity decrease share,demand_lag_7d,0.405756
+Final model,Random Forest D,3,impurity decrease share,demand_lag_14d,0.253237
+Final model,Random Forest D,3,impurity decrease share,hour,0.010580
+Final model,Random Forest D,3,impurity decrease share,day_of_week,0.029972
+Final model,Random Forest D,3,impurity decrease share,month,0.016323
+Final model,Random Forest D,3,impurity decrease share,temperature_fcst_c,0.029662
+Final model,Random Forest D,3,impurity decrease share,relative_humidity_fcst_pct,0.030185
+Final model,Random Forest D,3,impurity decrease share,solar_radiation_fcst_j_m2,0.102480
+Final model,Random Forest D,4,impurity decrease share,demand_lag_2d,0.130171
+Final model,Random Forest D,4,impurity decrease share,demand_lag_7d,0.412152
+Final model,Random Forest D,4,impurity decrease share,demand_lag_14d,0.239171
+Final model,Random Forest D,4,impurity decrease share,hour,0.011252
+Final model,Random Forest D,4,impurity decrease share,day_of_week,0.029807
+Final model,Random Forest D,4,impurity decrease share,month,0.015800
+Final model,Random Forest D,4,impurity decrease share,temperature_fcst_c,0.032280
+Final model,Random Forest D,4,impurity decrease share,relative_humidity_fcst_pct,0.029072
+Final model,Random Forest D,4,impurity decrease share,solar_radiation_fcst_j_m2,0.100295

@@ -1,0 +1,7 @@
+period,reference,candidate,ref_mae_mw,cand_mae_mw,mean_diff_mw,ci95_low_mw,ci95_high_mw,ci95_low_14d_mw,ci95_high_14d_mw,median_daily_diff_mw,win_rate_candidate_pct,cohens_dz,dm_stat,dm_p,n_days,fold_corrected_t,fold_corrected_t_p
+validation,Polynomial LR D,XGBoost D,491.580,469.399,22.181,4.696,41.481,6.638,44.571,30.238,57.983,0.140,2.378,0.018,357,1.742,0.180
+validation,SARIMAX D,XGBoost D,487.649,469.399,18.250,-14.841,46.539,-16.951,43.292,9.393,52.101,0.073,1.163,0.246,357,0.864,0.451
+validation,Random Forest D,XGBoost D,501.888,469.399,32.489,14.961,45.379,12.857,46.186,29.297,60.224,0.260,3.916,0.000,357,5.225,0.014
+validation,Linear Regression D,XGBoost D,528.821,469.399,59.423,33.438,88.069,37.848,90.623,43.767,63.585,0.289,4.064,0.000,357,1.881,0.157
+validation,SARIMAX D,Polynomial LR D,487.649,491.580,-3.931,-34.671,20.371,-36.471,13.528,-17.234,45.658,-0.015,-0.248,0.804,357,-0.203,0.852
+validation,Random Forest D,Polynomial LR D,501.888,491.580,10.308,-14.784,29.823,-18.956,26.489,2.491,50.980,0.059,0.847,0.397,357,0.779,0.493

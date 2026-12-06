@@ -1,0 +1,22 @@
+{
+  "model_ready_v2": {
+    "path": "data/model_ready_v2.csv",
+    "sha256": "445e6bbbda20f3d1ae3fbe7bb80f00bd8492de679437d4419aa6c2dcc04f3cf3"
+  },
+  "protocol_amendments": {
+    "path": "docs/protocol_amendments.md",
+    "sha256": "d6b379125c5c449596b41f4d577b5fab2c5cdb1bcf43c6fc37b3eb2b32c77faf"
+  },
+  "frozen_hyperparameters": {
+    "path": "results/sprint4/frozen_hyperparameters.json",
+    "sha256": "7a3b6c97d83111c45804435b9cfd2e6591889fb3a7058c751c067d2df641a894"
+  },
+  "frozen_sarima_order": {
+    "path": "results/sprint4/frozen_sarima_order.json",
+    "sha256": "28b42030e2cdd9bd9ae0f482181967f26b7c349de9602f33a763664852b9846c"
+  },
+  "validation_selection": {
+    "path": "results/validation/selection.json",
+    "sha256": "836805b90284a6676a7c2f6ab16641c977e0cfb8edfd0115f82b272dda00a65f"
+  }
+}

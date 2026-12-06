@@ -1,0 +1,172 @@
+{
+ "files_sha256": {
+  "harmonie_day_ahead_weather.csv": "98f5dcaa0f448ce20ea7f73164e551e4dc8d2ceb2e3ac24c5112d5a5f7c368a2",
+  "harmonie_day_ahead_weather_clean.csv": "f99b38ab0109800a3b93d4c7284b5bff0c3874d916b455ad26b312e3f5f21a41"
+ },
+ "structure": {
+  "rows": 26112,
+  "origins": 1088,
+  "rows_per_origin": [
+   24
+  ],
+  "origin_hours_utc": [
+   6
+  ],
+  "first_target_local_date": "2020-10-02",
+  "last_target_local_date": "2023-09-30",
+  "calendar_days_in_range": 1094,
+  "days_without_rows": [
+   "2020-10-25",
+   "2021-03-28",
+   "2021-10-31",
+   "2022-03-27",
+   "2022-10-30",
+   "2023-03-26"
+  ],
+  "duplicate_target_hours": 0,
+  "missing_values": 0,
+  "lead_equals_target_minus_origin_all_rows": true,
+  "lead_min": 16,
+  "lead_max": 40,
+  "origin_date_is_local_target_date_minus_1_all_rows": true,
+  "local_time_column_matches_utc_all_rows": true,
+  "local_hours_per_day": [
+   24
+  ],
+  "lead_ranges": {
+   "16-39": 643,
+   "17-40": 445
+  },
+  "offset_of_target_hours": {
+   "CEST": 15432,
+   "CET": 10680
+  },
+  "days_appended_out_of_order": [
+   "2021-07-15"
+  ],
+  "last_three_days_in_file_order": [
+   "2021-07-15",
+   "2021-09-07",
+   "2023-09-23"
+  ]
+ },
+ "raw_versus_clean": {
+  "same_row_set": true,
+  "temperature_max_abs_difference": 8.881784197001252e-16,
+  "humidity_max_abs_difference": 1.4210854715202004e-14,
+  "radiation_clean_equals_clip_at_zero": true,
+  "raw_radiation_copy_kept_in_clean_file": true,
+  "negative_radiation_rows": 1094,
+  "share_negative_pct": 4.189644607843137,
+  "largest_negative_j_m2": -85027.0,
+  "rows_below_minus_1000_j_m2": 29,
+  "median_negative_j_m2": -177.5
+ },
+ "project_match": {
+  "rows_in_modelling_table": 25680,
+  "days_in_modelling_table": 1070,
+  "unmatched_rows": 0,
+  "max_abs_difference_temperature_fcst_c": 4.999999778654285e-07,
+  "max_abs_difference_relative_humidity_fcst_pct": 4.999847362796572e-07,
+  "max_abs_difference_solar_radiation_fcst_j_m2": 5.00003807246685e-07,
+  "origin_identical_all_rows": true,
+  "lead_identical_all_rows": true,
+  "predictors_per_set": {
+   "A": [
+    "demand_lag_2d",
+    "demand_lag_7d",
+    "demand_lag_14d",
+    "hour",
+    "day_of_week",
+    "month"
+   ],
+   "B": [
+    "demand_lag_2d",
+    "demand_lag_7d",
+    "demand_lag_14d",
+    "temperature_obs_prev24h_mean_c",
+    "temperature_obs_prev24h_min_c",
+    "temperature_obs_prev24h_max_c",
+    "hour",
+    "day_of_week",
+    "month"
+   ],
+   "B-mean": [
+    "demand_lag_2d",
+    "demand_lag_7d",
+    "demand_lag_14d",
+    "temperature_obs_prev24h_mean_c",
+    "hour",
+    "day_of_week",
+    "month"
+   ],
+   "C": [
+    "demand_lag_2d",
+    "demand_lag_7d",
+    "demand_lag_14d",
+    "temperature_fcst_c",
+    "hour",
+    "day_of_week",
+    "month"
+   ],
+   "D": [
+    "demand_lag_2d",
+    "demand_lag_7d",
+    "demand_lag_14d",
+    "temperature_fcst_c",
+    "relative_humidity_fcst_pct",
+    "solar_radiation_fcst_j_m2",
+    "hour",
+    "day_of_week",
+    "month"
+   ]
+  },
+  "observed_target_columns_in_any_predictor_set": [],
+  "harmonie_days_not_in_modelling_table": [
+   "2020-10-27",
+   "2020-11-01",
+   "2020-11-08",
+   "2021-03-30",
+   "2021-04-04",
+   "2021-04-11",
+   "2021-11-02",
+   "2021-11-07",
+   "2021-11-14",
+   "2022-03-29",
+   "2022-04-03",
+   "2022-04-10",
+   "2022-11-01",
+   "2022-11-06",
+   "2022-11-13",
+   "2023-03-28",
+   "2023-04-02",
+   "2023-04-09"
+  ]
+ },
+ "skill": {
+  "temperature": {
+   "mae": 1.094051577647522,
+   "bias": -0.1633339978900377,
+   "mae_48h_persistence": 3.001964613970588,
+   "correlation": 0.9771266636698438
+  },
+  "humidity": {
+   "mae": 6.714311787365553,
+   "bias": 2.076427492075691,
+   "mae_48h_persistence": 10.635876225490197,
+   "correlation": 0.8468120405714084
+  },
+  "radiation_daylight_mj_m2": {
+   "mae": 0.21489269442351613,
+   "bias": -0.04634172705734804,
+   "mae_48h_persistence": 0.3488630846946139,
+   "correlation": 0.8933884682158265
+  }
+ },
+ "printed_06utc_test_day": {
+  "hours_compared": 24,
+  "hours_equal_to_six_decimals": 24
+ },
+ "twelve_utc_test_values_compared": 9,
+ "twelve_utc_test_values_equal_to_csv": 0
+}

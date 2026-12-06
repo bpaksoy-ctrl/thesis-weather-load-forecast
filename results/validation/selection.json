@@ -1,0 +1,15 @@
+{
+  "rule": "Lowest unweighted mean of the four expanding-window validation-fold MAEs (MW) across the frozen portfolio; sensitivity variants (B-mean) excluded.",
+  "validation_winner_model": "XGBoost D",
+  "validation_winner_family": "XGBoost",
+  "validation_winner_info_set": "D",
+  "validation_winner_mean_fold_mae_mw": 469.39878,
+  "best_within_family": {
+    "Linear Regression": "Linear Regression D",
+    "Polynomial LR": "Polynomial LR D",
+    "Random Forest": "Random Forest D",
+    "SARIMA/SARIMAX": "SARIMAX D",
+    "XGBoost": "XGBoost D"
+  },
+  "held_out_year_used_for_selection": false
+}

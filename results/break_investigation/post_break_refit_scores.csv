@@ -1,0 +1,27 @@
+model,scheme,mae_mw,rmse_mw,bias_mw,midday_bias_mw
+Weekly naive,"frozen, trained before the change",406.358,534.400,-64.620,-88.536
+Linear Regression A,"frozen, trained before the change",390.934,502.734,-150.851,-303.735
+Linear Regression C,"frozen, trained before the change",478.377,620.088,-236.776,-448.416
+Linear Regression D,"frozen, trained before the change",738.929,1035.305,-519.815,-1323.555
+Polynomial LR C,"frozen, trained before the change",438.835,565.212,-208.443,-365.522
+Polynomial LR D,"frozen, trained before the change",638.533,892.185,-450.668,-1104.380
+Random Forest A,"frozen, trained before the change",372.095,501.976,-92.857,-183.755
+Random Forest C,"frozen, trained before the change",369.118,505.830,-137.360,-237.191
+Random Forest D,"frozen, trained before the change",662.187,976.796,-481.106,-1351.466
+SARIMA A,"frozen, trained before the change",323.853,437.810,-19.459,-17.406
+SARIMAX C,"frozen, trained before the change",347.170,463.056,-14.922,-11.210
+SARIMAX D,"frozen, trained before the change",351.063,467.148,-10.898,-3.007
+XGBoost A,"frozen, trained before the change",368.023,489.521,-62.885,-171.660
+XGBoost C,"frozen, trained before the change",356.047,480.486,-100.438,-206.968
+XGBoost D,"frozen, trained before the change",681.046,1006.141,-497.518,-1399.667
+Linear Regression A,refit after the change,427.308,552.259,-173.933,-197.072
+Linear Regression C,refit after the change,469.127,616.414,-190.227,-231.420
+Linear Regression D,refit after the change,514.395,684.689,-133.985,-144.281
+Polynomial LR C,refit after the change,484.661,650.732,-235.061,-277.413
+Polynomial LR D,refit after the change,468.293,612.738,-111.287,-67.755
+Random Forest A,refit after the change,424.652,573.644,-186.087,-270.476
+Random Forest C,refit after the change,420.393,568.484,-192.729,-280.441
+Random Forest D,refit after the change,425.110,577.993,-194.223,-320.973
+XGBoost A,refit after the change,446.272,608.878,-192.434,-279.869
+XGBoost C,refit after the change,436.885,601.207,-194.363,-263.966
+XGBoost D,refit after the change,413.057,565.282,-161.958,-251.318

@@ -1,0 +1,33 @@
+# Exact package versions of the environment in which the full pipeline was rerun from a fresh clone (11 November 2026).
+# Python 3.13.18 on Linux x86_64. Install with: pip install -r requirements-lock.txt
+# requirements.txt pins only the direct dependencies; this file also pins every transitive one.
+# nvidia-nccl-cu13 is pulled in by xgboost on Linux only.
+cloudpickle==3.1.2
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.68.0
+formulaic==1.2.2
+interface_meta==2.0.1
+joblib==1.6.0
+kiwisolver==1.5.1
+matplotlib==3.11.2
+narwhals==2.28.0
+numpy==2.5.3
+nvidia-nccl-cu13==2.32.6 ; sys_platform == "linux"
+packaging==26.3
+pandas==3.0.5
+patsy==1.0.3
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+scikit-learn==1.9.1
+scipy==1.18.1
+shap==0.54.1
+slicer==0.0.8
+statsmodels==0.15.0
+threadpoolctl==3.8.0
+tqdm==4.70.1
+typing_extensions==4.16.0
+tzdata==2026.6
+wrapt==2.6.0.dev1
+xgboost==3.4.1

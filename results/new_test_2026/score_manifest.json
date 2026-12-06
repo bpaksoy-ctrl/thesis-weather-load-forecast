@@ -1,0 +1,13 @@
+{
+  "plan": "docs/new_test_2026_plan.md",
+  "plan_sha256": "3dd378c268151a8170a9608b9240830ee75699f4d994eafebc6eb47731e7acdb",
+  "recorded_utc": "2026-11-16T08:12:55+00:00",
+  "note": "Recorded before any 2026 forecast was extracted and before any 2026 load value was analysed.",
+  "amendment1": "docs/new_test_2026_plan_amendment1.md",
+  "amendment1_sha256": "520cf7e26c0f26c33f793cdb34a8dae9b90417441fadce403f206d2f599a3a27",
+  "amendment1_recorded_utc": "2026-11-16T08:19:22+00:00",
+  "scored_days": 146,
+  "dropped_for_missing_input": [],
+  "scored_from": "2026-02-01",
+  "scored_to": "2026-06-30"
+}

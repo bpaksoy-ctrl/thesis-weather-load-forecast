@@ -1,0 +1,8 @@
+{
+  "hours_compared": 35064,
+  "hours_with_abs_difference_over_1_mw": 2424,
+  "first_hour_apart_utc": "2023-09-21 22:00:00+00:00",
+  "last_hour_apart_utc_within_2023": "2023-12-31 23:00:00+00:00",
+  "identical_through_utc": "2023-09-21 21:00:00+00:00",
+  "mean_abs_difference_sep22_dec31_2023_mw": 629.418810849835
+}

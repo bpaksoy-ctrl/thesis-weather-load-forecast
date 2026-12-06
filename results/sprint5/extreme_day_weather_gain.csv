@@ -1,0 +1,81 @@
+period,reference,candidate,condition,n_days,gain_mw,gain_lo,gain_hi,differential_gain_mw,differential_lo,differential_hi,p_two_sided,p_holm
+validation,XGBoost A,XGBoost C,cold day,2,97.263,96.381,98.145,79.481,66.210,93.107,0.000,0.000
+validation,XGBoost A,XGBoost C,hot day,7,76.985,12.211,133.784,59.203,-6.092,118.079,0.082,0.494
+validation,XGBoost A,XGBoost C,normal day,348,17.782,4.071,31.594,,,,,
+validation,XGBoost C,XGBoost D,cold day,2,59.145,19.033,99.258,-67.117,-118.494,-15.077,0.000,0.004
+validation,XGBoost C,XGBoost D,hot day,7,211.124,161.566,260.970,84.861,32.600,139.900,0.001,0.006
+validation,XGBoost C,XGBoost D,normal day,348,126.262,107.712,145.852,,,,,
+validation,Linear Regression A,Linear Regression C,cold day,2,16.674,-36.552,69.900,33.491,-28.609,96.472,0.497,1.000
+validation,Linear Regression A,Linear Regression C,hot day,7,-234.541,-349.774,-115.628,-217.725,-333.022,-98.416,0.000,0.004
+validation,Linear Regression A,Linear Regression C,normal day,348,-16.816,-31.174,-2.833,,,,,
+validation,Linear Regression C,Linear Regression D,cold day,2,100.366,71.615,129.117,2.013,-39.602,43.826,0.932,1.000
+validation,Linear Regression C,Linear Regression D,hot day,7,-291.161,-384.323,-195.660,-389.514,-487.473,-285.095,0.000,0.000
+validation,Linear Regression C,Linear Regression D,normal day,348,98.353,77.394,118.885,,,,,
+validation,Random Forest A,Random Forest C,cold day,2,126.686,95.202,158.171,113.091,77.447,148.664,0.000,0.000
+validation,Random Forest A,Random Forest C,hot day,7,8.426,-0.411,18.075,-5.169,-15.979,6.069,0.352,1.000
+validation,Random Forest A,Random Forest C,normal day,348,13.595,7.163,19.949,,,,,
+validation,Random Forest C,Random Forest D,cold day,2,93.899,85.248,102.549,7.023,-11.662,26.785,0.473,1.000
+validation,Random Forest C,Random Forest D,hot day,7,137.448,90.067,186.436,50.572,1.079,102.883,0.045,0.314
+validation,Random Forest C,Random Forest D,normal day,348,86.876,71.047,101.857,,,,,
+validation,SARIMA A,SARIMAX C,cold day,2,80.210,58.403,102.018,74.351,49.883,98.718,0.000,0.000
+validation,SARIMA A,SARIMAX C,hot day,7,-60.941,-102.179,-21.272,-66.800,-108.334,-26.033,0.000,0.000
+validation,SARIMA A,SARIMAX C,normal day,348,5.859,1.802,9.812,,,,,
+validation,SARIMAX C,SARIMAX D,cold day,2,19.042,12.025,26.059,3.027,-5.656,11.663,0.508,1.000
+validation,SARIMAX C,SARIMAX D,hot day,7,-31.548,-55.591,-8.700,-47.563,-71.467,-23.855,0.000,0.000
+validation,SARIMAX C,SARIMAX D,normal day,348,16.015,13.580,18.551,,,,,
+held-out before change,XGBoost A,XGBoost C,cold day,8,70.802,-54.049,188.830,46.398,-80.553,166.711,0.448,1.000
+held-out before change,XGBoost A,XGBoost C,normal day,168,24.404,5.142,44.257,,,,,
+held-out before change,XGBoost C,XGBoost D,cold day,8,131.546,-6.153,279.270,62.437,-76.527,214.908,0.402,1.000
+held-out before change,XGBoost C,XGBoost D,normal day,168,69.109,38.145,98.301,,,,,
+held-out before change,Linear Regression A,Linear Regression C,cold day,8,153.268,57.992,242.645,118.802,24.360,209.241,0.017,0.138
+held-out before change,Linear Regression A,Linear Regression C,normal day,168,34.466,21.767,47.577,,,,,
+held-out before change,Linear Regression C,Linear Regression D,cold day,8,-65.865,-182.441,50.366,-58.066,-179.320,61.830,0.348,1.000
+held-out before change,Linear Regression C,Linear Regression D,normal day,168,-7.799,-37.175,22.518,,,,,
+held-out before change,Random Forest A,Random Forest C,cold day,8,26.316,-43.599,84.635,8.654,-60.542,68.689,0.775,1.000
+held-out before change,Random Forest A,Random Forest C,normal day,168,17.663,4.937,30.332,,,,,
+held-out before change,Random Forest C,Random Forest D,cold day,8,129.764,7.062,277.693,77.746,-47.017,229.016,0.281,1.000
+held-out before change,Random Forest C,Random Forest D,normal day,168,52.018,26.930,77.317,,,,,
+held-out before change,SARIMA A,SARIMAX C,cold day,8,34.379,4.165,67.829,16.350,-14.149,49.190,0.300,1.000
+held-out before change,SARIMA A,SARIMAX C,normal day,168,18.029,12.687,23.556,,,,,
+held-out before change,SARIMAX C,SARIMAX D,cold day,8,12.574,3.385,24.008,0.277,-9.370,11.821,0.972,1.000
+held-out before change,SARIMAX C,SARIMAX D,normal day,168,12.298,10.117,14.471,,,,,
+held-out after change,XGBoost A,XGBoost C,hot day,3,45.007,-61.363,118.071,48.140,-55.945,119.616,0.383,1.000
+held-out after change,XGBoost A,XGBoost C,normal day,178,-3.133,-14.255,7.740,,,,,
+held-out after change,XGBoost C,XGBoost D,hot day,3,-256.391,-506.126,-97.102,22.242,-211.548,192.905,0.730,1.000
+held-out after change,XGBoost C,XGBoost D,normal day,178,-278.633,-332.449,-224.416,,,,,
+held-out after change,Linear Regression A,Linear Regression C,hot day,3,-308.844,-440.340,-177.253,-249.440,-374.006,-121.592,0.000,0.000
+held-out after change,Linear Regression A,Linear Regression C,normal day,178,-59.404,-77.333,-42.351,,,,,
+held-out after change,Linear Regression C,Linear Regression D,hot day,3,-536.910,-672.880,-331.275,-319.639,-464.581,-117.222,0.000,0.000
+held-out after change,Linear Regression C,Linear Regression D,normal day,178,-217.271,-263.781,-172.126,,,,,
+held-out after change,Random Forest A,Random Forest C,hot day,3,43.180,-36.044,86.364,40.644,-37.294,87.852,0.264,1.000
+held-out after change,Random Forest A,Random Forest C,normal day,178,2.536,-6.832,12.051,,,,,
+held-out after change,Random Forest C,Random Forest D,hot day,3,-306.467,-469.140,-192.361,-54.396,-194.938,66.940,0.519,1.000
+held-out after change,Random Forest C,Random Forest D,normal day,178,-252.071,-296.378,-206.681,,,,,
+held-out after change,SARIMA A,SARIMAX C,hot day,3,-53.719,-111.351,10.362,-38.682,-94.523,23.677,0.253,1.000
+held-out after change,SARIMA A,SARIMAX C,normal day,178,-15.037,-20.657,-9.900,,,,,
+held-out after change,SARIMAX C,SARIMAX D,hot day,3,-27.704,-101.971,32.850,-30.378,-103.767,28.815,0.365,1.000
+held-out after change,SARIMAX C,SARIMAX D,normal day,178,2.674,-2.034,7.412,,,,,
+all out-of-sample days,XGBoost A,XGBoost C,cold day,10,76.094,-23.634,168.641,62.073,-38.309,155.101,0.227,1.000
+all out-of-sample days,XGBoost A,XGBoost C,hot day,10,67.391,12.811,117.956,53.371,-1.699,104.364,0.060,0.497
+all out-of-sample days,XGBoost A,XGBoost C,normal day,694,14.021,4.923,22.678,,,,,
+all out-of-sample days,XGBoost C,XGBoost D,cold day,10,117.066,7.677,236.772,108.488,-1.593,229.699,0.055,0.497
+all out-of-sample days,XGBoost C,XGBoost D,hot day,10,70.870,-83.535,205.969,62.292,-95.128,199.852,0.393,1.000
+all out-of-sample days,XGBoost C,XGBoost D,normal day,694,8.578,-13.201,29.187,,,,,
+all out-of-sample days,Linear Regression A,Linear Regression C,cold day,10,125.949,41.567,208.793,141.275,57.626,223.885,0.000,0.005
+all out-of-sample days,Linear Regression A,Linear Regression C,hot day,10,-256.832,-349.834,-163.308,-241.507,-335.489,-146.830,0.000,0.000
+all out-of-sample days,Linear Regression A,Linear Regression C,normal day,694,-15.325,-24.835,-6.235,,,,,
+all out-of-sample days,Linear Regression C,Linear Regression D,cold day,10,-32.619,-138.966,65.702,-24.323,-132.271,74.477,0.673,1.000
+all out-of-sample days,Linear Regression C,Linear Regression D,hot day,10,-364.886,-473.796,-256.841,-356.590,-469.320,-246.640,0.000,0.000
+all out-of-sample days,Linear Regression C,Linear Regression D,normal day,694,-8.296,-28.463,11.621,,,,,
+all out-of-sample days,Random Forest A,Random Forest C,cold day,10,46.390,-13.729,98.781,34.647,-26.911,87.128,0.270,1.000
+all out-of-sample days,Random Forest A,Random Forest C,hot day,10,18.852,-2.321,42.437,7.109,-14.800,30.966,0.583,1.000
+all out-of-sample days,Random Forest A,Random Forest C,normal day,694,11.743,6.779,16.646,,,,,
+all out-of-sample days,Random Forest C,Random Forest D,cold day,10,122.591,26.201,241.975,131.088,31.688,253.495,0.007,0.068
+all out-of-sample days,Random Forest C,Random Forest D,hot day,10,4.273,-142.931,129.136,12.770,-135.331,139.251,0.823,1.000
+all out-of-sample days,Random Forest C,Random Forest D,normal day,694,-8.497,-27.404,9.432,,,,,
+all out-of-sample days,SARIMA A,SARIMAX C,cold day,10,43.545,16.766,72.497,40.099,12.755,69.281,0.002,0.018
+all out-of-sample days,SARIMA A,SARIMAX C,hot day,10,-58.774,-93.290,-23.885,-62.220,-96.627,-27.200,0.000,0.000
+all out-of-sample days,SARIMA A,SARIMAX C,normal day,694,3.446,0.533,6.377,,,,,
+all out-of-sample days,SARIMAX C,SARIMAX D,cold day,10,13.868,5.866,23.228,2.174,-6.086,11.749,0.638,1.000
+all out-of-sample days,SARIMAX C,SARIMAX D,hot day,10,-30.395,-56.352,-5.615,-42.088,-67.801,-17.099,0.001,0.010
+all out-of-sample days,SARIMAX C,SARIMAX D,normal day,694,11.693,9.771,13.605,,,,,

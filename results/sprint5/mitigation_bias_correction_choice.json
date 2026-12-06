@@ -1,0 +1,6 @@
+{
+  "window_days": 7,
+  "shrink": 0.5,
+  "rule": "Lowest mean validation MAE (folds 2 to 4) over the four tabular D models; fold 1 is burn-in.",
+  "used_held_out_year": false
+}

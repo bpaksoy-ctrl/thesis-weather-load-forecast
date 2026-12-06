@@ -1,0 +1,11 @@
+model,mean_fold_mae_mw
+Linear Regression A~,587.8145
+XGBoost A~,572.9865
+Linear Regression C~,592.1618
+XGBoost C~,575.5496
+Linear Regression D~,497.6695
+XGBoost D~,485.1113
+SARIMAX D,487.6488
+Linear Regression D,528.8213
+XGBoost D,469.3988
+XGBoost D+,458.8537

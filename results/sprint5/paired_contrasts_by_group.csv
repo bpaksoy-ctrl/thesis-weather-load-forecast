@@ -1,0 +1,286 @@
+period,reference,candidate,group,level,n_days,n_hours,gain_mw,gain_lo,gain_hi
+validation,XGBoost C,XGBoost D,daypart,night 00-05,357,2142,49.561,31.292,69.613
+validation,XGBoost C,XGBoost D,daypart,morning 06-10,357,1785,99.065,67.755,129.612
+validation,XGBoost C,XGBoost D,daypart,midday 11-15,357,1785,307.984,239.285,376.637
+validation,XGBoost C,XGBoost D,daypart,evening 16-20,357,1785,102.153,70.596,134.860
+validation,XGBoost C,XGBoost D,daypart,late 21-23,357,1071,72.610,41.485,102.477
+validation,XGBoost C,XGBoost D,day_type,working day,241,5784,127.357,99.965,154.222
+validation,XGBoost C,XGBoost D,day_type,day next to a holiday,12,288,101.519,-27.432,227.155
+validation,XGBoost C,XGBoost D,day_type,Saturday,50,1200,141.293,88.861,191.495
+validation,XGBoost C,XGBoost D,day_type,Sunday,43,1032,138.177,77.556,199.024
+validation,XGBoost C,XGBoost D,day_type,public holiday,11,264,56.168,-51.359,162.473
+validation,XGBoost C,XGBoost D,season,winter,90,2160,98.658,49.436,146.148
+validation,XGBoost C,XGBoost D,season,spring,88,2112,214.281,167.435,260.139
+validation,XGBoost C,XGBoost D,season,summer,92,2208,112.187,62.393,165.422
+validation,XGBoost C,XGBoost D,season,autumn,87,2088,85.957,51.393,121.004
+validation,XGBoost C,XGBoost D,demand_band,low demand,318,3352,132.316,87.545,174.344
+validation,XGBoost C,XGBoost D,demand_band,middle demand,357,2629,91.054,62.813,117.637
+validation,XGBoost C,XGBoost D,demand_band,high demand,273,2587,158.464,114.994,207.273
+validation,XGBoost C,XGBoost D,sky,cloudy day,152,3648,110.893,75.483,150.969
+validation,XGBoost C,XGBoost D,sky,partly sunny day,86,2064,124.068,74.224,173.275
+validation,XGBoost C,XGBoost D,sky,sunny day,119,2856,151.344,107.819,198.250
+validation,XGBoost A,XGBoost C,daypart,night 00-05,357,2142,-17.244,-34.638,-0.534
+validation,XGBoost A,XGBoost C,daypart,morning 06-10,357,1785,5.181,-16.495,28.142
+validation,XGBoost A,XGBoost C,daypart,midday 11-15,357,1785,125.412,73.718,174.571
+validation,XGBoost A,XGBoost C,daypart,evening 16-20,357,1785,10.870,-8.902,31.115
+validation,XGBoost A,XGBoost C,daypart,late 21-23,357,1071,-46.176,-79.671,-14.075
+validation,XGBoost A,XGBoost C,day_type,working day,241,5784,8.475,-11.311,27.526
+validation,XGBoost A,XGBoost C,day_type,day next to a holiday,12,288,38.731,-0.085,76.433
+validation,XGBoost A,XGBoost C,day_type,Saturday,50,1200,50.029,20.113,79.645
+validation,XGBoost A,XGBoost C,day_type,Sunday,43,1032,18.253,-26.942,59.759
+validation,XGBoost A,XGBoost C,day_type,public holiday,11,264,102.551,-10.703,214.435
+validation,XGBoost A,XGBoost C,season,winter,90,2160,8.106,-18.279,30.962
+validation,XGBoost A,XGBoost C,season,spring,88,2112,11.827,-39.576,57.993
+validation,XGBoost A,XGBoost C,season,summer,92,2208,39.089,11.966,66.246
+validation,XGBoost A,XGBoost C,season,autumn,87,2088,17.875,6.852,28.230
+validation,XGBoost A,XGBoost C,demand_band,low demand,318,3352,69.433,32.163,101.601
+validation,XGBoost A,XGBoost C,demand_band,middle demand,357,2629,-27.747,-50.084,-7.435
+validation,XGBoost A,XGBoost C,demand_band,high demand,273,2587,2.446,-24.648,28.916
+validation,XGBoost A,XGBoost C,sky,cloudy day,152,3648,24.584,6.393,43.610
+validation,XGBoost A,XGBoost C,sky,partly sunny day,86,2064,-55.698,-97.872,-20.517
+validation,XGBoost A,XGBoost C,sky,sunny day,119,2856,67.015,44.611,88.487
+validation,SARIMAX D,XGBoost D,daypart,night 00-05,357,2142,-46.176,-69.448,-23.440
+validation,SARIMAX D,XGBoost D,daypart,morning 06-10,357,1785,0.176,-37.411,36.811
+validation,SARIMAX D,XGBoost D,daypart,midday 11-15,357,1785,117.119,27.403,198.678
+validation,SARIMAX D,XGBoost D,daypart,evening 16-20,357,1785,37.099,-5.488,80.274
+validation,SARIMAX D,XGBoost D,daypart,late 21-23,357,1071,-14.931,-50.693,21.312
+validation,SARIMAX D,XGBoost D,day_type,working day,241,5784,14.798,-24.969,52.772
+validation,SARIMAX D,XGBoost D,day_type,day next to a holiday,12,288,-105.974,-191.747,-23.216
+validation,SARIMAX D,XGBoost D,day_type,Saturday,50,1200,48.632,-25.672,118.733
+validation,SARIMAX D,XGBoost D,day_type,Sunday,43,1032,67.911,-19.017,156.452
+validation,SARIMAX D,XGBoost D,day_type,public holiday,11,264,-86.450,-264.658,47.248
+validation,SARIMAX D,XGBoost D,season,winter,90,2160,-7.678,-53.980,37.855
+validation,SARIMAX D,XGBoost D,season,spring,88,2112,14.313,-58.137,79.933
+validation,SARIMAX D,XGBoost D,season,summer,92,2208,36.376,-53.179,125.227
+validation,SARIMAX D,XGBoost D,season,autumn,87,2088,31.958,-6.317,66.967
+validation,SARIMAX D,XGBoost D,demand_band,low demand,318,3352,-45.181,-102.401,10.925
+validation,SARIMAX D,XGBoost D,demand_band,middle demand,357,2629,62.106,25.003,94.327
+validation,SARIMAX D,XGBoost D,demand_band,high demand,273,2587,57.542,14.613,111.556
+validation,SARIMAX D,XGBoost D,sky,cloudy day,152,3648,41.496,2.619,89.957
+validation,SARIMAX D,XGBoost D,sky,partly sunny day,86,2064,53.322,-18.495,135.769
+validation,SARIMAX D,XGBoost D,sky,sunny day,119,2856,-35.274,-102.664,30.755
+validation,Weekly naive,XGBoost D,daypart,night 00-05,357,2142,42.667,17.590,68.754
+validation,Weekly naive,XGBoost D,daypart,morning 06-10,357,1785,187.638,137.252,245.177
+validation,Weekly naive,XGBoost D,daypart,midday 11-15,357,1785,533.387,412.630,659.725
+validation,Weekly naive,XGBoost D,daypart,evening 16-20,357,1785,223.624,163.303,288.163
+validation,Weekly naive,XGBoost D,daypart,late 21-23,357,1071,51.917,16.383,87.798
+validation,Weekly naive,XGBoost D,day_type,working day,241,5784,240.591,183.050,303.973
+validation,Weekly naive,XGBoost D,day_type,day next to a holiday,12,288,224.580,58.262,401.871
+validation,Weekly naive,XGBoost D,day_type,Saturday,50,1200,133.479,52.781,213.274
+validation,Weekly naive,XGBoost D,day_type,Sunday,43,1032,211.918,94.759,331.934
+validation,Weekly naive,XGBoost D,day_type,public holiday,11,264,-7.326,-330.160,274.637
+validation,Weekly naive,XGBoost D,season,winter,90,2160,169.962,92.772,255.692
+validation,Weekly naive,XGBoost D,season,spring,88,2112,267.510,162.222,390.553
+validation,Weekly naive,XGBoost D,season,summer,92,2208,196.722,85.788,305.466
+validation,Weekly naive,XGBoost D,season,autumn,87,2088,223.532,158.115,293.825
+validation,Weekly naive,XGBoost D,demand_band,low demand,318,3352,170.990,89.227,250.708
+validation,Weekly naive,XGBoost D,demand_band,middle demand,357,2629,210.761,166.056,257.100
+validation,Weekly naive,XGBoost D,demand_band,high demand,273,2587,272.882,202.797,363.441
+validation,Weekly naive,XGBoost D,sky,cloudy day,152,3648,219.831,163.627,294.650
+validation,Weekly naive,XGBoost D,sky,partly sunny day,86,2064,260.336,179.257,356.432
+validation,Weekly naive,XGBoost D,sky,sunny day,119,2856,172.941,79.424,268.628
+validation,SARIMA A,SARIMAX D,daypart,night 00-05,357,2142,-6.011,-15.871,4.364
+validation,SARIMA A,SARIMAX D,daypart,morning 06-10,357,1785,9.058,2.219,15.896
+validation,SARIMA A,SARIMAX D,daypart,midday 11-15,357,1785,64.864,52.644,77.969
+validation,SARIMA A,SARIMAX D,daypart,evening 16-20,357,1785,31.116,21.061,41.329
+validation,SARIMA A,SARIMAX D,daypart,late 21-23,357,1071,-2.520,-15.842,11.844
+validation,SARIMA A,SARIMAX D,day_type,working day,241,5784,21.606,13.549,30.033
+validation,SARIMA A,SARIMAX D,day_type,day next to a holiday,12,288,28.256,-1.885,58.087
+validation,SARIMA A,SARIMAX D,day_type,Saturday,50,1200,15.887,2.960,29.329
+validation,SARIMA A,SARIMAX D,day_type,Sunday,43,1032,14.714,2.014,28.519
+validation,SARIMA A,SARIMAX D,day_type,public holiday,11,264,17.279,-17.508,49.175
+validation,SARIMA A,SARIMAX D,season,winter,90,2160,32.207,23.790,41.225
+validation,SARIMA A,SARIMAX D,season,spring,88,2112,33.539,20.466,47.024
+validation,SARIMA A,SARIMAX D,season,summer,92,2208,3.345,-10.669,18.159
+validation,SARIMA A,SARIMAX D,season,autumn,87,2088,11.558,-0.500,24.043
+validation,SARIMA A,SARIMAX D,demand_band,low demand,318,3352,21.462,12.349,31.182
+validation,SARIMA A,SARIMAX D,demand_band,middle demand,357,2629,7.707,-1.172,16.562
+validation,SARIMA A,SARIMAX D,demand_band,high demand,273,2587,30.815,21.347,40.568
+validation,SARIMA A,SARIMAX D,sky,cloudy day,152,3648,29.668,21.002,39.254
+validation,SARIMA A,SARIMAX D,sky,partly sunny day,86,2064,26.700,13.652,39.255
+validation,SARIMA A,SARIMAX D,sky,sunny day,119,2856,3.005,-9.632,16.830
+held-out before change,XGBoost C,XGBoost D,daypart,night 00-05,176,1056,25.504,4.827,46.264
+held-out before change,XGBoost C,XGBoost D,daypart,morning 06-10,176,880,36.099,-9.681,79.585
+held-out before change,XGBoost C,XGBoost D,daypart,midday 11-15,176,880,252.900,149.326,358.703
+held-out before change,XGBoost C,XGBoost D,daypart,evening 16-20,176,880,25.639,-5.058,56.003
+held-out before change,XGBoost C,XGBoost D,daypart,late 21-23,176,528,0.170,-29.660,31.208
+held-out before change,XGBoost C,XGBoost D,day_type,working day,125,3000,88.156,51.560,123.317
+held-out before change,XGBoost C,XGBoost D,day_type,day next to a holiday,2,48,156.214,127.953,184.475
+held-out before change,XGBoost C,XGBoost D,day_type,Saturday,26,624,16.356,-46.540,81.494
+held-out before change,XGBoost C,XGBoost D,day_type,Sunday,20,480,60.396,-35.443,154.154
+held-out before change,XGBoost C,XGBoost D,day_type,public holiday,3,72,-100.837,-156.501,-50.330
+held-out before change,XGBoost C,XGBoost D,season,winter,90,2160,75.881,37.180,118.881
+held-out before change,XGBoost C,XGBoost D,season,spring,29,696,20.759,-109.277,156.812
+held-out before change,XGBoost C,XGBoost D,season,autumn,57,1368,91.778,46.275,134.009
+held-out before change,XGBoost C,XGBoost D,demand_band,low demand,168,1354,6.869,-57.048,76.085
+held-out before change,XGBoost C,XGBoost D,demand_band,middle demand,176,1130,29.542,-3.377,62.433
+held-out before change,XGBoost C,XGBoost D,demand_band,high demand,166,1740,150.127,96.910,209.247
+held-out before change,XGBoost C,XGBoost D,sky,cloudy day,143,3432,77.172,44.236,110.002
+held-out before change,XGBoost C,XGBoost D,sky,partly sunny day,33,792,49.303,-81.260,188.204
+held-out before change,XGBoost A,XGBoost C,daypart,night 00-05,176,1056,16.489,-5.703,40.231
+held-out before change,XGBoost A,XGBoost C,daypart,morning 06-10,176,880,16.485,-8.848,41.606
+held-out before change,XGBoost A,XGBoost C,daypart,midday 11-15,176,880,18.566,-45.250,88.236
+held-out before change,XGBoost A,XGBoost C,daypart,evening 16-20,176,880,49.606,18.467,85.998
+held-out before change,XGBoost A,XGBoost C,daypart,late 21-23,176,528,38.026,12.402,63.896
+held-out before change,XGBoost A,XGBoost C,day_type,working day,125,3000,19.996,-11.577,51.813
+held-out before change,XGBoost A,XGBoost C,day_type,day next to a holiday,2,48,-7.910,-29.414,13.595
+held-out before change,XGBoost A,XGBoost C,day_type,Saturday,26,624,41.567,-0.401,86.667
+held-out before change,XGBoost A,XGBoost C,day_type,Sunday,20,480,44.700,-0.271,93.368
+held-out before change,XGBoost A,XGBoost C,day_type,public holiday,3,72,69.261,54.856,100.999
+held-out before change,XGBoost A,XGBoost C,season,winter,90,2160,25.570,-1.681,54.135
+held-out before change,XGBoost A,XGBoost C,season,spring,29,696,82.751,-45.072,186.799
+held-out before change,XGBoost A,XGBoost C,season,autumn,57,1368,-0.611,-27.598,26.597
+held-out before change,XGBoost A,XGBoost C,demand_band,low demand,168,1354,-14.848,-48.341,20.024
+held-out before change,XGBoost A,XGBoost C,demand_band,middle demand,176,1130,31.547,7.202,57.716
+held-out before change,XGBoost A,XGBoost C,demand_band,high demand,166,1740,55.428,19.500,98.252
+held-out before change,XGBoost A,XGBoost C,sky,cloudy day,143,3432,46.861,20.755,77.615
+held-out before change,XGBoost A,XGBoost C,sky,partly sunny day,33,792,-61.666,-124.556,7.034
+held-out before change,SARIMAX D,XGBoost D,daypart,night 00-05,176,1056,-113.111,-150.011,-81.254
+held-out before change,SARIMAX D,XGBoost D,daypart,morning 06-10,176,880,-64.069,-119.715,-8.999
+held-out before change,SARIMAX D,XGBoost D,daypart,midday 11-15,176,880,235.891,102.909,385.549
+held-out before change,SARIMAX D,XGBoost D,daypart,evening 16-20,176,880,-9.220,-59.777,46.578
+held-out before change,SARIMAX D,XGBoost D,daypart,late 21-23,176,528,-39.951,-82.130,4.227
+held-out before change,SARIMAX D,XGBoost D,day_type,working day,125,3000,17.602,-37.302,77.076
+held-out before change,SARIMAX D,XGBoost D,day_type,day next to a holiday,2,48,-415.352,-433.746,-396.957
+held-out before change,SARIMAX D,XGBoost D,day_type,Saturday,26,624,-8.872,-104.921,82.694
+held-out before change,SARIMAX D,XGBoost D,day_type,Sunday,20,480,-14.361,-115.514,85.801
+held-out before change,SARIMAX D,XGBoost D,day_type,public holiday,3,72,-248.439,-464.870,-140.223
+held-out before change,SARIMAX D,XGBoost D,season,winter,90,2160,-18.997,-85.663,46.070
+held-out before change,SARIMAX D,XGBoost D,season,spring,29,696,87.634,-59.819,245.804
+held-out before change,SARIMAX D,XGBoost D,season,autumn,57,1368,-12.726,-102.617,75.377
+held-out before change,SARIMAX D,XGBoost D,demand_band,low demand,168,1354,-88.322,-167.731,-2.259
+held-out before change,SARIMAX D,XGBoost D,demand_band,middle demand,176,1130,7.177,-42.582,58.658
+held-out before change,SARIMAX D,XGBoost D,demand_band,high demand,166,1740,65.534,-10.699,157.724
+held-out before change,SARIMAX D,XGBoost D,sky,cloudy day,143,3432,6.823,-52.735,68.540
+held-out before change,SARIMAX D,XGBoost D,sky,partly sunny day,33,792,-26.346,-153.065,118.565
+held-out before change,Weekly naive,XGBoost D,daypart,night 00-05,176,1056,31.017,-25.476,91.864
+held-out before change,Weekly naive,XGBoost D,daypart,morning 06-10,176,880,188.392,121.443,255.633
+held-out before change,Weekly naive,XGBoost D,daypart,midday 11-15,176,880,691.171,469.960,936.327
+held-out before change,Weekly naive,XGBoost D,daypart,evening 16-20,176,880,240.297,162.008,324.386
+held-out before change,Weekly naive,XGBoost D,daypart,late 21-23,176,528,99.026,52.915,146.216
+held-out before change,Weekly naive,XGBoost D,day_type,working day,125,3000,280.094,191.663,382.614
+held-out before change,Weekly naive,XGBoost D,day_type,day next to a holiday,2,48,412.616,172.340,652.891
+held-out before change,Weekly naive,XGBoost D,day_type,Saturday,26,624,162.755,67.019,257.317
+held-out before change,Weekly naive,XGBoost D,day_type,Sunday,20,480,191.791,89.036,334.457
+held-out before change,Weekly naive,XGBoost D,day_type,public holiday,3,72,233.486,-299.632,500.046
+held-out before change,Weekly naive,XGBoost D,season,winter,90,2160,239.656,174.468,310.358
+held-out before change,Weekly naive,XGBoost D,season,spring,29,696,494.601,215.707,705.330
+held-out before change,Weekly naive,XGBoost D,season,autumn,57,1368,152.499,36.113,284.063
+held-out before change,Weekly naive,XGBoost D,demand_band,low demand,168,1354,132.543,-4.128,290.928
+held-out before change,Weekly naive,XGBoost D,demand_band,middle demand,176,1130,230.782,171.244,294.933
+held-out before change,Weekly naive,XGBoost D,demand_band,high demand,166,1740,362.224,250.832,499.148
+held-out before change,Weekly naive,XGBoost D,sky,cloudy day,143,3432,257.954,186.182,337.931
+held-out before change,Weekly naive,XGBoost D,sky,partly sunny day,33,792,233.863,-51.764,518.322
+held-out before change,SARIMA A,SARIMAX D,daypart,night 00-05,176,1056,22.723,11.106,34.939
+held-out before change,SARIMA A,SARIMAX D,daypart,morning 06-10,176,880,20.246,9.007,32.407
+held-out before change,SARIMA A,SARIMAX D,daypart,midday 11-15,176,880,43.029,30.478,55.903
+held-out before change,SARIMA A,SARIMAX D,daypart,evening 16-20,176,880,38.179,25.912,51.606
+held-out before change,SARIMA A,SARIMAX D,daypart,late 21-23,176,528,34.125,19.420,49.012
+held-out before change,SARIMA A,SARIMAX D,day_type,working day,125,3000,31.127,19.726,43.315
+held-out before change,SARIMA A,SARIMAX D,day_type,day next to a holiday,2,48,-53.042,-130.113,24.029
+held-out before change,SARIMA A,SARIMAX D,day_type,Saturday,26,624,34.017,18.867,48.383
+held-out before change,SARIMA A,SARIMAX D,day_type,Sunday,20,480,32.205,14.849,52.595
+held-out before change,SARIMA A,SARIMAX D,day_type,public holiday,3,72,52.393,26.916,103.346
+held-out before change,SARIMA A,SARIMAX D,season,winter,90,2160,35.483,24.188,47.580
+held-out before change,SARIMA A,SARIMAX D,season,spring,29,696,48.846,12.062,82.193
+held-out before change,SARIMA A,SARIMAX D,season,autumn,57,1368,15.097,3.244,29.566
+held-out before change,SARIMA A,SARIMAX D,demand_band,low demand,168,1354,29.516,17.783,43.407
+held-out before change,SARIMA A,SARIMAX D,demand_band,middle demand,176,1130,27.615,17.804,38.398
+held-out before change,SARIMA A,SARIMAX D,demand_band,high demand,166,1740,34.553,23.918,45.407
+held-out before change,SARIMA A,SARIMAX D,sky,cloudy day,143,3432,31.101,22.223,40.629
+held-out before change,SARIMA A,SARIMAX D,sky,partly sunny day,33,792,31.002,5.231,61.195
+held-out after change,XGBoost C,XGBoost D,daypart,night 00-05,181,1086,37.538,16.833,57.793
+held-out after change,XGBoost C,XGBoost D,daypart,morning 06-10,181,905,-198.486,-305.554,-94.398
+held-out after change,XGBoost C,XGBoost D,daypart,midday 11-15,181,905,-980.450,-1151.164,-796.709
+held-out after change,XGBoost C,XGBoost D,daypart,evening 16-20,181,905,-241.203,-343.297,-137.182
+held-out after change,XGBoost C,XGBoost D,daypart,late 21-23,181,543,65.709,32.246,102.523
+held-out after change,XGBoost C,XGBoost D,day_type,working day,116,2784,-342.628,-436.852,-241.082
+held-out after change,XGBoost C,XGBoost D,day_type,day next to a holiday,8,192,-356.563,-693.003,15.654
+held-out after change,XGBoost C,XGBoost D,day_type,Saturday,27,648,-138.586,-233.261,-53.519
+held-out after change,XGBoost C,XGBoost D,day_type,Sunday,23,552,-229.232,-317.247,-141.132
+held-out after change,XGBoost C,XGBoost D,day_type,public holiday,7,168,177.950,-48.313,461.272
+held-out after change,XGBoost C,XGBoost D,season,spring,59,1416,-181.627,-302.505,-49.710
+held-out after change,XGBoost C,XGBoost D,season,summer,92,2208,-344.567,-450.256,-245.301
+held-out after change,XGBoost C,XGBoost D,season,autumn,30,720,-264.988,-433.695,-115.758
+held-out after change,XGBoost C,XGBoost D,demand_band,low demand,170,1086,-45.396,-94.019,2.155
+held-out after change,XGBoost C,XGBoost D,demand_band,middle demand,181,1474,-146.533,-191.496,-97.040
+held-out after change,XGBoost C,XGBoost D,demand_band,high demand,138,1784,-528.862,-677.234,-374.080
+held-out after change,XGBoost C,XGBoost D,sky,cloudy day,20,480,132.805,-12.612,271.565
+held-out after change,XGBoost C,XGBoost D,sky,partly sunny day,56,1344,-121.823,-183.199,-53.125
+held-out after change,XGBoost C,XGBoost D,sky,sunny day,105,2520,-439.998,-508.418,-364.519
+held-out after change,XGBoost A,XGBoost C,daypart,night 00-05,181,1086,6.709,-2.674,15.432
+held-out after change,XGBoost A,XGBoost C,daypart,morning 06-10,181,905,-9.568,-25.675,5.965
+held-out after change,XGBoost A,XGBoost C,daypart,midday 11-15,181,905,-20.650,-57.701,14.727
+held-out after change,XGBoost A,XGBoost C,daypart,evening 16-20,181,905,12.954,-15.383,40.252
+held-out after change,XGBoost A,XGBoost C,daypart,late 21-23,181,543,-3.326,-21.059,13.662
+held-out after change,XGBoost A,XGBoost C,day_type,working day,116,2784,3.209,-13.720,18.945
+held-out after change,XGBoost A,XGBoost C,day_type,day next to a holiday,8,192,-22.596,-65.795,18.024
+held-out after change,XGBoost A,XGBoost C,day_type,Saturday,27,648,-20.983,-59.717,17.139
+held-out after change,XGBoost A,XGBoost C,day_type,Sunday,23,552,-6.596,-27.358,14.209
+held-out after change,XGBoost A,XGBoost C,day_type,public holiday,7,168,14.870,-77.642,110.211
+held-out after change,XGBoost A,XGBoost C,season,spring,59,1416,-31.926,-61.609,7.262
+held-out after change,XGBoost A,XGBoost C,season,summer,92,2208,8.987,-4.101,20.670
+held-out after change,XGBoost A,XGBoost C,season,autumn,30,720,21.139,-4.579,41.772
+held-out after change,XGBoost A,XGBoost C,demand_band,low demand,170,1086,9.209,-2.583,21.437
+held-out after change,XGBoost A,XGBoost C,demand_band,middle demand,181,1474,-4.467,-21.808,12.313
+held-out after change,XGBoost A,XGBoost C,demand_band,high demand,138,1784,-7.601,-36.455,18.084
+held-out after change,XGBoost A,XGBoost C,sky,cloudy day,20,480,-19.417,-58.129,23.292
+held-out after change,XGBoost A,XGBoost C,sky,partly sunny day,56,1344,-8.797,-33.254,13.113
+held-out after change,XGBoost A,XGBoost C,sky,sunny day,105,2520,4.365,-13.010,21.757
+held-out after change,SARIMAX D,XGBoost D,daypart,night 00-05,181,1086,-1.685,-33.440,26.900
+held-out after change,SARIMAX D,XGBoost D,daypart,morning 06-10,181,905,-315.089,-424.695,-214.781
+held-out after change,SARIMAX D,XGBoost D,daypart,midday 11-15,181,905,-1086.647,-1250.675,-920.869
+held-out after change,SARIMAX D,XGBoost D,daypart,evening 16-20,181,905,-292.067,-382.019,-198.062
+held-out after change,SARIMAX D,XGBoost D,daypart,late 21-23,181,543,26.302,-21.062,75.404
+held-out after change,SARIMAX D,XGBoost D,day_type,working day,116,2784,-431.344,-524.057,-343.770
+held-out after change,SARIMAX D,XGBoost D,day_type,day next to a holiday,8,192,-685.849,-948.467,-507.517
+held-out after change,SARIMAX D,XGBoost D,day_type,Saturday,27,648,-112.316,-232.182,2.203
+held-out after change,SARIMAX D,XGBoost D,day_type,Sunday,23,552,-265.632,-347.447,-180.800
+held-out after change,SARIMAX D,XGBoost D,day_type,public holiday,7,168,187.591,-192.100,694.122
+held-out after change,SARIMAX D,XGBoost D,season,spring,59,1416,-391.420,-488.921,-298.571
+held-out after change,SARIMAX D,XGBoost D,season,summer,92,2208,-362.175,-472.264,-261.005
+held-out after change,SARIMAX D,XGBoost D,season,autumn,30,720,-231.258,-382.339,-77.122
+held-out after change,SARIMAX D,XGBoost D,demand_band,low demand,170,1086,-44.673,-95.293,2.997
+held-out after change,SARIMAX D,XGBoost D,demand_band,middle demand,181,1474,-163.336,-215.664,-110.590
+held-out after change,SARIMAX D,XGBoost D,demand_band,high demand,138,1784,-690.117,-828.273,-555.691
+held-out after change,SARIMAX D,XGBoost D,sky,cloudy day,20,480,-49.879,-172.985,82.877
+held-out after change,SARIMAX D,XGBoost D,sky,partly sunny day,56,1344,-215.090,-278.566,-164.332
+held-out after change,SARIMAX D,XGBoost D,sky,sunny day,105,2520,-479.134,-553.508,-403.570
+held-out after change,Weekly naive,XGBoost D,daypart,night 00-05,181,1086,79.507,33.984,127.485
+held-out after change,Weekly naive,XGBoost D,daypart,morning 06-10,181,905,-210.347,-319.448,-107.294
+held-out after change,Weekly naive,XGBoost D,daypart,midday 11-15,181,905,-951.203,-1137.068,-741.562
+held-out after change,Weekly naive,XGBoost D,daypart,evening 16-20,181,905,-167.689,-263.542,-76.497
+held-out after change,Weekly naive,XGBoost D,daypart,late 21-23,181,543,100.626,47.259,156.115
+held-out after change,Weekly naive,XGBoost D,day_type,working day,116,2784,-321.071,-413.833,-226.764
+held-out after change,Weekly naive,XGBoost D,day_type,day next to a holiday,8,192,-203.123,-697.344,315.306
+held-out after change,Weekly naive,XGBoost D,day_type,Saturday,27,648,-172.034,-260.240,-91.487
+held-out after change,Weekly naive,XGBoost D,day_type,Sunday,23,552,-188.332,-273.903,-99.262
+held-out after change,Weekly naive,XGBoost D,day_type,public holiday,7,168,513.819,176.491,965.283
+held-out after change,Weekly naive,XGBoost D,season,spring,59,1416,-181.984,-319.334,-20.058
+held-out after change,Weekly naive,XGBoost D,season,summer,92,2208,-307.193,-407.538,-208.130
+held-out after change,Weekly naive,XGBoost D,season,autumn,30,720,-175.008,-310.304,-93.959
+held-out after change,Weekly naive,XGBoost D,demand_band,low demand,170,1086,10.309,-46.553,68.654
+held-out after change,Weekly naive,XGBoost D,demand_band,middle demand,181,1474,-74.932,-119.675,-23.289
+held-out after change,Weekly naive,XGBoost D,demand_band,high demand,138,1784,-539.643,-693.431,-374.284
+held-out after change,Weekly naive,XGBoost D,sky,cloudy day,20,480,164.508,-19.020,363.703
+held-out after change,Weekly naive,XGBoost D,sky,partly sunny day,56,1344,-183.675,-233.380,-135.646
+held-out after change,Weekly naive,XGBoost D,sky,sunny day,105,2520,-354.794,-434.032,-264.912
+held-out after change,SARIMA A,SARIMAX D,daypart,night 00-05,181,1086,-34.293,-44.614,-24.055
+held-out after change,SARIMA A,SARIMAX D,daypart,morning 06-10,181,905,-5.831,-17.823,5.812
+held-out after change,SARIMA A,SARIMAX D,daypart,midday 11-15,181,905,6.114,-19.557,30.232
+held-out after change,SARIMA A,SARIMAX D,daypart,evening 16-20,181,905,-1.185,-21.679,18.155
+held-out after change,SARIMA A,SARIMAX D,daypart,late 21-23,181,543,-37.971,-53.968,-22.657
+held-out after change,SARIMA A,SARIMAX D,day_type,working day,116,2784,-13.809,-28.814,0.844
+held-out after change,SARIMA A,SARIMAX D,day_type,day next to a holiday,8,192,4.023,-25.978,32.362
+held-out after change,SARIMA A,SARIMAX D,day_type,Saturday,27,648,-27.184,-57.280,0.359
+held-out after change,SARIMA A,SARIMAX D,day_type,Sunday,23,552,-8.217,-36.506,17.574
+held-out after change,SARIMA A,SARIMAX D,day_type,public holiday,7,168,6.818,-6.730,23.401
+held-out after change,SARIMA A,SARIMAX D,season,spring,59,1416,14.827,-3.001,33.509
+held-out after change,SARIMA A,SARIMAX D,season,summer,92,2208,-26.146,-43.506,-8.923
+held-out after change,SARIMA A,SARIMAX D,season,autumn,30,720,-30.475,-63.538,6.296
+held-out after change,SARIMA A,SARIMAX D,demand_band,low demand,170,1086,-25.046,-38.540,-12.971
+held-out after change,SARIMA A,SARIMAX D,demand_band,middle demand,181,1474,-11.671,-30.833,6.738
+held-out after change,SARIMA A,SARIMAX D,demand_band,high demand,138,1784,-8.001,-27.251,10.632
+held-out after change,SARIMA A,SARIMAX D,sky,cloudy day,20,480,42.809,22.325,62.760
+held-out after change,SARIMA A,SARIMAX D,sky,partly sunny day,56,1344,-11.446,-27.619,5.253
+held-out after change,SARIMA A,SARIMAX D,sky,sunny day,105,2520,-25.334,-43.869,-7.491

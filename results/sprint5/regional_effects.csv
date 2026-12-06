@@ -1,0 +1,41 @@
+scope,model,predictor,n_days,effect_mw_per_sd,lo,hi,p
+one definition: validation and held-out before change,XGBoost D,t_spread_c,533,0.661,-18.655,19.976,0.947
+one definition: validation and held-out before change,XGBoost D,q_spread_mj,533,-25.783,-49.976,-1.591,0.037
+one definition: validation and held-out before change,XGBoost D,t_debilt_gap_c,533,-6.155,-24.352,12.042,0.507
+one definition: validation and held-out before change,XGBoost D,q_debilt_gap_mj,533,-8.737,-30.081,12.606,0.422
+one definition: validation and held-out before change,SARIMAX D,t_spread_c,533,-4.563,-24.732,15.605,0.657
+one definition: validation and held-out before change,SARIMAX D,q_spread_mj,533,-17.661,-61.605,26.282,0.431
+one definition: validation and held-out before change,SARIMAX D,t_debilt_gap_c,533,3.503,-17.213,24.220,0.740
+one definition: validation and held-out before change,SARIMAX D,q_debilt_gap_mj,533,-4.310,-39.750,31.129,0.812
+one definition: validation and held-out before change,XGBoost C,t_spread_c,533,3.207,-18.597,25.010,0.773
+one definition: validation and held-out before change,XGBoost C,q_spread_mj,533,-97.802,-129.173,-66.430,0.000
+one definition: validation and held-out before change,XGBoost C,t_debilt_gap_c,533,-11.538,-34.419,11.344,0.323
+one definition: validation and held-out before change,XGBoost C,q_debilt_gap_mj,533,-31.780,-58.824,-4.737,0.021
+one definition: validation and held-out before change,XGBoost A,t_spread_c,533,6.651,-17.412,30.713,0.588
+one definition: validation and held-out before change,XGBoost A,q_spread_mj,533,-108.384,-139.987,-76.781,0.000
+one definition: validation and held-out before change,XGBoost A,t_debilt_gap_c,533,-0.403,-26.081,25.276,0.975
+one definition: validation and held-out before change,XGBoost A,q_debilt_gap_mj,533,-27.922,-59.861,4.017,0.087
+one definition: validation and held-out before change,SARIMA A,t_spread_c,533,-5.256,-27.526,17.015,0.644
+one definition: validation and held-out before change,SARIMA A,q_spread_mj,533,-13.367,-60.281,33.548,0.577
+one definition: validation and held-out before change,SARIMA A,t_debilt_gap_c,533,0.323,-20.878,21.525,0.976
+one definition: validation and held-out before change,SARIMA A,q_debilt_gap_mj,533,-4.545,-42.362,33.271,0.814
+held-out after change,XGBoost D,t_spread_c,181,57.806,7.734,107.877,0.024
+held-out after change,XGBoost D,q_spread_mj,181,-78.915,-146.232,-11.597,0.022
+held-out after change,XGBoost D,t_debilt_gap_c,181,54.230,16.213,92.247,0.005
+held-out after change,XGBoost D,q_debilt_gap_mj,181,-55.775,-94.913,-16.637,0.005
+held-out after change,SARIMAX D,t_spread_c,181,-20.434,-62.412,21.543,0.340
+held-out after change,SARIMAX D,q_spread_mj,181,-39.134,-93.010,14.742,0.155
+held-out after change,SARIMAX D,t_debilt_gap_c,181,2.125,-35.604,39.855,0.912
+held-out after change,SARIMAX D,q_debilt_gap_mj,181,-47.308,-81.714,-12.902,0.007
+held-out after change,XGBoost C,t_spread_c,181,-30.392,-74.761,13.977,0.179
+held-out after change,XGBoost C,q_spread_mj,181,-5.650,-54.942,43.643,0.822
+held-out after change,XGBoost C,t_debilt_gap_c,181,-17.481,-46.997,12.034,0.246
+held-out after change,XGBoost C,q_debilt_gap_mj,181,-46.345,-75.766,-16.924,0.002
+held-out after change,XGBoost A,t_spread_c,181,-29.039,-76.311,18.233,0.229
+held-out after change,XGBoost A,q_spread_mj,181,-31.101,-87.541,25.339,0.280
+held-out after change,XGBoost A,t_debilt_gap_c,181,-14.828,-46.802,17.146,0.363
+held-out after change,XGBoost A,q_debilt_gap_mj,181,-54.918,-88.281,-21.555,0.001
+held-out after change,SARIMA A,t_spread_c,181,-34.449,-74.942,6.043,0.095
+held-out after change,SARIMA A,q_spread_mj,181,-25.516,-78.719,27.686,0.347
+held-out after change,SARIMA A,t_debilt_gap_c,181,-12.191,-47.828,23.446,0.503
+held-out after change,SARIMA A,q_debilt_gap_mj,181,-45.335,-75.710,-14.960,0.003

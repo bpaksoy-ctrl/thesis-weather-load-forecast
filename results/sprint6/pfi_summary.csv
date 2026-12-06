@@ -1,0 +1,69 @@
+model,method,unit_type,unit,label,group,mean_importance_mw,sd_across_folds_mw,min_fold_mw,max_fold_mw,mean_pct_of_mae,mean_seed_sd_mw,mean_repeat_sd_mw,best_rank,worst_rank,folds_in_top3,folds_positive,n_folds,overall_rank
+XGBoost D,marginal,feature,demand_lag_2d,Demand 2 days before,Demand history,163.0858,85.4943,70.8926,243.5850,38.6176,6.2450,4.8621,2.0000,7.0000,2,4,4,4.0000
+XGBoost D,marginal,feature,demand_lag_7d,Demand 7 days before,Demand history,509.0900,351.5920,202.2626,849.2746,124.6517,9.5441,11.3399,1.0000,2.0000,4,4,4,1.0000
+XGBoost D,marginal,feature,demand_lag_14d,Demand 14 days before,Demand history,133.6753,37.8886,87.9497,169.5599,30.7986,5.3216,4.8528,3.0000,6.0000,1,4,4,5.0000
+XGBoost D,marginal,feature,hour,Hour of day,Calendar,71.2728,5.2120,65.5367,77.9422,15.6814,2.8107,3.2253,6.0000,8.0000,0,4,4,8.0000
+XGBoost D,marginal,feature,day_of_week,Day of week,Calendar,166.9185,33.8975,137.5861,203.2787,35.7556,2.7442,7.1002,3.0000,5.0000,2,4,4,3.0000
+XGBoost D,marginal,feature,month,Month,Calendar,11.1981,29.0089,-6.8255,54.4694,3.3964,1.5750,2.8074,7.0000,9.0000,0,2,4,9.0000
+XGBoost D,marginal,feature,temperature_fcst_c,Temperature forecast,Weather forecast,71.3246,28.6726,40.8460,107.5209,15.2845,2.6616,3.2487,6.0000,8.0000,0,4,4,7.0000
+XGBoost D,marginal,feature,relative_humidity_fcst_pct,Humidity forecast,Weather forecast,80.4580,44.8796,17.5730,116.4462,16.2287,2.2084,3.8157,5.0000,9.0000,0,4,4,6.0000
+XGBoost D,marginal,feature,solar_radiation_fcst_j_m2,Radiation forecast,Weather forecast,285.0884,105.1216,148.2787,376.8935,59.1910,3.5146,8.1383,1.0000,4.0000,3,4,4,2.0000
+XGBoost D,marginal,group,Demand history,Demand history,Demand history,965.1096,517.3869,490.0267,1447.7922,231.2367,6.5264,16.6888,,,0,4,4,
+XGBoost D,marginal,group,Calendar,Calendar,Calendar,232.5019,29.3804,191.2179,256.5533,50.8520,4.4211,8.1843,,,0,4,4,
+XGBoost D,marginal,group,Weather forecast,Weather forecast,Weather forecast,387.9853,135.1159,198.7355,516.2299,80.9473,3.6456,10.0447,,,0,4,4,
+XGBoost D,conditional,feature,demand_lag_2d,Demand 2 days before,Demand history,13.4274,4.6357,9.2654,18.7776,2.9433,0.9827,4.3698,3.0000,5.0000,1,4,4,4.0000
+XGBoost D,conditional,feature,demand_lag_7d,Demand 7 days before,Demand history,-3.7679,19.0034,-20.4677,22.6395,-0.4914,1.1238,10.8234,4.0000,6.0000,0,1,4,5.0000
+XGBoost D,conditional,feature,demand_lag_14d,Demand 14 days before,Demand history,-5.1407,7.9664,-10.7130,6.6553,-0.8669,1.1366,5.3151,5.0000,6.0000,0,1,4,6.0000
+XGBoost D,conditional,feature,temperature_fcst_c,Temperature forecast,Weather forecast,41.7987,17.6558,30.9428,67.9658,9.0387,1.5494,6.0301,2.0000,3.0000,4,4,4,3.0000
+XGBoost D,conditional,feature,relative_humidity_fcst_pct,Humidity forecast,Weather forecast,47.2790,25.5141,15.0653,69.9400,9.5515,1.6086,5.3554,2.0000,4.0000,3,4,4,2.0000
+XGBoost D,conditional,feature,solar_radiation_fcst_j_m2,Radiation forecast,Weather forecast,87.7796,26.9194,49.2784,110.9509,18.4535,1.9839,8.1498,1.0000,1.0000,4,4,4,1.0000
+XGBoost D,conditional,group,Demand history,Demand history,Demand history,22.1263,41.8009,-23.2156,73.1026,5.8307,1.7203,12.0301,,,0,3,4,
+XGBoost D,conditional,group,Weather forecast,Weather forecast,Weather forecast,182.5914,60.7806,98.0002,237.6970,38.1684,2.5297,10.6513,,,0,4,4,
+SARIMAX D,marginal,feature,temperature_fcst_c,Temperature forecast,Weather forecast,18.8293,15.4745,-4.3325,27.9182,4.3868,,1.9237,1.0000,3.0000,4,3,4,1.0000
+SARIMAX D,marginal,feature,relative_humidity_fcst_pct,Humidity forecast,Weather forecast,3.7056,3.5125,-0.1451,7.2983,0.7943,,0.5784,2.0000,3.0000,4,3,4,3.0000
+SARIMAX D,marginal,feature,solar_radiation_fcst_j_m2,Radiation forecast,Weather forecast,14.7821,12.7517,2.9205,32.4371,2.7263,,1.1403,1.0000,2.0000,4,4,4,2.0000
+SARIMAX D,marginal,group,Weather forecast,Weather forecast,Weather forecast,50.6379,22.0186,34.5508,81.4177,10.4191,,2.6737,,,0,4,4,
+SARIMAX D,conditional,feature,temperature_fcst_c,Temperature forecast,Weather forecast,10.6426,21.4761,-18.5717,31.8852,3.0070,,3.4774,1.0000,3.0000,4,3,4,1.0000
+SARIMAX D,conditional,feature,relative_humidity_fcst_pct,Humidity forecast,Weather forecast,3.2791,3.6023,-1.0530,6.6988,0.7121,,0.9335,2.0000,3.0000,4,3,4,3.0000
+SARIMAX D,conditional,feature,solar_radiation_fcst_j_m2,Radiation forecast,Weather forecast,10.0631,6.1358,4.2215,18.3502,1.9397,,1.4189,1.0000,2.0000,4,4,4,2.0000
+SARIMAX D,conditional,group,Weather forecast,Weather forecast,Weather forecast,26.0802,19.3271,-2.7470,37.7407,5.9743,,4.6204,,,0,3,4,
+Polynomial LR D,marginal,feature,demand_lag_2d,Demand 2 days before,Demand history,81.5766,42.3515,44.5959,120.8544,18.2368,,3.8424,5.0000,8.0000,0,4,4,6.0000
+Polynomial LR D,marginal,feature,demand_lag_7d,Demand 7 days before,Demand history,305.2785,129.3443,185.6979,420.8728,67.4338,,8.2289,2.0000,3.0000,4,4,4,3.0000
+Polynomial LR D,marginal,feature,demand_lag_14d,Demand 14 days before,Demand history,114.0812,51.4070,68.3955,165.1738,25.2548,,4.1585,4.0000,7.0000,0,4,4,5.0000
+Polynomial LR D,marginal,feature,hour,Hour of day,Calendar,529.7930,62.9249,448.4519,598.6321,112.2856,,13.4057,1.0000,2.0000,4,4,4,1.0000
+Polynomial LR D,marginal,feature,day_of_week,Day of week,Calendar,163.4698,28.2032,127.2888,194.5702,34.9769,,6.9050,3.0000,4.0000,1,4,4,4.0000
+Polynomial LR D,marginal,feature,month,Month,Calendar,22.2117,23.9278,-10.9067,45.6923,5.0606,,3.0906,8.0000,9.0000,0,3,4,9.0000
+Polynomial LR D,marginal,feature,temperature_fcst_c,Temperature forecast,Weather forecast,64.6697,27.1850,30.0622,91.7055,14.0538,,3.9551,5.0000,9.0000,0,4,4,7.0000
+Polynomial LR D,marginal,feature,relative_humidity_fcst_pct,Humidity forecast,Weather forecast,60.8284,26.1215,23.4009,82.0352,12.2551,,3.6837,6.0000,9.0000,0,4,4,8.0000
+Polynomial LR D,marginal,feature,solar_radiation_fcst_j_m2,Radiation forecast,Weather forecast,438.2748,286.6210,104.0263,678.8885,83.1047,,10.3181,1.0000,6.0000,3,4,4,2.0000
+Polynomial LR D,marginal,group,Demand history,Demand history,Demand history,692.3990,257.9062,466.2565,926.5622,152.0010,,13.8177,,,0,4,4,
+Polynomial LR D,marginal,group,Calendar,Calendar,Calendar,628.7741,72.7215,541.9479,713.5157,133.3618,,14.2985,,,0,4,4,
+Polynomial LR D,marginal,group,Weather forecast,Weather forecast,Weather forecast,571.2768,258.5121,246.7245,837.7413,111.7140,,12.6699,,,0,4,4,
+Polynomial LR D,conditional,feature,demand_lag_2d,Demand 2 days before,Demand history,11.7371,1.8545,10.4205,14.4293,2.4917,,4.0404,4.0000,4.0000,0,4,4,4.0000
+Polynomial LR D,conditional,feature,demand_lag_7d,Demand 7 days before,Demand history,-6.5801,13.6881,-24.7291,5.7314,-1.0202,,10.7949,5.0000,6.0000,0,2,4,6.0000
+Polynomial LR D,conditional,feature,demand_lag_14d,Demand 14 days before,Demand history,-2.2609,4.6073,-6.7553,4.1477,-0.3702,,5.3923,5.0000,6.0000,0,1,4,5.0000
+Polynomial LR D,conditional,feature,temperature_fcst_c,Temperature forecast,Weather forecast,50.0584,19.7498,28.7589,70.9619,10.6334,,6.2426,1.0000,3.0000,4,4,4,2.0000
+Polynomial LR D,conditional,feature,relative_humidity_fcst_pct,Humidity forecast,Weather forecast,33.2400,9.5538,19.9212,42.3707,6.7422,,5.1354,2.0000,3.0000,4,4,4,3.0000
+Polynomial LR D,conditional,feature,solar_radiation_fcst_j_m2,Radiation forecast,Weather forecast,128.2967,63.8173,60.2447,192.2947,24.9173,,9.7484,1.0000,2.0000,4,4,4,1.0000
+Polynomial LR D,conditional,group,Demand history,Demand history,Demand history,8.4508,32.1268,-24.2562,46.2921,2.5608,,11.9609,,,0,2,4,
+Polynomial LR D,conditional,group,Weather forecast,Weather forecast,Weather forecast,210.6950,76.8968,125.8178,307.3128,41.8313,,12.1159,,,0,4,4,
+Random Forest D,marginal,feature,demand_lag_2d,Demand 2 days before,Demand history,135.4566,76.5894,53.5118,203.3265,29.8679,3.4968,4.4149,3.0000,6.0000,2,4,4,4.0000
+Random Forest D,marginal,feature,demand_lag_7d,Demand 7 days before,Demand history,525.5805,316.5772,240.5594,824.5841,117.2954,11.6604,11.4877,1.0000,2.0000,4,4,4,1.0000
+Random Forest D,marginal,feature,demand_lag_14d,Demand 14 days before,Demand history,202.9621,65.0121,146.2555,266.0023,43.6732,7.0264,6.5552,2.0000,3.0000,4,4,4,2.0000
+Random Forest D,marginal,feature,hour,Hour of day,Calendar,12.4511,1.0387,11.3510,13.8193,2.5338,0.4454,0.8170,8.0000,8.0000,0,4,4,8.0000
+Random Forest D,marginal,feature,day_of_week,Day of week,Calendar,84.3098,25.5081,60.6715,107.7623,16.6629,2.4017,4.3731,4.0000,5.0000,0,4,4,5.0000
+Random Forest D,marginal,feature,month,Month,Calendar,6.5732,8.0030,1.8477,18.5137,1.5941,0.3314,1.1630,6.0000,9.0000,0,4,4,9.0000
+Random Forest D,marginal,feature,temperature_fcst_c,Temperature forecast,Weather forecast,24.0935,8.1217,16.9808,34.1598,4.9242,0.8949,1.8534,7.0000,7.0000,0,4,4,7.0000
+Random Forest D,marginal,feature,relative_humidity_fcst_pct,Humidity forecast,Weather forecast,44.2241,28.9020,2.5227,64.6347,8.1852,1.6806,2.7175,5.0000,9.0000,0,4,4,6.0000
+Random Forest D,marginal,feature,solar_radiation_fcst_j_m2,Radiation forecast,Weather forecast,202.8913,95.8614,80.1521,299.7364,38.6185,3.3545,6.7750,1.0000,4.0000,2,4,4,3.0000
+Random Forest D,marginal,group,Demand history,Demand history,Demand history,1048.8576,521.4788,587.8477,1536.1428,231.0009,2.8982,19.4867,,,0,4,4,
+Random Forest D,marginal,group,Calendar,Calendar,Calendar,102.3439,22.7565,74.7109,122.6386,20.5802,2.4317,4.5362,,,0,4,4,
+Random Forest D,marginal,group,Weather forecast,Weather forecast,Weather forecast,258.5282,114.3750,103.3688,369.5160,49.4639,2.7322,7.6306,,,0,4,4,
+Random Forest D,conditional,feature,demand_lag_2d,Demand 2 days before,Demand history,11.7620,6.8249,3.5196,20.1796,2.3624,0.6736,3.4724,3.0000,5.0000,2,4,4,4.0000
+Random Forest D,conditional,feature,demand_lag_7d,Demand 7 days before,Demand history,-11.5585,18.2282,-30.8601,13.1101,-2.2602,0.6420,13.3545,4.0000,6.0000,0,1,4,6.0000
+Random Forest D,conditional,feature,demand_lag_14d,Demand 14 days before,Demand history,-7.1909,12.0853,-16.7532,10.4289,-1.1179,0.8076,6.6995,4.0000,6.0000,0,1,4,5.0000
+Random Forest D,conditional,feature,temperature_fcst_c,Temperature forecast,Weather forecast,15.8144,5.5016,7.7833,20.2363,3.3971,0.7389,3.1978,2.0000,4.0000,3,4,4,3.0000
+Random Forest D,conditional,feature,relative_humidity_fcst_pct,Humidity forecast,Weather forecast,29.1710,18.8565,5.2019,45.3479,5.3967,1.1301,3.7642,2.0000,5.0000,3,4,4,2.0000
+Random Forest D,conditional,feature,solar_radiation_fcst_j_m2,Radiation forecast,Weather forecast,72.5927,27.7088,38.5600,103.7208,14.0383,1.6458,6.6986,1.0000,1.0000,4,4,4,1.0000
+Random Forest D,conditional,group,Demand history,Demand history,Demand history,6.7909,41.2017,-41.5708,55.7829,2.0805,0.8876,14.4086,,,0,2,4,
+Random Forest D,conditional,group,Weather forecast,Weather forecast,Weather forecast,125.8414,49.4261,64.3667,179.8592,24.2859,1.6567,9.1472,,,0,4,4,

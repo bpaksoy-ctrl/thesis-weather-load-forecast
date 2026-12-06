@@ -1,0 +1,15 @@
+{
+  "opsd_mean_mae_by_shift_2019_01_to_2020_08": {
+    "mean_mae_mw_shift_-2h": 761.6874747735366,
+    "mean_mae_mw_shift_-1h": 401.03533733854425,
+    "mean_mae_mw_shift_+0h": 0.2909503171513329,
+    "mean_mae_mw_shift_+1h": 401.02549603118047,
+    "mean_mae_mw_shift_+2h": 761.6335358562121
+  },
+  "mean_abs_ramp_jump_label_clock_h": 1.1244402651999297,
+  "mean_abs_ramp_jump_local_clock_h": 0.09613933652782188,
+  "best_solar_lead_old_h": -2,
+  "best_solar_lead_new_h": 0,
+  "share_of_rows_changed": 0.9999610591900312,
+  "mean_abs_change_mw": 653.17276586838
+}

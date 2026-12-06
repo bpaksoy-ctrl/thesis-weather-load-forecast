@@ -1,0 +1,12 @@
+{
+  "demand_q33": 10893.903333333334,
+  "demand_q67": 12639.386666666665,
+  "demand_q90": 14795.24675,
+  "temperature_q33": 7.7,
+  "temperature_q67": 14.0,
+  "cloudy_below_mj": 8.0,
+  "sunny_from_mj": 16.0,
+  "hot_tmax_c": 30.0,
+  "cold_tmin_c": -5.1,
+  "n_pretest_days": 713
+}

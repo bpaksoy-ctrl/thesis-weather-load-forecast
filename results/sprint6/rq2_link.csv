@@ -1,0 +1,5 @@
+model,validation_mae_c_mw,validation_mae_d_mw,gain_c_to_d_mw,validation_mae_c_plus_humidity_mw,validation_mae_c_plus_radiation_mw,pfi_marginal_temperature_fcst_c_mw,pfi_marginal_relative_humidity_fcst_pct_mw,pfi_marginal_solar_radiation_fcst_j_m2_mw,pfi_conditional_temperature_fcst_c_mw,pfi_conditional_relative_humidity_fcst_pct_mw,pfi_conditional_solar_radiation_fcst_j_m2_mw
+XGBoost D,596.8230,469.3988,127.4242,534.6368,491.5731,71.3246,80.4580,285.0884,41.7987,47.2790,87.7796
+SARIMAX D,502.7519,487.6488,15.1031,,,18.8293,3.7056,14.7821,10.6426,3.2791,10.0631
+Polynomial LR D,617.6117,491.5802,126.0315,608.6328,500.7116,64.6697,60.8284,438.2748,50.0584,33.2400,128.2967
+Random Forest D,589.7122,501.8881,87.8240,,,24.0935,44.2241,202.8913,15.8144,29.1710,72.5927

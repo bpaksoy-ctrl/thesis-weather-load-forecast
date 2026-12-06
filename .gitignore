@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Download cache of the full KNMI station files; the pipeline reads the shipped subsets in data/raw (see data/README.md)
+data/external/knmi/
+
+# Local runs and packages
+cleanroom/
+reproduction/
+results/sprint6_quick/
+*.zip
+.DS_Store
+
+# Run logs of local runs
+logs/
+
+# Working files of resumable downloads (the results are in the files next to them)
+data/raw/06_HARMONIE_operationeel_2026/cache/
+results/verification/reproduction_days/
+
+# Hourly forecasts of the re-implementation (contain ENTSO-E values; rebuilt in under a minute)
+results/independent_reimplementation/*.csv

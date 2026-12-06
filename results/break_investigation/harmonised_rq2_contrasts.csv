@@ -1,0 +1,57 @@
+version,period,family,reference,candidate,gain_mw,ci95_low_mw,ci95_high_mw
+published,post-break,Linear Regression,Linear Regression A,Linear Regression C,-63.539,-104.419,-32.231
+published,post-break,Linear Regression,Linear Regression B,Linear Regression C,-63.949,-105.327,-32.773
+published,post-break,Linear Regression,Linear Regression C,Linear Regression D,-222.569,-299.580,-157.803
+published,post-break,Polynomial LR,Polynomial LR B,Polynomial LR C,-39.019,-81.230,-5.472
+published,post-break,Polynomial LR,Polynomial LR C,Polynomial LR D,-181.759,-254.889,-123.124
+published,post-break,Random Forest,Random Forest A,Random Forest C,3.210,-9.065,9.696
+published,post-break,Random Forest,Random Forest B,Random Forest C,-1.561,-20.252,11.671
+published,post-break,Random Forest,Random Forest C,Random Forest D,-252.973,-325.815,-184.329
+published,post-break,XGBoost,XGBoost A,XGBoost C,-2.335,-20.210,8.376
+published,post-break,XGBoost,XGBoost B,XGBoost C,-10.753,-46.120,13.607
+published,post-break,XGBoost,XGBoost C,XGBoost D,-278.264,-357.635,-203.639
+published,post-break,SARIMA/SARIMAX,SARIMA A,SARIMAX C,-15.678,-24.189,-8.486
+published,post-break,SARIMA/SARIMAX,SARIMAX B,SARIMAX C,-16.634,-25.600,-9.327
+published,post-break,SARIMA/SARIMAX,SARIMAX C,SARIMAX D,2.171,-4.583,9.963
+published,full held-out year,Linear Regression,Linear Regression A,Linear Regression C,-12.561,-39.771,12.210
+published,full held-out year,Linear Regression,Linear Regression B,Linear Regression C,-13.711,-40.631,9.870
+published,full held-out year,Linear Regression,Linear Regression C,Linear Regression D,-117.989,-171.197,-69.129
+published,full held-out year,Polynomial LR,Polynomial LR B,Polynomial LR C,-3.137,-28.818,19.354
+published,full held-out year,Polynomial LR,Polynomial LR C,Polynomial LR D,-80.605,-130.292,-34.776
+published,full held-out year,Random Forest,Random Forest A,Random Forest C,10.529,0.116,21.779
+published,full held-out year,Random Forest,Random Forest B,Random Forest C,6.413,-5.146,18.455
+published,full held-out year,Random Forest,Random Forest C,Random Forest D,-100.871,-160.331,-45.580
+published,full held-out year,XGBoost,XGBoost A,XGBoost C,11.887,-3.553,29.154
+published,full held-out year,XGBoost,XGBoost B,XGBoost C,8.411,-13.568,29.467
+published,full held-out year,XGBoost,XGBoost C,XGBoost D,-105.611,-173.876,-44.297
+published,full held-out year,SARIMA/SARIMAX,SARIMA A,SARIMAX C,1.306,-6.059,8.843
+published,full held-out year,SARIMA/SARIMAX,SARIMAX B,SARIMAX C,1.033,-6.554,8.891
+published,full held-out year,SARIMA/SARIMAX,SARIMAX C,SARIMAX D,7.169,3.100,11.385
+base,post-break,Linear Regression,Linear Regression A,Linear Regression C,-22.507,-38.789,-5.786
+base,post-break,Linear Regression,Linear Regression B,Linear Regression C,-21.855,-38.567,-5.418
+base,post-break,Linear Regression,Linear Regression C,Linear Regression D,48.766,-9.427,85.048
+base,post-break,Polynomial LR,Polynomial LR B,Polynomial LR C,-8.712,-27.132,13.760
+base,post-break,Polynomial LR,Polynomial LR C,Polynomial LR D,79.128,27.054,113.024
+base,post-break,Random Forest,Random Forest A,Random Forest C,-15.946,-32.133,-1.385
+base,post-break,Random Forest,Random Forest B,Random Forest C,-26.408,-57.955,8.648
+base,post-break,Random Forest,Random Forest C,Random Forest D,54.539,7.019,88.419
+base,post-break,XGBoost,XGBoost A,XGBoost C,-31.513,-61.363,-2.478
+base,post-break,XGBoost,XGBoost B,XGBoost C,-35.528,-78.873,13.365
+base,post-break,XGBoost,XGBoost C,XGBoost D,91.761,39.361,132.849
+base,post-break,SARIMA/SARIMAX,SARIMA A,SARIMAX C,-8.498,-14.481,-3.000
+base,post-break,SARIMA/SARIMAX,SARIMAX B,SARIMAX C,-9.118,-15.242,-3.480
+base,post-break,SARIMA/SARIMAX,SARIMAX C,SARIMAX D,15.960,9.850,21.481
+base,full held-out year,Linear Regression,Linear Regression A,Linear Regression C,8.242,-6.946,25.361
+base,full held-out year,Linear Regression,Linear Regression B,Linear Regression C,7.631,-7.296,23.360
+base,full held-out year,Linear Regression,Linear Regression C,Linear Regression D,19.578,-13.729,53.622
+base,full held-out year,Polynomial LR,Polynomial LR B,Polynomial LR C,12.229,-1.537,27.004
+base,full held-out year,Polynomial LR,Polynomial LR C,Polynomial LR D,51.666,20.281,83.245
+base,full held-out year,Random Forest,Random Forest A,Random Forest C,0.817,-11.510,14.129
+base,full held-out year,Random Forest,Random Forest B,Random Forest C,-6.184,-24.342,13.118
+base,full held-out year,Random Forest,Random Forest C,Random Forest D,55.038,28.349,82.171
+base,full held-out year,XGBoost,XGBoost A,XGBoost C,-2.906,-23.900,18.783
+base,full held-out year,XGBoost,XGBoost B,XGBoost C,-4.150,-30.409,23.625
+base,full held-out year,XGBoost,XGBoost C,XGBoost D,81.992,52.424,112.286
+base,full held-out year,SARIMA/SARIMAX,SARIMA A,SARIMAX C,4.946,-1.116,11.499
+base,full held-out year,SARIMA/SARIMAX,SARIMAX B,SARIMAX C,4.844,-1.349,11.592
+base,full held-out year,SARIMA/SARIMAX,SARIMAX C,SARIMAX D,14.161,11.009,17.776

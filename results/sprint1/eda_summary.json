@@ -1,0 +1,31 @@
+{
+  "iqr_outlier_hours_full": 62,
+  "iqr_outlier_share_full_pct": 0.24143302180685358,
+  "largest_hour_to_hour_change_mw": 2582.0275,
+  "hour_to_hour_change_p999_mw": 1956.3869800000016,
+  "repeated_identical_consecutive_values": 0,
+  "days_in_sample": 1070,
+  "hot_days_full": 11,
+  "cold_days_full": 20,
+  "hot_days_test": 3,
+  "cold_days_test": 8,
+  "forecast_hours_ge_30C": 54,
+  "forecast_hours_ge_35C": 0,
+  "forecast_hours_le_minus5C": 106,
+  "peak_hour_corrected_morning": 8,
+  "peak_hour_corrected_evening": 18,
+  "trough_hour_corrected": 3,
+  "peak_hour_old_morning": 7,
+  "peak_hour_old_evening": 17,
+  "trough_hour_old": 2,
+  "acf": {
+    "1": 0.9581092117139809,
+    "24": 0.823345638330319,
+    "48": 0.6988466371684324,
+    "168": 0.8570100882193211,
+    "336": 0.8246514805530822
+  },
+  "pretest_corr_demand_temperature": -0.36984518891783996,
+  "pretest_corr_demand_solar": -0.42647890360045865,
+  "pretest_corr_temp_solar": 0.4575510291766565
+}

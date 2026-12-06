@@ -1,0 +1,9 @@
+model,method,compared_with,n_inputs,spearman,top3_method,top3_pfi
+XGBoost D,PFI conditional,PFI marginal,6,-0.1429,"Radiation forecast, Humidity forecast, Temperature forecast","Demand 7 days before, Radiation forecast, Demand 2 days before"
+XGBoost D,"TreeSHAP, mean |value|",PFI marginal,9,1.0000,"Demand 7 days before, Radiation forecast, Day of week","Demand 7 days before, Radiation forecast, Day of week"
+XGBoost D,total gain share,PFI marginal,9,0.8500,"Demand 7 days before, Demand 14 days before, Radiation forecast","Demand 7 days before, Radiation forecast, Day of week"
+SARIMAX D,PFI conditional,PFI marginal,3,1.0000,"Temperature forecast, Radiation forecast, Humidity forecast","Temperature forecast, Radiation forecast, Humidity forecast"
+Polynomial LR D,PFI conditional,PFI marginal,6,-0.0857,"Radiation forecast, Temperature forecast, Humidity forecast","Radiation forecast, Demand 7 days before, Demand 14 days before"
+Polynomial LR D,"exact linear attribution, mean |value|",PFI marginal,9,0.9833,"Hour of day, Radiation forecast, Demand 7 days before","Hour of day, Radiation forecast, Demand 7 days before"
+Random Forest D,PFI conditional,PFI marginal,6,-0.6000,"Radiation forecast, Humidity forecast, Temperature forecast","Demand 7 days before, Demand 14 days before, Radiation forecast"
+Random Forest D,impurity decrease share,PFI marginal,9,0.9500,"Demand 7 days before, Demand 14 days before, Demand 2 days before","Demand 7 days before, Demand 14 days before, Radiation forecast"
